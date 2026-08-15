@@ -1,0 +1,513 @@
+﻿match_id,team,strategy,robustness_auc
+3857254,Denmark,random_50_mean,0.49431111111111126
+3857254,Denmark,target_pagerank,0.44222222222222224
+3857254,Denmark,target_betweenness,0.4688888888888888
+3857254,Denmark,target_strength,0.4555555555555555
+3857254,Tunisia,random_50_mean,0.45999999999999996
+3857254,Tunisia,target_pagerank,0.44140625
+3857254,Tunisia,target_betweenness,0.3984375
+3857254,Tunisia,target_strength,0.453125
+3857255,Japan,random_50_mean,0.48924444444444454
+3857255,Japan,target_pagerank,0.4422222222222222
+3857255,Japan,target_betweenness,0.4111111111111111
+3857255,Japan,target_strength,0.41999999999999993
+3857255,Spain,random_50_mean,0.493046875
+3857255,Spain,target_pagerank,0.4453125
+3857255,Spain,target_betweenness,0.43359375
+3857255,Spain,target_strength,0.44921875
+3857256,Serbia,random_50_mean,0.494609375
+3857256,Serbia,target_pagerank,0.48046875
+3857256,Serbia,target_betweenness,0.48046875
+3857256,Serbia,target_strength,0.4765625
+3857256,Switzerland,random_50_mean,0.4806222222222223
+3857256,Switzerland,target_pagerank,0.41555555555555557
+3857256,Switzerland,target_betweenness,0.3933333333333333
+3857256,Switzerland,target_strength,0.4155555555555555
+3857257,Australia,random_50_mean,0.4829333333333334
+3857257,Australia,target_pagerank,0.42444444444444435
+3857257,Australia,target_betweenness,0.3933333333333333
+3857257,Australia,target_strength,0.4244444444444444
+3857257,Denmark,random_50_mean,0.498046875
+3857257,Denmark,target_pagerank,0.484375
+3857257,Denmark,target_betweenness,0.47265625
+3857257,Denmark,target_strength,0.48828125
+3857258,Brazil,random_50_mean,0.49109375
+3857258,Brazil,target_pagerank,0.4453125
+3857258,Brazil,target_betweenness,0.46875
+3857258,Brazil,target_strength,0.45703125
+3857258,Serbia,random_50_mean,0.49593750000000003
+3857258,Serbia,target_pagerank,0.4921875
+3857258,Serbia,target_betweenness,0.421875
+3857258,Serbia,target_strength,0.4921875
+3857259,Cameroon,random_50_mean,0.49515624999999996
+3857259,Cameroon,target_pagerank,0.48046875
+3857259,Cameroon,target_betweenness,0.4609375
+3857259,Cameroon,target_strength,0.49609375
+3857259,Serbia,random_50_mean,0.49390625000000005
+3857259,Serbia,target_pagerank,0.47265625
+3857259,Serbia,target_betweenness,0.40234375
+3857259,Serbia,target_strength,0.48828125
+3857260,Mexico,random_50_mean,0.479765625
+3857260,Mexico,target_pagerank,0.4375
+3857260,Mexico,target_betweenness,0.390625
+3857260,Mexico,target_strength,0.4453125
+3857260,Saudi Arabia,random_50_mean,0.49137777777777786
+3857260,Saudi Arabia,target_pagerank,0.45555555555555555
+3857260,Saudi Arabia,target_betweenness,0.41999999999999993
+3857260,Saudi Arabia,target_strength,0.4422222222222221
+3857261,England,random_50_mean,0.49601562499999996
+3857261,England,target_pagerank,0.48046875
+3857261,England,target_betweenness,0.42578125
+3857261,England,target_strength,0.4765625
+3857261,Wales,random_50_mean,0.494609375
+3857261,Wales,target_pagerank,0.41015625
+3857261,Wales,target_betweenness,0.41796875
+3857261,Wales,target_strength,0.4296875
+3857262,Portugal,random_50_mean,0.49554687500000005
+3857262,Portugal,target_pagerank,0.4921875
+3857262,Portugal,target_betweenness,0.44140625
+3857262,Portugal,target_strength,0.49609375
+3857262,South Korea,random_50_mean,0.4933673469387755
+3857262,South Korea,target_pagerank,0.4642857142857143
+3857262,South Korea,target_betweenness,0.45408163265306123
+3857262,South Korea,target_strength,0.4948979591836735
+3857263,Germany,random_50_mean,0.487890625
+3857263,Germany,target_pagerank,0.41796875
+3857263,Germany,target_betweenness,0.41015625
+3857263,Germany,target_strength,0.4375
+3857263,Spain,random_50_mean,0.49671111111111116
+3857263,Spain,target_pagerank,0.48222222222222216
+3857263,Spain,target_betweenness,0.45999999999999996
+3857263,Spain,target_strength,0.4911111111111111
+3857264,Argentina,random_50_mean,0.49624999999999997
+3857264,Argentina,target_pagerank,0.44140625
+3857264,Argentina,target_betweenness,0.44140625
+3857264,Argentina,target_strength,0.44140625
+3857264,Poland,random_50_mean,0.487578125
+3857264,Poland,target_pagerank,0.4140625
+3857264,Poland,target_betweenness,0.43359375
+3857264,Poland,target_strength,0.4375
+3857265,Mexico,random_50_mean,0.49561224489795913
+3857265,Mexico,target_pagerank,0.4591836734693877
+3857265,Mexico,target_betweenness,0.46938775510204084
+3857265,Mexico,target_strength,0.4744897959183674
+3857265,Poland,random_50_mean,0.496530612244898
+3857265,Poland,target_pagerank,0.48469387755102034
+3857265,Poland,target_betweenness,0.46428571428571425
+3857265,Poland,target_strength,0.46428571428571425
+3857266,Denmark,random_50_mean,0.49520000000000003
+3857266,Denmark,target_pagerank,0.42444444444444435
+3857266,Denmark,target_betweenness,0.41999999999999993
+3857266,Denmark,target_strength,0.4244444444444444
+3857266,France,random_50_mean,0.487288888888889
+3857266,France,target_pagerank,0.4244444444444444
+3857266,France,target_betweenness,0.41555555555555546
+3857266,France,target_strength,0.4244444444444444
+3857267,Ecuador,random_50_mean,0.4921777777777778
+3857267,Ecuador,target_pagerank,0.4333333333333333
+3857267,Ecuador,target_betweenness,0.4288888888888889
+3857267,Ecuador,target_strength,0.4511111111111111
+3857267,Senegal,random_50_mean,0.4952662721893492
+3857267,Senegal,target_pagerank,0.49999999999999994
+3857267,Senegal,target_betweenness,0.4763313609467456
+3857267,Senegal,target_strength,0.49999999999999994
+3857268,Belgium,random_50_mean,0.4949333333333334
+3857268,Belgium,target_pagerank,0.4688888888888888
+3857268,Belgium,target_betweenness,0.4377777777777777
+3857268,Belgium,target_strength,0.45999999999999996
+3857268,Canada,random_50_mean,0.4953125
+3857268,Canada,target_pagerank,0.47265625
+3857268,Canada,target_betweenness,0.453125
+3857268,Canada,target_strength,0.4765625
+3857269,Brazil,random_50_mean,0.49609375
+3857269,Brazil,target_pagerank,0.48046875
+3857269,Brazil,target_betweenness,0.4296875
+3857269,Brazil,target_strength,0.4765625
+3857269,Switzerland,random_50_mean,0.49296874999999996
+3857269,Switzerland,target_pagerank,0.44921875
+3857269,Switzerland,target_betweenness,0.421875
+3857269,Switzerland,target_strength,0.453125
+3857270,Portugal,random_50_mean,0.49484375
+3857270,Portugal,target_pagerank,0.48828125
+3857270,Portugal,target_betweenness,0.4375
+3857270,Portugal,target_strength,0.4921875
+3857270,Uruguay,random_50_mean,0.494609375
+3857270,Uruguay,target_pagerank,0.42578125
+3857270,Uruguay,target_betweenness,0.421875
+3857270,Uruguay,target_strength,0.43359375
+3857271,England,random_50_mean,0.49671875000000004
+3857271,England,target_pagerank,0.484375
+3857271,England,target_betweenness,0.47265625
+3857271,England,target_strength,0.4921875
+3857271,Iran,random_50_mean,0.4831833910034602
+3857271,Iran,target_pagerank,0.40311418685121114
+3857271,Iran,target_betweenness,0.3892733564013841
+3857271,Iran,target_strength,0.38927335640138416
+3857272,England,random_50_mean,0.49459183673469387
+3857272,England,target_pagerank,0.4897959183673469
+3857272,England,target_betweenness,0.44897959183673464
+3857272,England,target_strength,0.4948979591836734
+3857272,United States,random_50_mean,0.4925333333333333
+3857272,United States,target_pagerank,0.44666666666666666
+3857272,United States,target_betweenness,0.4377777777777777
+3857272,United States,target_strength,0.46444444444444444
+3857273,Iran,random_50_mean,0.484609375
+3857273,Iran,target_pagerank,0.4296875
+3857273,Iran,target_betweenness,0.41796875
+3857273,Iran,target_strength,0.453125
+3857273,Wales,random_50_mean,0.49146666666666666
+3857273,Wales,target_pagerank,0.45999999999999996
+3857273,Wales,target_betweenness,0.4333333333333333
+3857273,Wales,target_strength,0.46444444444444444
+3857274,Ecuador,random_50_mean,0.48081632653061224
+3857274,Ecuador,target_pagerank,0.44897959183673464
+3857274,Ecuador,target_betweenness,0.37755102040816324
+3857274,Ecuador,target_strength,0.44387755102040816
+3857274,Netherlands,random_50_mean,0.48240000000000005
+3857274,Netherlands,target_pagerank,0.4422222222222222
+3857274,Netherlands,target_betweenness,0.41111111111111104
+3857274,Netherlands,target_strength,0.451111111111111
+3857275,France,random_50_mean,0.49695312500000005
+3857275,France,target_pagerank,0.4765625
+3857275,France,target_betweenness,0.46484375
+3857275,France,target_strength,0.47265625
+3857275,Tunisia,random_50_mean,0.48265306122448975
+3857275,Tunisia,target_pagerank,0.4387755102040816
+3857275,Tunisia,target_betweenness,0.40306122448979587
+3857275,Tunisia,target_strength,0.4387755102040816
+3857276,Canada,random_50_mean,0.49640625
+3857276,Canada,target_pagerank,0.46875
+3857276,Canada,target_betweenness,0.4375
+3857276,Canada,target_strength,0.46484375
+3857276,Morocco,random_50_mean,0.47695312500000003
+3857276,Morocco,target_pagerank,0.4140625
+3857276,Morocco,target_betweenness,0.34765625
+3857276,Morocco,target_strength,0.41015625
+3857277,Croatia,random_50_mean,0.4934222222222223
+3857277,Croatia,target_pagerank,0.4644444444444444
+3857277,Croatia,target_betweenness,0.43333333333333335
+3857277,Croatia,target_strength,0.4866666666666667
+3857277,Morocco,random_50_mean,0.48426666666666673
+3857277,Morocco,target_pagerank,0.48666666666666664
+3857277,Morocco,target_betweenness,0.4066666666666666
+3857277,Morocco,target_strength,0.4733333333333333
+3857278,Iran,random_50_mean,0.49179687499999997
+3857278,Iran,target_pagerank,0.421875
+3857278,Iran,target_betweenness,0.41796875
+3857278,Iran,target_strength,0.4453125
+3857278,United States,random_50_mean,0.48648437499999997
+3857278,United States,target_pagerank,0.48046875
+3857278,United States,target_betweenness,0.46484375
+3857278,United States,target_strength,0.48828125
+3857279,Australia,random_50_mean,0.49140625
+3857279,Australia,target_pagerank,0.4296875
+3857279,Australia,target_betweenness,0.40234375
+3857279,Australia,target_strength,0.41015625
+3857279,France,random_50_mean,0.49235555555555555
+3857279,France,target_pagerank,0.4422222222222222
+3857279,France,target_betweenness,0.4244444444444444
+3857279,France,target_strength,0.4466666666666666
+3857280,Brazil,random_50_mean,0.49328125
+3857280,Brazil,target_pagerank,0.484375
+3857280,Brazil,target_betweenness,0.44140625
+3857280,Brazil,target_strength,0.4921875
+3857280,Cameroon,random_50_mean,0.495
+3857280,Cameroon,target_pagerank,0.4948979591836735
+3857280,Cameroon,target_betweenness,0.4489795918367347
+3857280,Cameroon,target_strength,0.4795918367346939
+3857281,Canada,random_50_mean,0.49734375
+3857281,Canada,target_pagerank,0.46484375
+3857281,Canada,target_betweenness,0.44921875
+3857281,Canada,target_strength,0.46484375
+3857281,Croatia,random_50_mean,0.4884375000000001
+3857281,Croatia,target_pagerank,0.484375
+3857281,Croatia,target_betweenness,0.41796875
+3857281,Croatia,target_strength,0.49609375
+3857282,United States,random_50_mean,0.493046875
+3857282,United States,target_pagerank,0.4609375
+3857282,United States,target_betweenness,0.4375
+3857282,United States,target_strength,0.48046875
+3857282,Wales,random_50_mean,0.48631111111111125
+3857282,Wales,target_pagerank,0.4422222222222222
+3857282,Wales,target_betweenness,0.4155555555555555
+3857282,Wales,target_strength,0.4777777777777777
+3857283,Belgium,random_50_mean,0.486171875
+3857283,Belgium,target_pagerank,0.44921875
+3857283,Belgium,target_betweenness,0.37890625
+3857283,Belgium,target_strength,0.45703125
+3857283,Morocco,random_50_mean,0.491953125
+3857283,Morocco,target_pagerank,0.48046875
+3857283,Morocco,target_betweenness,0.4453125
+3857283,Morocco,target_strength,0.48046875
+3857284,Germany,random_50_mean,0.49078124999999995
+3857284,Germany,target_pagerank,0.484375
+3857284,Germany,target_betweenness,0.42578125
+3857284,Germany,target_strength,0.49609375
+3857284,Japan,random_50_mean,0.48414062500000005
+3857284,Japan,target_pagerank,0.4765625
+3857284,Japan,target_betweenness,0.41796875
+3857284,Japan,target_strength,0.453125
+3857285,Netherlands,random_50_mean,0.493265306122449
+3857285,Netherlands,target_pagerank,0.4744897959183674
+3857285,Netherlands,target_betweenness,0.4591836734693877
+3857285,Netherlands,target_strength,0.4795918367346939
+3857285,Senegal,random_50_mean,0.4945777777777777
+3857285,Senegal,target_pagerank,0.4644444444444444
+3857285,Senegal,target_betweenness,0.44666666666666666
+3857285,Senegal,target_strength,0.43777777777777765
+3857286,Ecuador,random_50_mean,0.48435555555555565
+3857286,Ecuador,target_pagerank,0.44666666666666666
+3857286,Ecuador,target_betweenness,0.4066666666666666
+3857286,Ecuador,target_strength,0.44666666666666666
+3857286,Qatar,random_50_mean,0.4934911242603551
+3857286,Qatar,target_pagerank,0.48224852071005914
+3857286,Qatar,target_betweenness,0.4526627218934911
+3857286,Qatar,target_strength,0.47633136094674555
+3857287,South Korea,random_50_mean,0.4959183673469387
+3857287,South Korea,target_pagerank,0.47448979591836726
+3857287,South Korea,target_betweenness,0.4489795918367347
+3857287,South Korea,target_strength,0.47448979591836726
+3857287,Uruguay,random_50_mean,0.4937777777777778
+3857287,Uruguay,target_pagerank,0.451111111111111
+3857287,Uruguay,target_betweenness,0.41999999999999993
+3857287,Uruguay,target_strength,0.4688888888888889
+3857288,Australia,random_50_mean,0.48578124999999994
+3857288,Australia,target_pagerank,0.5
+3857288,Australia,target_betweenness,0.42578125
+3857288,Australia,target_strength,0.5
+3857288,Tunisia,random_50_mean,0.493688888888889
+3857288,Tunisia,target_pagerank,0.4644444444444444
+3857288,Tunisia,target_betweenness,0.4288888888888889
+3857288,Tunisia,target_strength,0.4555555555555555
+3857289,Argentina,random_50_mean,0.491640625
+3857289,Argentina,target_pagerank,0.46484375
+3857289,Argentina,target_betweenness,0.4609375
+3857289,Argentina,target_strength,0.45703125
+3857289,Mexico,random_50_mean,0.4899555555555556
+3857289,Mexico,target_pagerank,0.4288888888888888
+3857289,Mexico,target_betweenness,0.4377777777777777
+3857289,Mexico,target_strength,0.4644444444444444
+3857290,Cameroon,random_50_mean,0.4932444444444445
+3857290,Cameroon,target_pagerank,0.4733333333333334
+3857290,Cameroon,target_betweenness,0.4599999999999999
+3857290,Cameroon,target_strength,0.4688888888888889
+3857290,Switzerland,random_50_mean,0.493046875
+3857290,Switzerland,target_pagerank,0.46484375
+3857290,Switzerland,target_betweenness,0.421875
+3857290,Switzerland,target_strength,0.46875
+3857291,Costa Rica,random_50_mean,0.49312500000000004
+3857291,Costa Rica,target_pagerank,0.4609375
+3857291,Costa Rica,target_betweenness,0.4296875
+3857291,Costa Rica,target_strength,0.4375
+3857291,Spain,random_50_mean,0.49539062500000003
+3857291,Spain,target_pagerank,0.48828125
+3857291,Spain,target_betweenness,0.45703125
+3857291,Spain,target_strength,0.4921875
+3857292,Costa Rica,random_50_mean,0.49367187500000004
+3857292,Costa Rica,target_pagerank,0.48828125
+3857292,Costa Rica,target_betweenness,0.484375
+3857292,Costa Rica,target_strength,0.48046875
+3857292,Germany,random_50_mean,0.493125
+3857292,Germany,target_pagerank,0.47265625
+3857292,Germany,target_betweenness,0.4375
+3857292,Germany,target_strength,0.4765625
+3857293,Ghana,random_50_mean,0.481875
+3857293,Ghana,target_pagerank,0.42578125
+3857293,Ghana,target_betweenness,0.41015625
+3857293,Ghana,target_strength,0.42578125
+3857293,Uruguay,random_50_mean,0.494140625
+3857293,Uruguay,target_pagerank,0.4765625
+3857293,Uruguay,target_betweenness,0.44921875
+3857293,Uruguay,target_strength,0.48046875
+3857294,Netherlands,random_50_mean,0.493046875
+3857294,Netherlands,target_pagerank,0.48046875
+3857294,Netherlands,target_betweenness,0.43359375
+3857294,Netherlands,target_strength,0.484375
+3857294,Qatar,random_50_mean,0.47828125
+3857294,Qatar,target_pagerank,0.43359375
+3857294,Qatar,target_betweenness,0.390625
+3857294,Qatar,target_strength,0.44140625
+3857295,Costa Rica,random_50_mean,0.49163265306122444
+3857295,Costa Rica,target_pagerank,0.43367346938775503
+3857295,Costa Rica,target_betweenness,0.41326530612244894
+3857295,Costa Rica,target_strength,0.45408163265306123
+3857295,Japan,random_50_mean,0.490546875
+3857295,Japan,target_pagerank,0.42578125
+3857295,Japan,target_betweenness,0.4140625
+3857295,Japan,target_strength,0.44921875
+3857296,Belgium,random_50_mean,0.49124999999999996
+3857296,Belgium,target_pagerank,0.48046875
+3857296,Belgium,target_betweenness,0.453125
+3857296,Belgium,target_strength,0.48046875
+3857296,Croatia,random_50_mean,0.4895918367346938
+3857296,Croatia,target_pagerank,0.4591836734693877
+3857296,Croatia,target_betweenness,0.4183673469387755
+3857296,Croatia,target_strength,0.4591836734693877
+3857297,Poland,random_50_mean,0.49798816568047344
+3857297,Poland,target_pagerank,0.49999999999999994
+3857297,Poland,target_betweenness,0.4585798816568047
+3857297,Poland,target_strength,0.4822485207100592
+3857297,Saudi Arabia,random_50_mean,0.49234374999999997
+3857297,Saudi Arabia,target_pagerank,0.46484375
+3857297,Saudi Arabia,target_betweenness,0.421875
+3857297,Saudi Arabia,target_strength,0.484375
+3857298,Ghana,random_50_mean,0.48046875
+3857298,Ghana,target_pagerank,0.4375
+3857298,Ghana,target_betweenness,0.375
+3857298,Ghana,target_strength,0.4453125
+3857298,Portugal,random_50_mean,0.48968750000000005
+3857298,Portugal,target_pagerank,0.5
+3857298,Portugal,target_betweenness,0.46484375
+3857298,Portugal,target_strength,0.5
+3857299,Ghana,random_50_mean,0.47404444444444443
+3857299,Ghana,target_pagerank,0.4288888888888889
+3857299,Ghana,target_betweenness,0.3844444444444444
+3857299,Ghana,target_strength,0.4288888888888889
+3857299,South Korea,random_50_mean,0.48586666666666667
+3857299,South Korea,target_pagerank,0.43777777777777777
+3857299,South Korea,target_betweenness,0.39777777777777773
+3857299,South Korea,target_strength,0.4288888888888888
+3857300,Argentina,random_50_mean,0.4960888888888889
+3857300,Argentina,target_pagerank,0.4955555555555556
+3857300,Argentina,target_betweenness,0.4688888888888888
+3857300,Argentina,target_strength,0.5
+3857300,Saudi Arabia,random_50_mean,0.4767111111111112
+3857300,Saudi Arabia,target_pagerank,0.4155555555555555
+3857300,Saudi Arabia,target_betweenness,0.42444444444444446
+3857300,Saudi Arabia,target_strength,0.41555555555555557
+3857301,Qatar,random_50_mean,0.4952000000000001
+3857301,Qatar,target_pagerank,0.42888888888888876
+3857301,Qatar,target_betweenness,0.4199999999999999
+3857301,Qatar,target_strength,0.45999999999999996
+3857301,Senegal,random_50_mean,0.493515625
+3857301,Senegal,target_pagerank,0.5
+3857301,Senegal,target_betweenness,0.453125
+3857301,Senegal,target_strength,0.48046875
+3869117,Netherlands,random_50_mean,0.4871111111111111
+3869117,Netherlands,target_pagerank,0.4733333333333332
+3869117,Netherlands,target_betweenness,0.4155555555555555
+3869117,Netherlands,target_strength,0.451111111111111
+3869117,United States,random_50_mean,0.48687500000000006
+3869117,United States,target_pagerank,0.41796875
+3869117,United States,target_betweenness,0.40625
+3869117,United States,target_strength,0.41796875
+3869118,England,random_50_mean,0.49289062499999997
+3869118,England,target_pagerank,0.484375
+3869118,England,target_betweenness,0.4140625
+3869118,England,target_strength,0.48046875
+3869118,Senegal,random_50_mean,0.491640625
+3869118,Senegal,target_pagerank,0.4453125
+3869118,Senegal,target_betweenness,0.44921875
+3869118,Senegal,target_strength,0.46875
+3869151,Argentina,random_50_mean,0.49210937499999996
+3869151,Argentina,target_pagerank,0.47265625
+3869151,Argentina,target_betweenness,0.4375
+3869151,Argentina,target_strength,0.48828125
+3869151,Australia,random_50_mean,0.49343750000000003
+3869151,Australia,target_pagerank,0.4609375
+3869151,Australia,target_betweenness,0.46484375
+3869151,Australia,target_strength,0.47265625
+3869152,France,random_50_mean,0.4967111111111112
+3869152,France,target_pagerank,0.4911111111111111
+3869152,France,target_betweenness,0.4333333333333333
+3869152,France,target_strength,0.48666666666666664
+3869152,Poland,random_50_mean,0.4915625
+3869152,Poland,target_pagerank,0.45703125
+3869152,Poland,target_betweenness,0.42578125
+3869152,Poland,target_strength,0.47265625
+3869219,Croatia,random_50_mean,0.49494809688581315
+3869219,Croatia,target_pagerank,0.4619377162629758
+3869219,Croatia,target_betweenness,0.4169550173010381
+3869219,Croatia,target_strength,0.4619377162629758
+3869219,Japan,random_50_mean,0.49507812500000004
+3869219,Japan,target_pagerank,0.4609375
+3869219,Japan,target_betweenness,0.4609375
+3869219,Japan,target_strength,0.46875
+3869220,Morocco,random_50_mean,0.487890625
+3869220,Morocco,target_pagerank,0.4296875
+3869220,Morocco,target_betweenness,0.42578125
+3869220,Morocco,target_strength,0.4453125
+3869220,Spain,random_50_mean,0.496401384083045
+3869220,Spain,target_pagerank,0.4480968858131489
+3869220,Spain,target_betweenness,0.4100346020761246
+3869220,Spain,target_strength,0.43771626297577854
+3869253,Brazil,random_50_mean,0.49429687499999997
+3869253,Brazil,target_pagerank,0.48046875
+3869253,Brazil,target_betweenness,0.44921875
+3869253,Brazil,target_strength,0.49609375
+3869253,South Korea,random_50_mean,0.4973333333333334
+3869253,South Korea,target_pagerank,0.4777777777777777
+3869253,South Korea,target_betweenness,0.4733333333333333
+3869253,South Korea,target_strength,0.48666666666666664
+3869254,Portugal,random_50_mean,0.492578125
+3869254,Portugal,target_pagerank,0.48828125
+3869254,Portugal,target_betweenness,0.453125
+3869254,Portugal,target_strength,0.48828125
+3869254,Switzerland,random_50_mean,0.49609375
+3869254,Switzerland,target_pagerank,0.4921875
+3869254,Switzerland,target_betweenness,0.453125
+3869254,Switzerland,target_strength,0.49609375
+3869321,Argentina,random_50_mean,0.49411764705882355
+3869321,Argentina,target_pagerank,0.48961937716262977
+3869321,Argentina,target_betweenness,0.4446366782006921
+3869321,Argentina,target_strength,0.4930795847750865
+3869321,Netherlands,random_50_mean,0.488515625
+3869321,Netherlands,target_pagerank,0.45703125
+3869321,Netherlands,target_betweenness,0.421875
+3869321,Netherlands,target_strength,0.44140625
+3869354,England,random_50_mean,0.49112244897959184
+3869354,England,target_pagerank,0.43877551020408156
+3869354,England,target_betweenness,0.3928571428571428
+3869354,England,target_strength,0.44897959183673464
+3869354,France,random_50_mean,0.48569444444444443
+3869354,France,target_pagerank,0.5
+3869354,France,target_betweenness,0.4305555555555555
+3869354,France,target_strength,0.4930555555555556
+3869420,Brazil,random_50_mean,0.49507812500000004
+3869420,Brazil,target_pagerank,0.44921875
+3869420,Brazil,target_betweenness,0.41796875
+3869420,Brazil,target_strength,0.4453125
+3869420,Croatia,random_50_mean,0.4914666666666667
+3869420,Croatia,target_pagerank,0.4466666666666667
+3869420,Croatia,target_betweenness,0.42444444444444446
+3869420,Croatia,target_strength,0.45555555555555566
+3869486,Morocco,random_50_mean,0.48469387755102034
+3869486,Morocco,target_pagerank,0.4642857142857143
+3869486,Morocco,target_betweenness,0.41326530612244894
+3869486,Morocco,target_strength,0.42346938775510196
+3869486,Portugal,random_50_mean,0.493046875
+3869486,Portugal,target_pagerank,0.44921875
+3869486,Portugal,target_betweenness,0.4296875
+3869486,Portugal,target_strength,0.45703125
+3869519,Argentina,random_50_mean,0.490703125
+3869519,Argentina,target_pagerank,0.47265625
+3869519,Argentina,target_betweenness,0.4375
+3869519,Argentina,target_strength,0.4765625
+3869519,Croatia,random_50_mean,0.49593750000000003
+3869519,Croatia,target_pagerank,0.453125
+3869519,Croatia,target_betweenness,0.4453125
+3869519,Croatia,target_strength,0.4609375
+3869552,France,random_50_mean,0.49443786982248533
+3869552,France,target_pagerank,0.49999999999999994
+3869552,France,target_betweenness,0.47041420118343197
+3869552,France,target_strength,0.4822485207100592
+3869552,Morocco,random_50_mean,0.488671875
+3869552,Morocco,target_pagerank,0.43359375
+3869552,Morocco,target_betweenness,0.390625
+3869552,Morocco,target_strength,0.4296875
+3869684,Croatia,random_50_mean,0.4964285714285714
+3869684,Croatia,target_pagerank,0.4693877551020408
+3869684,Croatia,target_betweenness,0.4438775510204082
+3869684,Croatia,target_strength,0.4744897959183674
+3869684,Morocco,random_50_mean,0.49562500000000004
+3869684,Morocco,target_pagerank,0.5
+3869684,Morocco,target_betweenness,0.48828125
+3869684,Morocco,target_strength,0.5
+3869685,Argentina,random_50_mean,0.482560553633218
+3869685,Argentina,target_pagerank,0.4273356401384083
+3869685,Argentina,target_betweenness,0.3892733564013841
+3869685,Argentina,target_strength,0.43425605536332185
+3869685,France,random_50_mean,0.49141868512110726
+3869685,France,target_pagerank,0.45501730103806237
+3869685,France,target_betweenness,0.43771626297577854
+3869685,France,target_strength,0.4342560553633218

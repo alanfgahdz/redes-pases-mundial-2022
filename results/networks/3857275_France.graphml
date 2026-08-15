@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d0" for="node" attr.name="name" attr.type="string"/>
+<graph edgedefault="directed"><node id="3543">
+  <data key="d0">Steve Mandanda</data>
+</node>
+<node id="5485">
+  <data key="d0">Raphaël Varane</data>
+</node>
+<node id="7439">
+  <data key="d0">Axel Disasi</data>
+</node>
+<node id="22097">
+  <data key="d0">Randal Kolo Muani</data>
+</node>
+<node id="11135">
+  <data key="d0">Ibrahima Konaté</data>
+</node>
+<node id="24778">
+  <data key="d0">Eduardo Camavinga</data>
+</node>
+<node id="8217">
+  <data key="d0">Kingsley Coman</data>
+</node>
+<node id="10481">
+  <data key="d0">Aurélien Djani Tchouaméni</data>
+</node>
+<node id="7153">
+  <data key="d0">Jordan Veretout</data>
+</node>
+<node id="11990">
+  <data key="d0">Youssouf Fofana</data>
+</node>
+<node id="7345">
+  <data key="d0">Mattéo Guendouzi Olié</data>
+</node>
+<node id="17592">
+  <data key="d0">William Saliba</data>
+</node>
+<node id="3009">
+  <data key="d0">Kylian Mbappé Lottin</data>
+</node>
+<node id="3026">
+  <data key="d0">Adrien Rabiot</data>
+</node>
+<node id="5487">
+  <data key="d0">Antoine Griezmann</data>
+</node>
+<node id="5477">
+  <data key="d0">Ousmane Dembélé</data>
+</node>
+<edge source="3543" target="5485">
+  <data key="d1">5</data>
+</edge>
+<edge source="3543" target="24778">
+  <data key="d1">2</data>
+</edge>
+<edge source="3543" target="11135">
+  <data key="d1">2</data>
+</edge>
+<edge source="3543" target="7153">
+  <data key="d1">1</data>
+</edge>
+<edge source="3543" target="10481">
+  <data key="d1">4</data>
+</edge>
+<edge source="3543" target="11990">
+  <data key="d1">1</data>
+</edge>
+<edge source="3543" target="8217">
+  <data key="d1">1</data>
+</edge>
+<edge source="3543" target="17592">
+  <data key="d1">2</data>
+</edge>
+<edge source="5485" target="7439">
+  <data key="d1">11</data>
+</edge>
+<edge source="5485" target="11135">
+  <data key="d1">7</data>
+</edge>
+<edge source="5485" target="3543">
+  <data key="d1">3</data>
+</edge>
+<edge source="5485" target="24778">
+  <data key="d1">1</data>
+</edge>
+<edge source="5485" target="10481">
+  <data key="d1">9</data>
+</edge>
+<edge source="5485" target="11990">
+  <data key="d1">7</data>
+</edge>
+<edge source="5485" target="8217">
+  <data key="d1">2</data>
+</edge>
+<edge source="5485" target="7153">
+  <data key="d1">1</data>
+</edge>
+<edge source="7439" target="22097">
+  <data key="d1">4</data>
+</edge>
+<edge source="7439" target="5485">
+  <data key="d1">6</data>
+</edge>
+<edge source="7439" target="8217">
+  <data key="d1">10</data>
+</edge>
+<edge source="7439" target="11990">
+  <data key="d1">4</data>
+</edge>
+<edge source="7439" target="10481">
+  <data key="d1">14</data>
+</edge>
+<edge source="7439" target="7345">
+  <data key="d1">3</data>
+</edge>
+<edge source="7439" target="7153">
+  <data key="d1">2</data>
+</edge>
+<edge source="7439" target="17592">
+  <data key="d1">8</data>
+</edge>
+<edge source="7439" target="24778">
+  <data key="d1">1</data>
+</edge>
+<edge source="7439" target="3009">
+  <data key="d1">1</data>
+</edge>
+<edge source="7439" target="5477">
+  <data key="d1">1</data>
+</edge>
+<edge source="7439" target="5487">
+  <data key="d1">1</data>
+</edge>
+<edge source="22097" target="7345">
+  <data key="d1">2</data>
+</edge>
+<edge source="22097" target="10481">
+  <data key="d1">1</data>
+</edge>
+<edge source="22097" target="11990">
+  <data key="d1">1</data>
+</edge>
+<edge source="22097" target="24778">
+  <data key="d1">2</data>
+</edge>
+<edge source="22097" target="7153">
+  <data key="d1">1</data>
+</edge>
+<edge source="22097" target="5485">
+  <data key="d1">1</data>
+</edge>
+<edge source="22097" target="7439">
+  <data key="d1">1</data>
+</edge>
+<edge source="22097" target="5487">
+  <data key="d1">1</data>
+</edge>
+<edge source="22097" target="3009">
+  <data key="d1">1</data>
+</edge>
+<edge source="22097" target="5477">
+  <data key="d1">1</data>
+</edge>
+<edge source="11135" target="24778">
+  <data key="d1">16</data>
+</edge>
+<edge source="11135" target="7439">
+  <data key="d1">1</data>
+</edge>
+<edge source="11135" target="5485">
+  <data key="d1">11</data>
+</edge>
+<edge source="11135" target="7153">
+  <data key="d1">3</data>
+</edge>
+<edge source="11135" target="10481">
+  <data key="d1">9</data>
+</edge>
+<edge source="11135" target="3543">
+  <data key="d1">3</data>
+</edge>
+<edge source="11135" target="7345">
+  <data key="d1">1</data>
+</edge>
+<edge source="11135" target="22097">
+  <data key="d1">2</data>
+</edge>
+<edge source="11135" target="11990">
+  <data key="d1">5</data>
+</edge>
+<edge source="11135" target="17592">
+  <data key="d1">4</data>
+</edge>
+<edge source="11135" target="3026">
+  <data key="d1">6</data>
+</edge>
+<edge source="11135" target="5487">
+  <data key="d1">3</data>
+</edge>
+<edge source="11135" target="3009">
+  <data key="d1">2</data>
+</edge>
+<edge source="24778" target="3543">
+  <data key="d1">1</data>
+</edge>
+<edge source="24778" target="11135">
+  <data key="d1">10</data>
+</edge>
+<edge source="24778" target="10481">
+  <data key="d1">15</data>
+</edge>
+<edge source="24778" target="22097">
+  <data key="d1">7</data>
+</edge>
+<edge source="24778" target="7153">
+  <data key="d1">7</data>
+</edge>
+<edge source="24778" target="7345">
+  <data key="d1">4</data>
+</edge>
+<edge source="24778" target="5485">
+  <data key="d1">1</data>
+</edge>
+<edge source="24778" target="11990">
+  <data key="d1">3</data>
+</edge>
+<edge source="24778" target="8217">
+  <data key="d1">1</data>
+</edge>
+<edge source="24778" target="3009">
+  <data key="d1">13</data>
+</edge>
+<edge source="24778" target="17592">
+  <data key="d1">3</data>
+</edge>
+<edge source="24778" target="3026">
+  <data key="d1">4</data>
+</edge>
+<edge source="24778" target="5487">
+  <data key="d1">1</data>
+</edge>
+<edge source="8217" target="10481">
+  <data key="d1">7</data>
+</edge>
+<edge source="8217" target="7345">
+  <data key="d1">2</data>
+</edge>
+<edge source="8217" target="5485">
+  <data key="d1">2</data>
+</edge>
+<edge source="8217" target="7439">
+  <data key="d1">3</data>
+</edge>
+<edge source="8217" target="7153">
+  <data key="d1">1</data>
+</edge>
+<edge source="8217" target="11990">
+  <data key="d1">1</data>
+</edge>
+<edge source="10481" target="24778">
+  <data key="d1">10</data>
+</edge>
+<edge source="10481" target="5485">
+  <data key="d1">7</data>
+</edge>
+<edge source="10481" target="11135">
+  <data key="d1">17</data>
+</edge>
+<edge source="10481" target="11990">
+  <data key="d1">11</data>
+</edge>
+<edge source="10481" target="7439">
+  <data key="d1">9</data>
+</edge>
+<edge source="10481" target="7153">
+  <data key="d1">7</data>
+</edge>
+<edge source="10481" target="8217">
+  <data key="d1">3</data>
+</edge>
+<edge source="10481" target="7345">
+  <data key="d1">6</data>
+</edge>
+<edge source="10481" target="17592">
+  <data key="d1">5</data>
+</edge>
+<edge source="10481" target="22097">
+  <data key="d1">1</data>
+</edge>
+<edge source="10481" target="3009">
+  <data key="d1">4</data>
+</edge>
+<edge source="10481" target="5487">
+  <data key="d1">4</data>
+</edge>
+<edge source="10481" target="3026">
+  <data key="d1">3</data>
+</edge>
+<edge source="10481" target="5477">
+  <data key="d1">2</data>
+</edge>
+<edge source="7153" target="24778">
+  <data key="d1">10</data>
+</edge>
+<edge source="7153" target="10481">
+  <data key="d1">8</data>
+</edge>
+<edge source="7153" target="11135">
+  <data key="d1">5</data>
+</edge>
+<edge source="7153" target="5485">
+  <data key="d1">2</data>
+</edge>
+<edge source="7153" target="7345">
+  <data key="d1">2</data>
+</edge>
+<edge source="7153" target="11990">
+  <data key="d1">1</data>
+</edge>
+<edge source="7153" target="22097">
+  <data key="d1">2</data>
+</edge>
+<edge source="7153" target="7439">
+  <data key="d1">2</data>
+</edge>
+<edge source="11990" target="7439">
+  <data key="d1">4</data>
+</edge>
+<edge source="11990" target="5485">
+  <data key="d1">4</data>
+</edge>
+<edge source="11990" target="8217">
+  <data key="d1">6</data>
+</edge>
+<edge source="11990" target="11135">
+  <data key="d1">6</data>
+</edge>
+<edge source="11990" target="3543">
+  <data key="d1">1</data>
+</edge>
+<edge source="11990" target="24778">
+  <data key="d1">2</data>
+</edge>
+<edge source="11990" target="17592">
+  <data key="d1">1</data>
+</edge>
+<edge source="11990" target="10481">
+  <data key="d1">1</data>
+</edge>
+<edge source="11990" target="3009">
+  <data key="d1">1</data>
+</edge>
+<edge source="11990" target="3026">
+  <data key="d1">1</data>
+</edge>
+<edge source="7345" target="22097">
+  <data key="d1">5</data>
+</edge>
+<edge source="7345" target="7153">
+  <data key="d1">7</data>
+</edge>
+<edge source="7345" target="24778">
+  <data key="d1">2</data>
+</edge>
+<edge source="7345" target="10481">
+  <data key="d1">6</data>
+</edge>
+<edge source="7345" target="5485">
+  <data key="d1">1</data>
+</edge>
+<edge source="7345" target="7439">
+  <data key="d1">2</data>
+</edge>
+<edge source="7345" target="17592">
+  <data key="d1">2</data>
+</edge>
+<edge source="7345" target="5487">
+  <data key="d1">2</data>
+</edge>
+<edge source="7345" target="11135">
+  <data key="d1">1</data>
+</edge>
+<edge source="17592" target="10481">
+  <data key="d1">8</data>
+</edge>
+<edge source="17592" target="11135">
+  <data key="d1">7</data>
+</edge>
+<edge source="17592" target="7345">
+  <data key="d1">5</data>
+</edge>
+<edge source="17592" target="11990">
+  <data key="d1">1</data>
+</edge>
+<edge source="17592" target="7439">
+  <data key="d1">3</data>
+</edge>
+<edge source="17592" target="3026">
+  <data key="d1">2</data>
+</edge>
+<edge source="17592" target="5487">
+  <data key="d1">3</data>
+</edge>
+<edge source="17592" target="5477">
+  <data key="d1">7</data>
+</edge>
+<edge source="17592" target="3543">
+  <data key="d1">1</data>
+</edge>
+<edge source="3009" target="24778">
+  <data key="d1">4</data>
+</edge>
+<edge source="3009" target="5487">
+  <data key="d1">8</data>
+</edge>
+<edge source="3009" target="3026">
+  <data key="d1">1</data>
+</edge>
+<edge source="3009" target="5477">
+  <data key="d1">2</data>
+</edge>
+<edge source="3009" target="11135">
+  <data key="d1">1</data>
+</edge>
+<edge source="3009" target="10481">
+  <data key="d1">1</data>
+</edge>
+<edge source="3026" target="7439">
+  <data key="d1">1</data>
+</edge>
+<edge source="3026" target="11990">
+  <data key="d1">1</data>
+</edge>
+<edge source="3026" target="10481">
+  <data key="d1">1</data>
+</edge>
+<edge source="3026" target="3009">
+  <data key="d1">2</data>
+</edge>
+<edge source="3026" target="24778">
+  <data key="d1">3</data>
+</edge>
+<edge source="3026" target="17592">
+  <data key="d1">1</data>
+</edge>
+<edge source="3026" target="5487">
+  <data key="d1">3</data>
+</edge>
+<edge source="3026" target="11135">
+  <data key="d1">1</data>
+</edge>
+<edge source="3026" target="5477">
+  <data key="d1">1</data>
+</edge>
+<edge source="5487" target="3026">
+  <data key="d1">2</data>
+</edge>
+<edge source="5487" target="7439">
+  <data key="d1">6</data>
+</edge>
+<edge source="5487" target="24778">
+  <data key="d1">7</data>
+</edge>
+<edge source="5487" target="11135">
+  <data key="d1">2</data>
+</edge>
+<edge source="5487" target="17592">
+  <data key="d1">2</data>
+</edge>
+<edge source="5487" target="3009">
+  <data key="d1">5</data>
+</edge>
+<edge source="5487" target="22097">
+  <data key="d1">4</data>
+</edge>
+<edge source="5487" target="5477">
+  <data key="d1">1</data>
+</edge>
+<edge source="5477" target="10481">
+  <data key="d1">1</data>
+</edge>
+<edge source="5477" target="7439">
+  <data key="d1">4</data>
+</edge>
+<edge source="5477" target="3026">
+  <data key="d1">2</data>
+</edge>
+<edge source="5477" target="5487">
+  <data key="d1">2</data>
+</edge>
+<edge source="5477" target="17592">
+  <data key="d1">1</data>
+</edge>
+<edge source="5477" target="24778">
+  <data key="d1">2</data>
+</edge>
+<edge source="5477" target="3009">
+  <data key="d1">1</data>
+</edge>
+</graph></graphml>

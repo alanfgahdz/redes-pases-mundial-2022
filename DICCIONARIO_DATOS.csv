@@ -1,0 +1,17 @@
+archivo,campo,descripcion
+pases_mundial_2022.csv,match_id,Identificador de partido
+pases_mundial_2022.csv,event_id,Identificador de evento
+pases_mundial_2022.csv,period,Periodo StatsBomb
+pases_mundial_2022.csv,minute,Minuto del evento
+pases_mundial_2022.csv,team,Equipo que realiza el pase
+pases_mundial_2022.csv,player_id,ID del emisor
+pases_mundial_2022.csv,recipient_id,ID del receptor
+pases_mundial_2022.csv,completed,Indicador de pase completado
+pases_mundial_2022.csv,segment_15m,Ventana temporal corregida
+metricas_red.csv,density,Densidad del grafo dirigido
+metricas_red.csv,avg_degree,Grado promedio
+metricas_red.csv,avg_clustering_undirected,Clustering de proyección no dirigida
+metricas_red.csv,avg_shortest_path_largest_scc,Longitud media en mayor SCC
+comunidades_metricas.csv,modularity,Modularidad de la partición
+robustez_resumen.csv,robustness_auc,AUC de conectividad bajo eliminación de nodos
+modelos_cv.csv,macro_f1,Macro F1 del fold

@@ -1,0 +1,2 @@
+﻿metric,n_networks,chi_square,p_value,kendalls_W,significant
+robustness_auc,128,281.8345323741007,8.489437021537676e-61,0.7339440947242206,True

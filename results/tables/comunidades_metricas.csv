@@ -1,0 +1,2749 @@
+﻿match_id,team,segment,algorithm,modularity,n_communities,largest_community
+3857254,Denmark,FULL,louvain,0.11722635975346017,3,7
+3857254,Denmark,FULL,greedy_modularity,0.12068656736591697,3,6
+3857254,Denmark,FULL,label_propagation,0.0,1,15
+3857254,Tunisia,FULL,louvain,0.17047619047619042,2,10
+3857254,Tunisia,FULL,greedy_modularity,0.17492063492063492,4,5
+3857254,Tunisia,FULL,label_propagation,0.1369564121945074,2,12
+3857255,Japan,FULL,louvain,0.13516230968112608,4,4
+3857255,Japan,FULL,greedy_modularity,0.13516230968112608,4,4
+3857255,Japan,FULL,label_propagation,0.0,1,15
+3857255,Spain,FULL,louvain,0.15920456285640974,4,5
+3857255,Spain,FULL,greedy_modularity,0.15920456285640974,4,5
+3857255,Spain,FULL,label_propagation,0.0,1,16
+3857256,Serbia,FULL,louvain,0.17519876365085207,3,7
+3857256,Serbia,FULL,greedy_modularity,0.17519876365085207,3,7
+3857256,Serbia,FULL,label_propagation,0.0,1,16
+3857256,Switzerland,FULL,louvain,0.1574225667412877,2,8
+3857256,Switzerland,FULL,greedy_modularity,0.15311236593270738,2,8
+3857256,Switzerland,FULL,label_propagation,0.0,1,15
+3857257,Australia,FULL,louvain,0.13140885302641725,3,7
+3857257,Australia,FULL,greedy_modularity,0.13691332541022913,4,5
+3857257,Australia,FULL,label_propagation,0.0,1,15
+3857257,Denmark,FULL,louvain,0.16199942545245616,3,8
+3857257,Denmark,FULL,greedy_modularity,0.16749928181557022,3,6
+3857257,Denmark,FULL,label_propagation,0.0,1,16
+3857258,Brazil,FULL,louvain,0.14031687898637274,4,5
+3857258,Brazil,FULL,greedy_modularity,0.13741347441320936,3,6
+3857258,Brazil,FULL,label_propagation,0.0,1,16
+3857258,Serbia,FULL,louvain,0.1487772014837542,2,9
+3857258,Serbia,FULL,greedy_modularity,0.1487772014837542,2,9
+3857258,Serbia,FULL,label_propagation,0.0,1,16
+3857259,Cameroon,FULL,louvain,0.17522579290065116,3,8
+3857259,Cameroon,FULL,greedy_modularity,0.17760843310228946,3,9
+3857259,Cameroon,FULL,label_propagation,1.1102230246251565e-16,1,16
+3857259,Serbia,FULL,louvain,0.1154358459254083,3,7
+3857259,Serbia,FULL,greedy_modularity,0.11788147436457323,3,7
+3857259,Serbia,FULL,label_propagation,0.0,1,16
+3857260,Mexico,FULL,louvain,0.138225838784162,3,7
+3857260,Mexico,FULL,greedy_modularity,0.138225838784162,3,7
+3857260,Mexico,FULL,label_propagation,0.0,1,16
+3857260,Saudi Arabia,FULL,louvain,0.12850728026357744,3,6
+3857260,Saudi Arabia,FULL,greedy_modularity,0.12850728026357744,3,6
+3857260,Saudi Arabia,FULL,label_propagation,0.0,1,15
+3857261,England,FULL,louvain,0.1448747420775713,4,5
+3857261,England,FULL,greedy_modularity,0.14895081570522775,4,6
+3857261,England,FULL,label_propagation,0.0,1,16
+3857261,Wales,FULL,louvain,0.08290265863924559,3,7
+3857261,Wales,FULL,greedy_modularity,0.08045180883371522,3,6
+3857261,Wales,FULL,label_propagation,0.0,1,16
+3857262,Portugal,FULL,louvain,0.13441063838740902,3,7
+3857262,Portugal,FULL,greedy_modularity,0.1366830787358498,3,7
+3857262,Portugal,FULL,label_propagation,0.0,1,16
+3857262,South Korea,FULL,louvain,0.1424838449534462,3,5
+3857262,South Korea,FULL,greedy_modularity,0.1424838449534462,3,5
+3857262,South Korea,FULL,label_propagation,0.0,1,14
+3857263,Germany,FULL,louvain,0.15377121196018,3,6
+3857263,Germany,FULL,greedy_modularity,0.15377121196018,3,6
+3857263,Germany,FULL,label_propagation,0.0,1,16
+3857263,Spain,FULL,louvain,0.16282282300259815,3,7
+3857263,Spain,FULL,greedy_modularity,0.16985698207636402,3,7
+3857263,Spain,FULL,label_propagation,0.0,1,15
+3857264,Argentina,FULL,louvain,0.13623005938945534,3,9
+3857264,Argentina,FULL,greedy_modularity,0.13191069303331793,3,8
+3857264,Argentina,FULL,label_propagation,0.0,1,16
+3857264,Poland,FULL,louvain,0.129697428775828,2,8
+3857264,Poland,FULL,greedy_modularity,0.16319488280099315,3,7
+3857264,Poland,FULL,label_propagation,0.0,1,16
+3857265,Mexico,FULL,louvain,0.09585063544344892,3,6
+3857265,Mexico,FULL,greedy_modularity,0.09025025004058247,3,7
+3857265,Mexico,FULL,label_propagation,0.0,1,14
+3857265,Poland,FULL,louvain,0.1854399904592955,4,5
+3857265,Poland,FULL,greedy_modularity,0.1854399904592955,4,5
+3857265,Poland,FULL,label_propagation,0.0,1,14
+3857266,Denmark,FULL,louvain,0.11566154261879957,3,8
+3857266,Denmark,FULL,greedy_modularity,0.11566154261879957,3,8
+3857266,Denmark,FULL,label_propagation,0.0,1,15
+3857266,France,FULL,louvain,0.12618209348989304,3,7
+3857266,France,FULL,greedy_modularity,0.12618209348989304,3,7
+3857266,France,FULL,label_propagation,1.1102230246251565e-16,1,15
+3857267,Ecuador,FULL,louvain,0.13593907389884316,2,10
+3857267,Ecuador,FULL,greedy_modularity,0.13593907389884316,2,10
+3857267,Ecuador,FULL,label_propagation,1.1102230246251565e-16,1,15
+3857267,Senegal,FULL,louvain,0.15370627520994518,3,6
+3857267,Senegal,FULL,greedy_modularity,0.15370627520994518,3,6
+3857267,Senegal,FULL,label_propagation,1.1102230246251565e-16,1,13
+3857268,Belgium,FULL,louvain,0.18526703408537815,3,7
+3857268,Belgium,FULL,greedy_modularity,0.18526703408537815,3,7
+3857268,Belgium,FULL,label_propagation,0.0,1,15
+3857268,Canada,FULL,louvain,0.18325756680617655,2,9
+3857268,Canada,FULL,greedy_modularity,0.18325756680617655,2,9
+3857268,Canada,FULL,label_propagation,0.0,1,16
+3857269,Brazil,FULL,louvain,0.1391582927768636,3,7
+3857269,Brazil,FULL,greedy_modularity,0.1391582927768636,3,7
+3857269,Brazil,FULL,label_propagation,1.1102230246251565e-16,1,16
+3857269,Switzerland,FULL,louvain,0.1347961612367892,4,7
+3857269,Switzerland,FULL,greedy_modularity,0.1347961612367892,4,7
+3857269,Switzerland,FULL,label_propagation,0.0,1,16
+3857270,Portugal,FULL,louvain,0.11725170068027216,4,6
+3857270,Portugal,FULL,greedy_modularity,0.1168308390022676,4,5
+3857270,Portugal,FULL,label_propagation,0.0,1,16
+3857270,Uruguay,FULL,louvain,0.11014422344154855,4,6
+3857270,Uruguay,FULL,greedy_modularity,0.11014422344154855,4,6
+3857270,Uruguay,FULL,label_propagation,0.0,1,16
+3857271,England,FULL,louvain,0.12231544106548599,3,6
+3857271,England,FULL,greedy_modularity,0.11553037109445191,3,6
+3857271,England,FULL,label_propagation,0.0,1,16
+3857271,Iran,FULL,louvain,0.17465843652376833,4,6
+3857271,Iran,FULL,greedy_modularity,0.18361624449546465,4,8
+3857271,Iran,FULL,label_propagation,0.0,1,17
+3857272,England,FULL,louvain,0.10001800000000007,3,6
+3857272,England,FULL,greedy_modularity,0.10001800000000007,3,6
+3857272,England,FULL,label_propagation,0.0,1,14
+3857272,United States,FULL,louvain,0.18691470424754977,4,5
+3857272,United States,FULL,greedy_modularity,0.18691470424754977,4,5
+3857272,United States,FULL,label_propagation,0.0,1,15
+3857273,Iran,FULL,louvain,0.17957848978245256,3,8
+3857273,Iran,FULL,greedy_modularity,0.18631256185837097,3,8
+3857273,Iran,FULL,label_propagation,0.0,1,16
+3857273,Wales,FULL,louvain,0.09756103917766515,3,6
+3857273,Wales,FULL,greedy_modularity,0.09756103917766515,3,6
+3857273,Wales,FULL,label_propagation,0.0,1,15
+3857274,Ecuador,FULL,louvain,0.08660314553735611,3,6
+3857274,Ecuador,FULL,greedy_modularity,0.08660314553735611,3,6
+3857274,Ecuador,FULL,label_propagation,0.0,1,14
+3857274,Netherlands,FULL,louvain,0.14236122748971744,3,6
+3857274,Netherlands,FULL,greedy_modularity,0.14236122748971744,3,6
+3857274,Netherlands,FULL,label_propagation,0.0,1,15
+3857275,France,FULL,louvain,0.12169282229264118,4,6
+3857275,France,FULL,greedy_modularity,0.12169282229264118,4,6
+3857275,France,FULL,label_propagation,0.0,1,16
+3857275,Tunisia,FULL,louvain,0.18528925619834713,3,8
+3857275,Tunisia,FULL,greedy_modularity,0.18528925619834713,3,8
+3857275,Tunisia,FULL,label_propagation,0.0,1,14
+3857276,Canada,FULL,louvain,0.11495876736111113,4,5
+3857276,Canada,FULL,greedy_modularity,0.11495876736111113,4,5
+3857276,Canada,FULL,label_propagation,0.0,1,16
+3857276,Morocco,FULL,louvain,0.15721644120707592,4,6
+3857276,Morocco,FULL,greedy_modularity,0.15885535900104053,4,5
+3857276,Morocco,FULL,label_propagation,0.0,1,16
+3857277,Croatia,FULL,louvain,0.110424444851605,4,5
+3857277,Croatia,FULL,greedy_modularity,0.110424444851605,4,5
+3857277,Croatia,FULL,label_propagation,0.0,1,15
+3857277,Morocco,FULL,louvain,0.16706769240957609,3,8
+3857277,Morocco,FULL,greedy_modularity,0.16706769240957609,3,8
+3857277,Morocco,FULL,label_propagation,0.0,1,15
+3857278,Iran,FULL,louvain,0.14768198806960228,2,11
+3857278,Iran,FULL,greedy_modularity,0.14154043216752063,3,7
+3857278,Iran,FULL,label_propagation,0.0,1,16
+3857278,United States,FULL,louvain,0.1374809892217153,4,7
+3857278,United States,FULL,greedy_modularity,0.1374809892217153,4,7
+3857278,United States,FULL,label_propagation,1.1102230246251565e-16,1,16
+3857279,Australia,FULL,louvain,0.1145385091087119,4,5
+3857279,Australia,FULL,greedy_modularity,0.1145385091087119,4,5
+3857279,Australia,FULL,label_propagation,0.0,1,16
+3857279,France,FULL,louvain,0.0950162197231833,2,8
+3857279,France,FULL,greedy_modularity,0.08909061418685116,3,8
+3857279,France,FULL,label_propagation,0.0,1,15
+3857280,Brazil,FULL,louvain,0.2112903594970703,3,7
+3857280,Brazil,FULL,greedy_modularity,0.2112903594970703,3,7
+3857280,Brazil,FULL,label_propagation,0.0,1,16
+3857280,Cameroon,FULL,louvain,0.16408332816665627,2,10
+3857280,Cameroon,FULL,greedy_modularity,0.16753208506417006,3,6
+3857280,Cameroon,FULL,label_propagation,0.0,1,14
+3857281,Canada,FULL,louvain,0.11951416198440581,3,6
+3857281,Canada,FULL,greedy_modularity,0.11715775858909033,3,7
+3857281,Canada,FULL,label_propagation,0.0,1,16
+3857281,Croatia,FULL,louvain,0.17374097951113238,3,8
+3857281,Croatia,FULL,greedy_modularity,0.1675250560913089,3,8
+3857281,Croatia,FULL,label_propagation,0.02337187205853616,2,13
+3857282,United States,FULL,louvain,0.16083764792899405,3,6
+3857282,United States,FULL,greedy_modularity,0.16083764792899405,3,6
+3857282,United States,FULL,label_propagation,0.0,1,16
+3857282,Wales,FULL,louvain,0.14752743188799256,3,6
+3857282,Wales,FULL,greedy_modularity,0.14752743188799256,3,6
+3857282,Wales,FULL,label_propagation,0.0,1,15
+3857283,Belgium,FULL,louvain,0.12237264812946802,2,9
+3857283,Belgium,FULL,greedy_modularity,0.12718603350730226,3,7
+3857283,Belgium,FULL,label_propagation,0.0,1,16
+3857283,Morocco,FULL,louvain,0.1560720659471403,3,9
+3857283,Morocco,FULL,greedy_modularity,0.1560720659471403,3,9
+3857283,Morocco,FULL,label_propagation,0.0,1,16
+3857284,Germany,FULL,louvain,0.10375070064985877,3,6
+3857284,Germany,FULL,greedy_modularity,0.08984483355620217,3,7
+3857284,Germany,FULL,label_propagation,0.0,1,16
+3857284,Japan,FULL,louvain,0.14798269334775552,3,6
+3857284,Japan,FULL,greedy_modularity,0.14242293131422393,3,6
+3857284,Japan,FULL,label_propagation,1.1102230246251565e-16,1,16
+3857285,Netherlands,FULL,louvain,0.1318105005535808,3,6
+3857285,Netherlands,FULL,greedy_modularity,0.1318105005535808,3,6
+3857285,Netherlands,FULL,label_propagation,0.0,1,14
+3857285,Senegal,FULL,louvain,0.12219020416441315,4,5
+3857285,Senegal,FULL,greedy_modularity,0.12219020416441315,4,5
+3857285,Senegal,FULL,label_propagation,0.0,1,15
+3857286,Ecuador,FULL,louvain,0.13623381772976678,3,6
+3857286,Ecuador,FULL,greedy_modularity,0.12381847993827166,2,8
+3857286,Ecuador,FULL,label_propagation,1.1102230246251565e-16,1,15
+3857286,Qatar,FULL,louvain,0.09376456237493486,3,6
+3857286,Qatar,FULL,greedy_modularity,0.08364970806721306,3,5
+3857286,Qatar,FULL,label_propagation,0.0,1,13
+3857287,South Korea,FULL,louvain,0.1031931558997086,2,8
+3857287,South Korea,FULL,greedy_modularity,0.1031931558997086,2,8
+3857287,South Korea,FULL,label_propagation,0.0,1,14
+3857287,Uruguay,FULL,louvain,0.10993684210526314,3,6
+3857287,Uruguay,FULL,greedy_modularity,0.10736398891966757,3,7
+3857287,Uruguay,FULL,label_propagation,0.0,1,15
+3857288,Australia,FULL,louvain,0.1583994885183015,4,8
+3857288,Australia,FULL,greedy_modularity,0.15117347754275673,3,7
+3857288,Australia,FULL,label_propagation,0.0,1,16
+3857288,Tunisia,FULL,louvain,0.100730422965857,3,10
+3857288,Tunisia,FULL,greedy_modularity,0.1016404183552137,4,6
+3857288,Tunisia,FULL,label_propagation,1.1102230246251565e-16,1,15
+3857289,Argentina,FULL,louvain,0.13998614151542968,3,6
+3857289,Argentina,FULL,greedy_modularity,0.13856498481745638,3,6
+3857289,Argentina,FULL,label_propagation,0.0,1,16
+3857289,Mexico,FULL,louvain,0.1467765322022161,3,6
+3857289,Mexico,FULL,greedy_modularity,0.15680726281163437,2,8
+3857289,Mexico,FULL,label_propagation,0.0,1,15
+3857290,Cameroon,FULL,louvain,0.15366477272727272,4,6
+3857290,Cameroon,FULL,greedy_modularity,0.14133264462809914,3,6
+3857290,Cameroon,FULL,label_propagation,0.0,1,15
+3857290,Switzerland,FULL,louvain,0.10208167663430902,3,8
+3857290,Switzerland,FULL,greedy_modularity,0.10208167663430902,3,8
+3857290,Switzerland,FULL,label_propagation,0.0,1,16
+3857291,Costa Rica,FULL,louvain,0.17435100054083288,4,6
+3857291,Costa Rica,FULL,greedy_modularity,0.17691995673336935,4,5
+3857291,Costa Rica,FULL,label_propagation,0.0,1,16
+3857291,Spain,FULL,louvain,0.17138616671954393,3,6
+3857291,Spain,FULL,greedy_modularity,0.165370437126319,3,6
+3857291,Spain,FULL,label_propagation,0.0,1,16
+3857292,Costa Rica,FULL,louvain,0.12747346756595915,3,8
+3857292,Costa Rica,FULL,greedy_modularity,0.12747346756595915,3,8
+3857292,Costa Rica,FULL,label_propagation,0.0,1,16
+3857292,Germany,FULL,louvain,0.077599478059974,3,7
+3857292,Germany,FULL,greedy_modularity,0.07209631759693097,2,9
+3857292,Germany,FULL,label_propagation,1.1102230246251565e-16,1,16
+3857293,Ghana,FULL,louvain,0.11441718207465278,2,9
+3857293,Ghana,FULL,greedy_modularity,0.11441718207465278,2,9
+3857293,Ghana,FULL,label_propagation,0.0,1,16
+3857293,Uruguay,FULL,louvain,0.1349135068228475,3,6
+3857293,Uruguay,FULL,greedy_modularity,0.10993539427605364,2,8
+3857293,Uruguay,FULL,label_propagation,0.0,1,16
+3857294,Netherlands,FULL,louvain,0.14163481234173644,2,8
+3857294,Netherlands,FULL,greedy_modularity,0.1411643898216696,3,7
+3857294,Netherlands,FULL,label_propagation,0.0,1,16
+3857294,Qatar,FULL,louvain,0.12051385062748696,3,6
+3857294,Qatar,FULL,greedy_modularity,0.12051385062748696,3,6
+3857294,Qatar,FULL,label_propagation,0.0,1,16
+3857295,Costa Rica,FULL,louvain,0.15884426206068236,3,5
+3857295,Costa Rica,FULL,greedy_modularity,0.1540936257828363,2,7
+3857295,Costa Rica,FULL,label_propagation,1.1102230246251565e-16,1,14
+3857295,Japan,FULL,louvain,0.08736394110805859,2,11
+3857295,Japan,FULL,greedy_modularity,0.08228704960591077,3,7
+3857295,Japan,FULL,label_propagation,0.0,1,16
+3857296,Belgium,FULL,louvain,0.15636308754650685,3,8
+3857296,Belgium,FULL,greedy_modularity,0.17322765212023786,3,6
+3857296,Belgium,FULL,label_propagation,0.0,1,16
+3857296,Croatia,FULL,louvain,0.12772524943602476,3,7
+3857296,Croatia,FULL,greedy_modularity,0.15564770094929523,3,6
+3857296,Croatia,FULL,label_propagation,0.0,1,14
+3857297,Poland,FULL,louvain,0.1508847512708517,2,9
+3857297,Poland,FULL,greedy_modularity,0.15339663988312635,3,5
+3857297,Poland,FULL,label_propagation,0.1411726122150832,2,10
+3857297,Saudi Arabia,FULL,louvain,0.08244988938654488,3,8
+3857297,Saudi Arabia,FULL,greedy_modularity,0.08079800603041973,4,7
+3857297,Saudi Arabia,FULL,label_propagation,0.0,1,16
+3857298,Ghana,FULL,louvain,0.14651980583900226,4,6
+3857298,Ghana,FULL,greedy_modularity,0.14651980583900226,4,6
+3857298,Ghana,FULL,label_propagation,0.0,1,16
+3857298,Portugal,FULL,louvain,0.07624270592206794,2,9
+3857298,Portugal,FULL,greedy_modularity,0.08221661603009262,3,7
+3857298,Portugal,FULL,label_propagation,0.0,1,16
+3857299,Ghana,FULL,louvain,0.10216094748148563,3,5
+3857299,Ghana,FULL,greedy_modularity,0.09768782859404147,3,6
+3857299,Ghana,FULL,label_propagation,0.0,1,15
+3857299,South Korea,FULL,louvain,0.08736711900755419,3,7
+3857299,South Korea,FULL,greedy_modularity,0.057720651724290285,3,5
+3857299,South Korea,FULL,label_propagation,0.0,1,15
+3857300,Argentina,FULL,louvain,0.1584384063397829,3,5
+3857300,Argentina,FULL,greedy_modularity,0.1584384063397829,3,5
+3857300,Argentina,FULL,label_propagation,0.0,1,15
+3857300,Saudi Arabia,FULL,louvain,0.11688010513025335,2,10
+3857300,Saudi Arabia,FULL,greedy_modularity,0.1198691025277642,3,8
+3857300,Saudi Arabia,FULL,label_propagation,0.0,1,15
+3857301,Qatar,FULL,louvain,0.1061933396416471,4,6
+3857301,Qatar,FULL,greedy_modularity,0.10258768047373405,3,5
+3857301,Qatar,FULL,label_propagation,1.1102230246251565e-16,1,15
+3857301,Senegal,FULL,louvain,0.1956742752197298,3,6
+3857301,Senegal,FULL,greedy_modularity,0.1946623001817807,3,6
+3857301,Senegal,FULL,label_propagation,0.1806000637169469,2,10
+3869117,Netherlands,FULL,louvain,0.15635433299462914,3,6
+3869117,Netherlands,FULL,greedy_modularity,0.15635433299462914,3,6
+3869117,Netherlands,FULL,label_propagation,1.1102230246251565e-16,1,15
+3869117,United States,FULL,louvain,0.1530274978815346,3,9
+3869117,United States,FULL,greedy_modularity,0.1530274978815346,3,9
+3869117,United States,FULL,label_propagation,0.0,1,16
+3869118,England,FULL,louvain,0.18564651091557138,2,10
+3869118,England,FULL,greedy_modularity,0.18564651091557138,2,10
+3869118,England,FULL,label_propagation,0.0,1,16
+3869118,Senegal,FULL,louvain,0.10403626987702366,2,10
+3869118,Senegal,FULL,greedy_modularity,0.14165284820136306,3,9
+3869118,Senegal,FULL,label_propagation,0.0,1,16
+3869151,Argentina,FULL,louvain,0.12810915469332596,3,7
+3869151,Argentina,FULL,greedy_modularity,0.12810915469332596,3,7
+3869151,Argentina,FULL,label_propagation,0.0,1,16
+3869151,Australia,FULL,louvain,0.13439941406250003,4,5
+3869151,Australia,FULL,greedy_modularity,0.13439941406250003,4,5
+3869151,Australia,FULL,label_propagation,0.0,1,16
+3869152,France,FULL,louvain,0.15488873639839232,3,6
+3869152,France,FULL,greedy_modularity,0.13662778159004016,3,8
+3869152,France,FULL,label_propagation,0.0,1,15
+3869152,Poland,FULL,louvain,0.16008335557766512,4,5
+3869152,Poland,FULL,greedy_modularity,0.16008335557766512,4,5
+3869152,Poland,FULL,label_propagation,1.1102230246251565e-16,1,16
+3869219,Croatia,FULL,louvain,0.1049915556389566,2,11
+3869219,Croatia,FULL,greedy_modularity,0.1053900275455288,3,9
+3869219,Croatia,FULL,label_propagation,0.0,1,17
+3869219,Japan,FULL,louvain,0.18810758774513928,3,6
+3869219,Japan,FULL,greedy_modularity,0.18810758774513928,3,6
+3869219,Japan,FULL,label_propagation,0.0,1,16
+3869220,Morocco,FULL,louvain,0.22138400000000003,4,5
+3869220,Morocco,FULL,greedy_modularity,0.22138400000000003,4,5
+3869220,Morocco,FULL,label_propagation,0.0,1,16
+3869220,Spain,FULL,louvain,0.09002766927083337,3,8
+3869220,Spain,FULL,greedy_modularity,0.09002766927083337,3,8
+3869220,Spain,FULL,label_propagation,0.0,1,17
+3869253,Brazil,FULL,louvain,0.1746619385933149,3,6
+3869253,Brazil,FULL,greedy_modularity,0.18277010575734495,4,6
+3869253,Brazil,FULL,label_propagation,0.0,1,16
+3869253,South Korea,FULL,louvain,0.11022350116517199,2,8
+3869253,South Korea,FULL,greedy_modularity,0.10997634347856791,2,9
+3869253,South Korea,FULL,label_propagation,0.0,1,15
+3869254,Portugal,FULL,louvain,0.1500741348887364,3,7
+3869254,Portugal,FULL,greedy_modularity,0.1500741348887364,3,7
+3869254,Portugal,FULL,label_propagation,0.1464439760807764,2,9
+3869254,Switzerland,FULL,louvain,0.12878953733241588,3,6
+3869254,Switzerland,FULL,greedy_modularity,0.12878953733241588,3,6
+3869254,Switzerland,FULL,label_propagation,0.0,1,16
+3869321,Argentina,FULL,louvain,0.14263674763531126,4,6
+3869321,Argentina,FULL,greedy_modularity,0.13786303779600725,4,6
+3869321,Argentina,FULL,label_propagation,0.0,1,17
+3869321,Netherlands,FULL,louvain,0.0883340872414299,3,8
+3869321,Netherlands,FULL,greedy_modularity,0.10113116778326571,3,7
+3869321,Netherlands,FULL,label_propagation,0.0,1,16
+3869354,England,FULL,louvain,0.08118395190195395,3,5
+3869354,England,FULL,greedy_modularity,0.08118395190195395,3,5
+3869354,England,FULL,label_propagation,0.0,1,14
+3869354,France,FULL,louvain,0.1475172888161808,3,5
+3869354,France,FULL,greedy_modularity,0.1475172888161808,3,5
+3869354,France,FULL,label_propagation,0.0,1,12
+3869420,Brazil,FULL,louvain,0.14422000263464943,3,7
+3869420,Brazil,FULL,greedy_modularity,0.14531620497572356,3,7
+3869420,Brazil,FULL,label_propagation,0.0,1,16
+3869420,Croatia,FULL,louvain,0.08675404889780344,3,6
+3869420,Croatia,FULL,greedy_modularity,0.08675404889780344,3,6
+3869420,Croatia,FULL,label_propagation,0.0,1,15
+3869486,Morocco,FULL,louvain,0.18166646975425332,3,5
+3869486,Morocco,FULL,greedy_modularity,0.17670427693761814,3,6
+3869486,Morocco,FULL,label_propagation,0.0,1,14
+3869486,Portugal,FULL,louvain,0.12550203449148256,3,7
+3869486,Portugal,FULL,greedy_modularity,0.12550203449148256,3,7
+3869486,Portugal,FULL,label_propagation,0.0,1,16
+3869519,Argentina,FULL,louvain,0.1680464092880996,3,7
+3869519,Argentina,FULL,greedy_modularity,0.1680464092880996,3,7
+3869519,Argentina,FULL,label_propagation,0.0,1,16
+3869519,Croatia,FULL,louvain,0.10890102118208789,2,10
+3869519,Croatia,FULL,greedy_modularity,0.10890102118208789,2,10
+3869519,Croatia,FULL,label_propagation,0.0,1,16
+3869552,France,FULL,louvain,0.16131729690754687,3,5
+3869552,France,FULL,greedy_modularity,0.16131729690754687,3,5
+3869552,France,FULL,label_propagation,0.0,1,13
+3869552,Morocco,FULL,louvain,0.0990687569012404,2,9
+3869552,Morocco,FULL,greedy_modularity,0.10046597889515838,3,7
+3869552,Morocco,FULL,label_propagation,0.0,1,16
+3869684,Croatia,FULL,louvain,0.08256495140643728,2,9
+3869684,Croatia,FULL,greedy_modularity,0.08919889373757925,3,6
+3869684,Croatia,FULL,label_propagation,0.0,1,14
+3869684,Morocco,FULL,louvain,0.15493025985002237,2,9
+3869684,Morocco,FULL,greedy_modularity,0.15493025985002237,2,9
+3869684,Morocco,FULL,label_propagation,1.1102230246251565e-16,1,16
+3869685,Argentina,FULL,louvain,0.13959661989795916,4,5
+3869685,Argentina,FULL,greedy_modularity,0.13959661989795916,4,5
+3869685,Argentina,FULL,label_propagation,0.0,1,17
+3869685,France,FULL,louvain,0.11820435770562124,3,6
+3869685,France,FULL,greedy_modularity,0.11820435770562124,3,6
+3869685,France,FULL,label_propagation,0.0,1,17
+3857254,Denmark,00-15,louvain,0.2506377551020409,3,5
+3857254,Denmark,00-15,greedy_modularity,0.21364795918367363,2,8
+3857254,Denmark,00-15,label_propagation,0.17283163265306123,2,9
+3857254,Denmark,15-30,louvain,0.18210190158223255,3,4
+3857254,Denmark,15-30,greedy_modularity,0.18210190158223255,3,4
+3857254,Denmark,15-30,label_propagation,1.1102230246251565e-16,1,11
+3857254,Denmark,30-45,louvain,0.1268536781357294,3,5
+3857254,Denmark,30-45,greedy_modularity,0.1268536781357294,3,5
+3857254,Denmark,30-45,label_propagation,0.0,1,12
+3857254,Denmark,45-60,louvain,0.18668552812071332,3,5
+3857254,Denmark,45-60,greedy_modularity,0.18668552812071332,3,5
+3857254,Denmark,45-60,label_propagation,0.13061556927297668,2,8
+3857254,Denmark,60-75,louvain,0.13872452333990795,3,5
+3857254,Denmark,60-75,greedy_modularity,0.1380670611439842,3,6
+3857254,Denmark,60-75,label_propagation,0.0,1,13
+3857254,Denmark,75-90,louvain,0.24144559784698189,2,7
+3857254,Denmark,75-90,greedy_modularity,0.24144559784698189,2,7
+3857254,Denmark,75-90,label_propagation,0.24144559784698189,2,7
+3857254,Tunisia,00-15,louvain,0.2154663518299882,3,5
+3857254,Tunisia,00-15,greedy_modularity,0.2154663518299882,3,5
+3857254,Tunisia,00-15,label_propagation,0.2154663518299882,3,5
+3857254,Tunisia,15-30,louvain,0.22938271604938265,3,5
+3857254,Tunisia,15-30,greedy_modularity,0.22938271604938265,3,5
+3857254,Tunisia,15-30,label_propagation,0.22938271604938265,3,5
+3857254,Tunisia,30-45,louvain,0.23119065010956902,3,5
+3857254,Tunisia,30-45,greedy_modularity,0.23119065010956902,3,5
+3857254,Tunisia,30-45,label_propagation,0.1880934989043097,2,8
+3857254,Tunisia,45-60,louvain,0.20757396449704144,4,4
+3857254,Tunisia,45-60,greedy_modularity,0.20757396449704144,4,4
+3857254,Tunisia,45-60,label_propagation,0.0,1,11
+3857254,Tunisia,60-75,louvain,0.2214604591836735,4,4
+3857254,Tunisia,60-75,greedy_modularity,0.2214604591836735,4,4
+3857254,Tunisia,60-75,label_propagation,1.1102230246251565e-16,1,12
+3857254,Tunisia,75-90,louvain,0.30571428571428566,3,5
+3857254,Tunisia,75-90,greedy_modularity,0.3057142857142857,3,7
+3857254,Tunisia,75-90,label_propagation,0.27102040816326534,2,8
+3857255,Japan,00-15,louvain,0.36880165289256195,3,4
+3857255,Japan,00-15,greedy_modularity,0.36880165289256195,3,4
+3857255,Japan,00-15,label_propagation,0.30681818181818177,4,4
+3857255,Japan,15-30,louvain,0.24227481919789606,3,4
+3857255,Japan,15-30,greedy_modularity,0.24227481919789606,3,4
+3857255,Japan,15-30,label_propagation,0.20479947403024323,2,7
+3857255,Japan,30-45,louvain,0.29500000000000004,3,4
+3857255,Japan,30-45,greedy_modularity,0.29500000000000004,3,4
+3857255,Japan,30-45,label_propagation,0.2934375,4,4
+3857255,Japan,45-60,louvain,0.15824099722991686,4,3
+3857255,Japan,45-60,greedy_modularity,0.17209141274238224,3,4
+3857255,Japan,45-60,label_propagation,0.132617728531856,2,7
+3857255,Japan,60-75,louvain,0.2361111111111111,3,4
+3857255,Japan,60-75,greedy_modularity,0.2361111111111111,3,4
+3857255,Japan,60-75,label_propagation,0.0,1,10
+3857255,Japan,75-90,louvain,0.3647959183673469,3,4
+3857255,Japan,75-90,greedy_modularity,0.3647959183673469,3,4
+3857255,Japan,75-90,label_propagation,0.3647959183673469,3,4
+3857255,Spain,00-15,louvain,0.14392122206792068,2,7
+3857255,Spain,00-15,greedy_modularity,0.14392122206792068,2,7
+3857255,Spain,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857255,Spain,15-30,louvain,0.1370672457766218,2,7
+3857255,Spain,15-30,greedy_modularity,0.11016135956162726,3,5
+3857255,Spain,15-30,label_propagation,0.0,1,11
+3857255,Spain,30-45,louvain,0.15209190672153633,3,4
+3857255,Spain,30-45,greedy_modularity,0.15209190672153633,3,4
+3857255,Spain,30-45,label_propagation,0.0,1,11
+3857255,Spain,45-60,louvain,0.1258544921875,3,6
+3857255,Spain,45-60,greedy_modularity,0.1258544921875,3,6
+3857255,Spain,45-60,label_propagation,0.0,1,11
+3857255,Spain,60-75,louvain,0.180296050929041,2,7
+3857255,Spain,60-75,greedy_modularity,0.180296050929041,2,7
+3857255,Spain,60-75,label_propagation,1.1102230246251565e-16,1,13
+3857255,Spain,75-90,louvain,0.1778622561546642,2,7
+3857255,Spain,75-90,greedy_modularity,0.1778622561546642,2,7
+3857255,Spain,75-90,label_propagation,0.0,1,11
+3857256,Serbia,00-15,louvain,0.2127777777777778,3,5
+3857256,Serbia,00-15,greedy_modularity,0.1831944444444444,2,7
+3857256,Serbia,00-15,label_propagation,0.0,1,11
+3857256,Serbia,15-30,louvain,0.21612456747404843,3,5
+3857256,Serbia,15-30,greedy_modularity,0.21612456747404843,3,5
+3857256,Serbia,15-30,label_propagation,0.20477508650519027,2,6
+3857256,Serbia,30-45,louvain,0.1772853185595567,2,7
+3857256,Serbia,30-45,greedy_modularity,0.1772853185595567,2,7
+3857256,Serbia,30-45,label_propagation,0.16308864265927983,2,8
+3857256,Serbia,45-60,louvain,0.18595041322314046,3,6
+3857256,Serbia,45-60,greedy_modularity,0.18904958677685949,3,5
+3857256,Serbia,45-60,label_propagation,0.0,1,13
+3857256,Serbia,60-75,louvain,0.20775510204081632,2,6
+3857256,Serbia,60-75,greedy_modularity,0.20775510204081632,2,6
+3857256,Serbia,60-75,label_propagation,0.0,1,12
+3857256,Serbia,75-90,louvain,0.12493543388429751,2,7
+3857256,Serbia,75-90,greedy_modularity,0.12493543388429751,2,7
+3857256,Serbia,75-90,label_propagation,0.0,1,13
+3857256,Switzerland,00-15,louvain,0.21413314346742612,2,6
+3857256,Switzerland,00-15,greedy_modularity,0.2356710573157707,2,6
+3857256,Switzerland,00-15,label_propagation,0.2356710573157707,2,6
+3857256,Switzerland,15-30,louvain,0.2615625,3,5
+3857256,Switzerland,15-30,greedy_modularity,0.2615625,3,5
+3857256,Switzerland,15-30,label_propagation,0.22875,3,6
+3857256,Switzerland,30-45,louvain,0.17916476146928817,2,6
+3857256,Switzerland,30-45,greedy_modularity,0.17916476146928817,2,6
+3857256,Switzerland,30-45,label_propagation,0.0,1,11
+3857256,Switzerland,45-60,louvain,0.1912725874663591,3,4
+3857256,Switzerland,45-60,greedy_modularity,0.1912725874663591,3,4
+3857256,Switzerland,45-60,label_propagation,0.17820069204152247,2,7
+3857256,Switzerland,60-75,louvain,0.2529166666666667,3,5
+3857256,Switzerland,60-75,greedy_modularity,0.2529166666666667,3,5
+3857256,Switzerland,60-75,label_propagation,0.19319444444444445,2,8
+3857256,Switzerland,75-90,louvain,0.18879333512496643,3,5
+3857256,Switzerland,75-90,greedy_modularity,0.18865896264445048,2,7
+3857256,Switzerland,75-90,label_propagation,0.15640956732061279,2,9
+3857257,Australia,00-15,louvain,0.24122448979591835,4,3
+3857257,Australia,00-15,greedy_modularity,0.24122448979591835,4,3
+3857257,Australia,00-15,label_propagation,0.19020408163265307,3,6
+3857257,Australia,15-30,louvain,0.24523339907955294,3,4
+3857257,Australia,15-30,greedy_modularity,0.24523339907955294,3,4
+3857257,Australia,15-30,label_propagation,0.23537146614069693,2,7
+3857257,Australia,30-45,louvain,0.20927467300832348,2,6
+3857257,Australia,30-45,greedy_modularity,0.20927467300832348,2,6
+3857257,Australia,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857257,Australia,45-60,louvain,0.24961419753086422,2,6
+3857257,Australia,45-60,greedy_modularity,0.24961419753086422,2,6
+3857257,Australia,45-60,label_propagation,0.24961419753086422,2,6
+3857257,Australia,60-75,louvain,0.357421875,3,6
+3857257,Australia,60-75,greedy_modularity,0.357421875,3,6
+3857257,Australia,60-75,label_propagation,0.357421875,3,6
+3857257,Australia,75-90,louvain,0.2657142857142857,3,5
+3857257,Australia,75-90,greedy_modularity,0.2657142857142857,3,5
+3857257,Australia,75-90,label_propagation,0.0,1,13
+3857257,Denmark,00-15,louvain,0.18803757356269807,3,5
+3857257,Denmark,00-15,greedy_modularity,0.18803757356269807,3,5
+3857257,Denmark,00-15,label_propagation,0.0,1,11
+3857257,Denmark,15-30,louvain,0.2281170280612245,3,5
+3857257,Denmark,15-30,greedy_modularity,0.2281170280612245,3,5
+3857257,Denmark,15-30,label_propagation,0.2005341198979592,2,6
+3857257,Denmark,30-45,louvain,0.21422533510445602,2,7
+3857257,Denmark,30-45,greedy_modularity,0.21422533510445602,2,7
+3857257,Denmark,30-45,label_propagation,0.21422533510445602,2,7
+3857257,Denmark,45-60,louvain,0.2027501131733816,2,9
+3857257,Denmark,45-60,greedy_modularity,0.21044590312358535,3,6
+3857257,Denmark,45-60,label_propagation,0.2027501131733816,2,9
+3857257,Denmark,60-75,louvain,0.1394257834490523,3,7
+3857257,Denmark,60-75,greedy_modularity,0.1335147307187089,3,5
+3857257,Denmark,60-75,label_propagation,0.0,1,13
+3857257,Denmark,75-90,louvain,0.12610229276895937,2,7
+3857257,Denmark,75-90,greedy_modularity,0.11082766439909292,2,6
+3857257,Denmark,75-90,label_propagation,0.0,1,11
+3857258,Brazil,00-15,louvain,0.14167047706142352,2,6
+3857258,Brazil,00-15,greedy_modularity,0.14167047706142352,2,6
+3857258,Brazil,00-15,label_propagation,0.0,1,11
+3857258,Brazil,15-30,louvain,0.23927437641723354,2,6
+3857258,Brazil,15-30,greedy_modularity,0.23927437641723354,2,6
+3857258,Brazil,15-30,label_propagation,0.23927437641723354,2,6
+3857258,Brazil,30-45,louvain,0.17642252979623219,2,6
+3857258,Brazil,30-45,greedy_modularity,0.1556612841214917,2,6
+3857258,Brazil,30-45,label_propagation,0.0,1,11
+3857258,Brazil,45-60,louvain,0.17506826296996436,2,6
+3857258,Brazil,45-60,greedy_modularity,0.17506826296996436,2,6
+3857258,Brazil,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857258,Brazil,60-75,louvain,0.2706868577609518,3,5
+3857258,Brazil,60-75,greedy_modularity,0.2706868577609518,3,5
+3857258,Brazil,60-75,label_propagation,0.26500811249323963,2,6
+3857258,Brazil,75-90,louvain,0.14924175767299835,2,8
+3857258,Brazil,75-90,greedy_modularity,0.14965581491641222,3,5
+3857258,Brazil,75-90,label_propagation,1.1102230246251565e-16,1,14
+3857258,Serbia,00-15,louvain,0.2122191443521083,3,4
+3857258,Serbia,00-15,greedy_modularity,0.19744536780547867,2,7
+3857258,Serbia,00-15,label_propagation,0.0,1,11
+3857258,Serbia,15-30,louvain,0.19239655534551567,2,7
+3857258,Serbia,15-30,greedy_modularity,0.19239655534551567,2,7
+3857258,Serbia,15-30,label_propagation,0.19239655534551567,2,7
+3857258,Serbia,30-45,louvain,0.21419024281577184,3,5
+3857258,Serbia,30-45,greedy_modularity,0.21419024281577184,3,5
+3857258,Serbia,30-45,label_propagation,0.19191356649587873,2,8
+3857258,Serbia,45-60,louvain,0.3028549382716049,4,4
+3857258,Serbia,45-60,greedy_modularity,0.3028549382716049,4,4
+3857258,Serbia,45-60,label_propagation,0.21412037037037035,3,7
+3857258,Serbia,60-75,louvain,0.13263920325939338,4,5
+3857258,Serbia,60-75,greedy_modularity,0.13920325939339068,3,5
+3857258,Serbia,60-75,label_propagation,0.0,1,13
+3857258,Serbia,75-90,louvain,0.20151111111111106,3,5
+3857258,Serbia,75-90,greedy_modularity,0.16026666666666667,3,5
+3857258,Serbia,75-90,label_propagation,0.0,1,12
+3857259,Cameroon,00-15,louvain,0.23495370370370372,3,4
+3857259,Cameroon,00-15,greedy_modularity,0.23495370370370372,3,4
+3857259,Cameroon,00-15,label_propagation,0.0,1,11
+3857259,Cameroon,15-30,louvain,0.25611111111111107,3,5
+3857259,Cameroon,15-30,greedy_modularity,0.25611111111111107,3,5
+3857259,Cameroon,15-30,label_propagation,0.195,2,7
+3857259,Cameroon,30-45,louvain,0.16404116782188619,3,5
+3857259,Cameroon,30-45,greedy_modularity,0.1599453896240286,3,4
+3857259,Cameroon,30-45,label_propagation,0.15154379332073098,2,7
+3857259,Cameroon,45-60,louvain,0.17251635930993453,3,6
+3857259,Cameroon,45-60,greedy_modularity,0.1867935752528257,3,5
+3857259,Cameroon,45-60,label_propagation,0.0,1,12
+3857259,Cameroon,60-75,louvain,0.34340000000000004,3,5
+3857259,Cameroon,60-75,greedy_modularity,0.34340000000000004,3,5
+3857259,Cameroon,60-75,label_propagation,0.26539999999999997,3,8
+3857259,Cameroon,75-90,louvain,0.2602,3,5
+3857259,Cameroon,75-90,greedy_modularity,0.2602,3,5
+3857259,Cameroon,75-90,label_propagation,0.1808,2,7
+3857259,Serbia,00-15,louvain,0.16637731481481483,3,4
+3857259,Serbia,00-15,greedy_modularity,0.1850887345679013,2,6
+3857259,Serbia,00-15,label_propagation,0.0,1,11
+3857259,Serbia,15-30,louvain,0.322065981611682,3,5
+3857259,Serbia,15-30,greedy_modularity,0.322065981611682,3,5
+3857259,Serbia,15-30,label_propagation,0.24959437533802054,2,8
+3857259,Serbia,30-45,louvain,0.12726718488035355,3,5
+3857259,Serbia,30-45,greedy_modularity,0.12726718488035355,3,5
+3857259,Serbia,30-45,label_propagation,0.0,1,11
+3857259,Serbia,45-60,louvain,0.2191171235315059,3,5
+3857259,Serbia,45-60,greedy_modularity,0.2191171235315059,3,5
+3857259,Serbia,45-60,label_propagation,0.0,1,12
+3857259,Serbia,60-75,louvain,0.19106833910034604,2,7
+3857259,Serbia,60-75,greedy_modularity,0.19106833910034604,2,7
+3857259,Serbia,60-75,label_propagation,0.19106833910034604,2,7
+3857259,Serbia,75-90,louvain,0.2081405730054379,3,8
+3857259,Serbia,75-90,greedy_modularity,0.20667965262559856,3,7
+3857259,Serbia,75-90,label_propagation,0.19365311257203152,2,8
+3857260,Mexico,00-15,louvain,0.21740362811791383,3,4
+3857260,Mexico,00-15,greedy_modularity,0.21740362811791383,3,4
+3857260,Mexico,00-15,label_propagation,0.0,1,11
+3857260,Mexico,15-30,louvain,0.2281632653061224,2,7
+3857260,Mexico,15-30,greedy_modularity,0.2281632653061224,2,7
+3857260,Mexico,15-30,label_propagation,0.1796938775510204,3,5
+3857260,Mexico,30-45,louvain,0.2237622175933344,3,4
+3857260,Mexico,30-45,greedy_modularity,0.2237622175933344,3,4
+3857260,Mexico,30-45,label_propagation,0.0,1,11
+3857260,Mexico,45-60,louvain,0.2566568047337278,3,5
+3857260,Mexico,45-60,greedy_modularity,0.2566568047337278,3,5
+3857260,Mexico,45-60,label_propagation,0.2300295857988166,3,5
+3857260,Mexico,60-75,louvain,0.10440214158239139,2,6
+3857260,Mexico,60-75,greedy_modularity,0.15110053539559787,2,6
+3857260,Mexico,60-75,label_propagation,0.0,1,11
+3857260,Mexico,75-90,louvain,0.17086210737357985,5,4
+3857260,Mexico,75-90,greedy_modularity,0.17086210737357985,5,4
+3857260,Mexico,75-90,label_propagation,0.0,1,15
+3857260,Saudi Arabia,00-15,louvain,0.24630177514792903,4,4
+3857260,Saudi Arabia,00-15,greedy_modularity,0.24630177514792903,4,4
+3857260,Saudi Arabia,00-15,label_propagation,0.2374260355029586,3,5
+3857260,Saudi Arabia,15-30,louvain,0.2222222222222222,3,5
+3857260,Saudi Arabia,15-30,greedy_modularity,0.22222222222222227,2,6
+3857260,Saudi Arabia,15-30,label_propagation,0.2222222222222222,3,5
+3857260,Saudi Arabia,30-45,louvain,0.22367346938775504,3,6
+3857260,Saudi Arabia,30-45,greedy_modularity,0.22367346938775504,3,6
+3857260,Saudi Arabia,30-45,label_propagation,0.0,1,12
+3857260,Saudi Arabia,45-60,louvain,0.20048476454293626,3,5
+3857260,Saudi Arabia,45-60,greedy_modularity,0.1575484764542936,3,5
+3857260,Saudi Arabia,45-60,label_propagation,0.14923822714681442,2,7
+3857260,Saudi Arabia,60-75,louvain,0.2626886145404664,3,5
+3857260,Saudi Arabia,60-75,greedy_modularity,0.2626886145404664,3,5
+3857260,Saudi Arabia,60-75,label_propagation,0.13923182441700963,2,9
+3857260,Saudi Arabia,75-90,louvain,0.2534205829863177,3,5
+3857260,Saudi Arabia,75-90,greedy_modularity,0.2534205829863177,3,5
+3857260,Saudi Arabia,75-90,label_propagation,0.0,1,12
+3857261,England,00-15,louvain,0.20542279411764708,2,6
+3857261,England,00-15,greedy_modularity,0.20542279411764708,2,6
+3857261,England,00-15,label_propagation,0.20542279411764708,2,6
+3857261,England,15-30,louvain,0.31090500945179583,3,4
+3857261,England,15-30,greedy_modularity,0.31090500945179583,3,4
+3857261,England,15-30,label_propagation,0.31090500945179583,3,4
+3857261,England,30-45,louvain,0.21057851239669417,3,4
+3857261,England,30-45,greedy_modularity,0.21057851239669417,3,4
+3857261,England,30-45,label_propagation,0.0,1,11
+3857261,England,45-60,louvain,0.2276084949215143,3,5
+3857261,England,45-60,greedy_modularity,0.21791320406278855,2,6
+3857261,England,45-60,label_propagation,0.0,1,11
+3857261,England,60-75,louvain,0.23919753086419757,3,5
+3857261,England,60-75,greedy_modularity,0.23919753086419757,3,5
+3857261,England,60-75,label_propagation,0.0,1,11
+3857261,England,75-90,louvain,0.1873152378392906,2,6
+3857261,England,75-90,greedy_modularity,0.1873152378392906,2,6
+3857261,England,75-90,label_propagation,1.1102230246251565e-16,1,11
+3857261,Wales,00-15,louvain,0.24506939371804237,3,6
+3857261,Wales,00-15,greedy_modularity,0.2531044558071585,3,5
+3857261,Wales,00-15,label_propagation,0.2531044558071585,3,5
+3857261,Wales,15-30,louvain,0.17901234567901242,2,5
+3857261,Wales,15-30,greedy_modularity,0.17901234567901242,2,5
+3857261,Wales,15-30,label_propagation,0.14660493827160498,2,6
+3857261,Wales,30-45,louvain,0.2364958448753462,3,5
+3857261,Wales,30-45,greedy_modularity,0.2364958448753462,3,5
+3857261,Wales,30-45,label_propagation,0.2364958448753462,3,5
+3857261,Wales,45-60,louvain,0.2504725897920605,3,6
+3857261,Wales,45-60,greedy_modularity,0.2504725897920605,3,6
+3857261,Wales,45-60,label_propagation,0.0,1,12
+3857261,Wales,60-75,louvain,0.10760554793476598,2,6
+3857261,Wales,60-75,greedy_modularity,0.11149215058680076,2,6
+3857261,Wales,60-75,label_propagation,0.0,1,11
+3857261,Wales,75-90,louvain,0.19135802469135801,4,4
+3857261,Wales,75-90,greedy_modularity,0.19135802469135801,4,4
+3857261,Wales,75-90,label_propagation,0.06790123456790127,2,10
+3857262,Portugal,00-15,louvain,0.17015617926663648,2,6
+3857262,Portugal,00-15,greedy_modularity,0.17015617926663648,2,6
+3857262,Portugal,00-15,label_propagation,0.0,1,11
+3857262,Portugal,15-30,louvain,0.07357312722948871,3,4
+3857262,Portugal,15-30,greedy_modularity,0.06123662306777651,2,6
+3857262,Portugal,15-30,label_propagation,1.1102230246251565e-16,1,11
+3857262,Portugal,30-45,louvain,0.1457047325102881,3,4
+3857262,Portugal,30-45,greedy_modularity,0.13884602194787377,2,8
+3857262,Portugal,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857262,Portugal,45-60,louvain,0.20216049382716056,2,6
+3857262,Portugal,45-60,greedy_modularity,0.20216049382716056,2,6
+3857262,Portugal,45-60,label_propagation,0.19753086419753085,2,7
+3857262,Portugal,60-75,louvain,0.22508913492212415,3,6
+3857262,Portugal,60-75,greedy_modularity,0.22508913492212415,3,6
+3857262,Portugal,60-75,label_propagation,0.22508913492212415,3,6
+3857262,Portugal,75-90,louvain,0.1556827378887733,3,6
+3857262,Portugal,75-90,greedy_modularity,0.1556827378887733,3,6
+3857262,Portugal,75-90,label_propagation,0.0,1,13
+3857262,South Korea,00-15,louvain,0.1451760402377686,3,5
+3857262,South Korea,00-15,greedy_modularity,0.1451760402377686,3,5
+3857262,South Korea,00-15,label_propagation,0.0,1,11
+3857262,South Korea,15-30,louvain,0.16719176643562278,2,6
+3857262,South Korea,15-30,greedy_modularity,0.16719176643562278,2,6
+3857262,South Korea,15-30,label_propagation,1.1102230246251565e-16,1,11
+3857262,South Korea,30-45,louvain,0.2022210743801653,3,4
+3857262,South Korea,30-45,greedy_modularity,0.21074380165289253,2,6
+3857262,South Korea,30-45,label_propagation,0.0,1,11
+3857262,South Korea,45-60,louvain,0.33526234567901236,3,5
+3857262,South Korea,45-60,greedy_modularity,0.339891975308642,3,5
+3857262,South Korea,45-60,label_propagation,0.2557870370370371,3,7
+3857262,South Korea,60-75,louvain,0.22067901234567905,2,5
+3857262,South Korea,60-75,greedy_modularity,0.22067901234567905,2,5
+3857262,South Korea,60-75,label_propagation,0.21450617283950613,4,3
+3857262,South Korea,75-90,louvain,0.19927438860521368,3,6
+3857262,South Korea,75-90,greedy_modularity,0.2057242676699812,3,5
+3857262,South Korea,75-90,label_propagation,1.1102230246251565e-16,1,13
+3857263,Germany,00-15,louvain,0.28,2,6
+3857263,Germany,00-15,greedy_modularity,0.28,2,6
+3857263,Germany,00-15,label_propagation,0.25468749999999996,2,7
+3857263,Germany,15-30,louvain,0.16954400450365917,3,5
+3857263,Germany,15-30,greedy_modularity,0.16954400450365917,3,5
+3857263,Germany,15-30,label_propagation,0.0,1,11
+3857263,Germany,30-45,louvain,0.29604578563995837,3,4
+3857263,Germany,30-45,greedy_modularity,0.29604578563995837,3,4
+3857263,Germany,30-45,label_propagation,0.1722164412070759,2,8
+3857263,Germany,45-60,louvain,0.1955102040816326,3,5
+3857263,Germany,45-60,greedy_modularity,0.1955102040816326,3,5
+3857263,Germany,45-60,label_propagation,0.16285714285714284,2,8
+3857263,Germany,60-75,louvain,0.22776135447460363,4,4
+3857263,Germany,60-75,greedy_modularity,0.2351518409029831,3,5
+3857263,Germany,60-75,label_propagation,1.1102230246251565e-16,1,14
+3857263,Germany,75-90,louvain,0.22895040369088812,4,4
+3857263,Germany,75-90,greedy_modularity,0.21549404075355633,3,5
+3857263,Germany,75-90,label_propagation,0.19319492502883506,3,5
+3857263,Spain,00-15,louvain,0.199121364265928,3,5
+3857263,Spain,00-15,greedy_modularity,0.199121364265928,3,5
+3857263,Spain,00-15,label_propagation,0.17726367728531855,2,6
+3857263,Spain,15-30,louvain,0.19311541271000732,3,6
+3857263,Spain,15-30,greedy_modularity,0.19311541271000732,3,6
+3857263,Spain,15-30,label_propagation,0.13623082542001452,2,7
+3857263,Spain,30-45,louvain,0.20468964334705075,2,6
+3857263,Spain,30-45,greedy_modularity,0.20468964334705075,2,6
+3857263,Spain,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857263,Spain,45-60,louvain,0.26451789627465305,3,5
+3857263,Spain,45-60,greedy_modularity,0.26451789627465305,3,5
+3857263,Spain,45-60,label_propagation,0.24972607742878014,2,6
+3857263,Spain,60-75,louvain,0.2499408284023669,3,5
+3857263,Spain,60-75,greedy_modularity,0.2499408284023669,3,5
+3857263,Spain,60-75,label_propagation,0.16047337278106505,2,10
+3857263,Spain,75-90,louvain,0.18907029478458048,3,5
+3857263,Spain,75-90,greedy_modularity,0.19587301587301587,3,5
+3857263,Spain,75-90,label_propagation,0.0,1,12
+3857264,Argentina,00-15,louvain,0.20472645429362885,3,5
+3857264,Argentina,00-15,greedy_modularity,0.20472645429362885,3,5
+3857264,Argentina,00-15,label_propagation,0.0,1,11
+3857264,Argentina,15-30,louvain,0.12273483727810652,2,6
+3857264,Argentina,15-30,greedy_modularity,0.12273483727810652,2,6
+3857264,Argentina,15-30,label_propagation,0.0,1,11
+3857264,Argentina,30-45,louvain,0.15320245745356967,2,6
+3857264,Argentina,30-45,greedy_modularity,0.15320245745356967,2,6
+3857264,Argentina,30-45,label_propagation,0.15320245745356967,2,6
+3857264,Argentina,45-60,louvain,0.20604326235165393,2,7
+3857264,Argentina,45-60,greedy_modularity,0.20604326235165393,2,7
+3857264,Argentina,45-60,label_propagation,0.0,1,11
+3857264,Argentina,60-75,louvain,0.11470517545265188,2,6
+3857264,Argentina,60-75,greedy_modularity,0.11470517545265188,2,6
+3857264,Argentina,60-75,label_propagation,0.0,1,11
+3857264,Argentina,75-90,louvain,0.13952662721893488,2,9
+3857264,Argentina,75-90,greedy_modularity,0.13952662721893488,2,9
+3857264,Argentina,75-90,label_propagation,0.0,1,14
+3857264,Poland,00-15,louvain,0.1446409989594172,2,6
+3857264,Poland,00-15,greedy_modularity,0.12604058272632668,3,5
+3857264,Poland,00-15,label_propagation,0.1446409989594172,2,6
+3857264,Poland,15-30,louvain,0.17994567677682213,2,7
+3857264,Poland,15-30,greedy_modularity,0.17994567677682213,2,7
+3857264,Poland,15-30,label_propagation,0.0,1,11
+3857264,Poland,30-45,louvain,0.24091695501730107,3,6
+3857264,Poland,30-45,greedy_modularity,0.24091695501730107,3,6
+3857264,Poland,30-45,label_propagation,0.16262975778546707,2,7
+3857264,Poland,45-60,louvain,0.20763971462544592,3,5
+3857264,Poland,45-60,greedy_modularity,0.20763971462544592,3,5
+3857264,Poland,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857264,Poland,60-75,louvain,0.2673469387755102,4,4
+3857264,Poland,60-75,greedy_modularity,0.2763265306122448,3,5
+3857264,Poland,60-75,label_propagation,0.1791836734693877,2,10
+3857264,Poland,75-90,louvain,0.19667013527575433,3,5
+3857264,Poland,75-90,greedy_modularity,0.19875130072840785,3,5
+3857264,Poland,75-90,label_propagation,0.0,1,11
+3857265,Mexico,00-15,louvain,0.1612831365560258,2,6
+3857265,Mexico,00-15,greedy_modularity,0.1612831365560258,2,6
+3857265,Mexico,00-15,label_propagation,0.0,1,11
+3857265,Mexico,15-30,louvain,0.16316326530612243,2,6
+3857265,Mexico,15-30,greedy_modularity,0.14214285714285713,3,4
+3857265,Mexico,15-30,label_propagation,0.0,1,11
+3857265,Mexico,30-45,louvain,0.12762548949804195,3,5
+3857265,Mexico,30-45,greedy_modularity,0.12330900676397294,4,4
+3857265,Mexico,30-45,label_propagation,0.0,1,11
+3857265,Mexico,45-60,louvain,0.23502218934911245,3,5
+3857265,Mexico,45-60,greedy_modularity,0.1610576923076923,3,6
+3857265,Mexico,45-60,label_propagation,0.19656065088757393,2,6
+3857265,Mexico,60-75,louvain,0.21683673469387754,3,5
+3857265,Mexico,60-75,greedy_modularity,0.1953125,3,5
+3857265,Mexico,60-75,label_propagation,0.19132653061224497,2,8
+3857265,Mexico,75-90,louvain,0.11952406706327738,2,8
+3857265,Mexico,75-90,greedy_modularity,0.13230124391563003,3,5
+3857265,Mexico,75-90,label_propagation,0.0,1,12
+3857265,Poland,00-15,louvain,0.2880886426592797,2,6
+3857265,Poland,00-15,greedy_modularity,0.29466759002770077,3,5
+3857265,Poland,00-15,label_propagation,0.0,1,11
+3857265,Poland,15-30,louvain,0.1980399408284024,3,5
+3857265,Poland,15-30,greedy_modularity,0.19656065088757402,3,5
+3857265,Poland,15-30,label_propagation,0.0,1,11
+3857265,Poland,30-45,louvain,0.34635416666666674,3,4
+3857265,Poland,30-45,greedy_modularity,0.34635416666666674,3,4
+3857265,Poland,30-45,label_propagation,0.318359375,4,3
+3857265,Poland,45-60,louvain,0.29833333333333334,3,5
+3857265,Poland,45-60,greedy_modularity,0.29833333333333334,3,5
+3857265,Poland,45-60,label_propagation,0.2644444444444445,2,6
+3857265,Poland,60-75,louvain,0.25651577503429357,3,5
+3857265,Poland,60-75,greedy_modularity,0.25651577503429357,3,5
+3857265,Poland,60-75,label_propagation,0.20919067215363515,3,7
+3857265,Poland,75-90,louvain,0.1749267578125,3,6
+3857265,Poland,75-90,greedy_modularity,0.1749267578125,3,6
+3857265,Poland,75-90,label_propagation,0.0,1,12
+3857266,Denmark,00-15,louvain,0.16272189349112426,3,6
+3857266,Denmark,00-15,greedy_modularity,0.16272189349112426,3,6
+3857266,Denmark,00-15,label_propagation,0.0,1,11
+3857266,Denmark,15-30,louvain,0.21152632243403616,3,5
+3857266,Denmark,15-30,greedy_modularity,0.21152632243403616,3,5
+3857266,Denmark,15-30,label_propagation,1.1102230246251565e-16,1,11
+3857266,Denmark,30-45,louvain,0.24642857142857139,3,4
+3857266,Denmark,30-45,greedy_modularity,0.24642857142857139,3,4
+3857266,Denmark,30-45,label_propagation,0.17459183673469378,2,8
+3857266,Denmark,45-60,louvain,0.22578512396694211,3,4
+3857266,Denmark,45-60,greedy_modularity,0.22578512396694211,3,4
+3857266,Denmark,45-60,label_propagation,0.16132231404958675,2,8
+3857266,Denmark,60-75,louvain,0.1652444444444444,2,7
+3857266,Denmark,60-75,greedy_modularity,0.1652444444444444,2,7
+3857266,Denmark,60-75,label_propagation,0.0,1,12
+3857266,Denmark,75-90,louvain,0.16804407713498626,3,6
+3857266,Denmark,75-90,greedy_modularity,0.1687582899704112,3,5
+3857266,Denmark,75-90,label_propagation,0.16161616161616169,2,8
+3857266,France,00-15,louvain,0.19170521873224577,2,6
+3857266,France,00-15,greedy_modularity,0.19170521873224577,2,6
+3857266,France,00-15,label_propagation,0.0,1,11
+3857266,France,15-30,louvain,0.16785332858668564,2,6
+3857266,France,15-30,greedy_modularity,0.16785332858668564,2,6
+3857266,France,15-30,label_propagation,0.0,1,11
+3857266,France,30-45,louvain,0.22518296115593917,2,6
+3857266,France,30-45,greedy_modularity,0.22518296115593917,2,6
+3857266,France,30-45,label_propagation,0.22518296115593917,2,6
+3857266,France,45-60,louvain,0.19472789115646255,3,6
+3857266,France,45-60,greedy_modularity,0.19472789115646255,3,6
+3857266,France,45-60,label_propagation,0.0,1,11
+3857266,France,60-75,louvain,0.2387152777777778,3,6
+3857266,France,60-75,greedy_modularity,0.21723090277777782,3,5
+3857266,France,60-75,label_propagation,0.2081163194444445,2,8
+3857266,France,75-90,louvain,0.15063711911357341,2,6
+3857266,France,75-90,greedy_modularity,0.1597783933518006,2,8
+3857266,France,75-90,label_propagation,0.0,1,12
+3857267,Ecuador,00-15,louvain,0.0801039697542533,3,4
+3857267,Ecuador,00-15,greedy_modularity,0.0801039697542533,3,4
+3857267,Ecuador,00-15,label_propagation,0.0,1,10
+3857267,Ecuador,15-30,louvain,0.198053417836125,2,7
+3857267,Ecuador,15-30,greedy_modularity,0.198053417836125,2,7
+3857267,Ecuador,15-30,label_propagation,0.0,1,11
+3857267,Ecuador,30-45,louvain,0.2136479591836735,3,5
+3857267,Ecuador,30-45,greedy_modularity,0.2136479591836735,3,5
+3857267,Ecuador,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857267,Ecuador,45-60,louvain,0.13416284881299456,3,4
+3857267,Ecuador,45-60,greedy_modularity,0.13416284881299456,3,4
+3857267,Ecuador,45-60,label_propagation,0.0,1,11
+3857267,Ecuador,60-75,louvain,0.17822265625,3,5
+3857267,Ecuador,60-75,greedy_modularity,0.17822265625,3,5
+3857267,Ecuador,60-75,label_propagation,0.14404296875,2,7
+3857267,Ecuador,75-90,louvain,0.20612570764987667,3,6
+3857267,Ecuador,75-90,greedy_modularity,0.20612570764987667,3,6
+3857267,Ecuador,75-90,label_propagation,1.1102230246251565e-16,1,12
+3857267,Senegal,00-15,louvain,0.23456790123456794,2,6
+3857267,Senegal,00-15,greedy_modularity,0.23456790123456794,2,6
+3857267,Senegal,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857267,Senegal,15-30,louvain,0.2509130752373996,2,6
+3857267,Senegal,15-30,greedy_modularity,0.2509130752373996,2,6
+3857267,Senegal,15-30,label_propagation,0.2509130752373996,2,6
+3857267,Senegal,30-45,louvain,0.25160493827160496,3,5
+3857267,Senegal,30-45,greedy_modularity,0.25160493827160496,3,5
+3857267,Senegal,30-45,label_propagation,0.23308641975308642,2,6
+3857267,Senegal,45-60,louvain,0.26417233560090697,3,4
+3857267,Senegal,45-60,greedy_modularity,0.26417233560090697,3,4
+3857267,Senegal,45-60,label_propagation,0.24376417233560083,2,7
+3857267,Senegal,60-75,louvain,0.26331360946745563,3,4
+3857267,Senegal,60-75,greedy_modularity,0.26331360946745563,3,4
+3857267,Senegal,60-75,label_propagation,0.20414201183431954,3,6
+3857267,Senegal,75-90,louvain,0.2141698215251487,2,6
+3857267,Senegal,75-90,greedy_modularity,0.2141698215251487,2,6
+3857267,Senegal,75-90,label_propagation,0.0,1,11
+3857268,Belgium,00-15,louvain,0.24271604938271604,4,3
+3857268,Belgium,00-15,greedy_modularity,0.24271604938271604,4,3
+3857268,Belgium,00-15,label_propagation,0.23975308641975307,3,4
+3857268,Belgium,15-30,louvain,0.15934244791666669,3,5
+3857268,Belgium,15-30,greedy_modularity,0.15934244791666669,3,5
+3857268,Belgium,15-30,label_propagation,0.0,1,11
+3857268,Belgium,30-45,louvain,0.11444999999999998,3,4
+3857268,Belgium,30-45,greedy_modularity,0.11444999999999998,3,4
+3857268,Belgium,30-45,label_propagation,0.0,1,11
+3857268,Belgium,45-60,louvain,0.1441522491349481,3,4
+3857268,Belgium,45-60,greedy_modularity,0.1441522491349481,3,4
+3857268,Belgium,45-60,label_propagation,0.0,1,11
+3857268,Belgium,60-75,louvain,0.22432262129804661,3,6
+3857268,Belgium,60-75,greedy_modularity,0.22432262129804661,3,6
+3857268,Belgium,60-75,label_propagation,0.2091997479521109,2,6
+3857268,Belgium,75-90,louvain,0.25781250000000006,3,4
+3857268,Belgium,75-90,greedy_modularity,0.25781250000000006,3,4
+3857268,Belgium,75-90,label_propagation,0.24426020408163268,2,6
+3857268,Canada,00-15,louvain,0.20083102493074792,3,5
+3857268,Canada,00-15,greedy_modularity,0.20083102493074792,3,5
+3857268,Canada,00-15,label_propagation,0.21175746383502614,2,6
+3857268,Canada,15-30,louvain,0.25238715277777773,3,5
+3857268,Canada,15-30,greedy_modularity,0.23763020833333331,3,5
+3857268,Canada,15-30,label_propagation,0.19769965277777785,2,8
+3857268,Canada,30-45,louvain,0.10774210595851497,2,7
+3857268,Canada,30-45,greedy_modularity,0.10774210595851497,2,7
+3857268,Canada,30-45,label_propagation,0.0,1,11
+3857268,Canada,45-60,louvain,0.19320672023374727,4,4
+3857268,Canada,45-60,greedy_modularity,0.233382030679328,3,4
+3857268,Canada,45-60,label_propagation,0.12563915266617973,2,9
+3857268,Canada,60-75,louvain,0.1383308984660336,3,5
+3857268,Canada,60-75,greedy_modularity,0.11970416362308256,2,6
+3857268,Canada,60-75,label_propagation,0.0,1,12
+3857268,Canada,75-90,louvain,0.16113077884214907,3,5
+3857268,Canada,75-90,greedy_modularity,0.16113077884214907,3,5
+3857268,Canada,75-90,label_propagation,0.0,1,13
+3857269,Brazil,00-15,louvain,0.2590755802420155,3,4
+3857269,Brazil,00-15,greedy_modularity,0.2590755802420155,3,4
+3857269,Brazil,00-15,label_propagation,0.2590755802420155,3,4
+3857269,Brazil,15-30,louvain,0.14067901234567903,2,6
+3857269,Brazil,15-30,greedy_modularity,0.14067901234567903,2,6
+3857269,Brazil,15-30,label_propagation,0.0,1,11
+3857269,Brazil,30-45,louvain,0.2130811609782317,2,6
+3857269,Brazil,30-45,greedy_modularity,0.2130811609782317,2,6
+3857269,Brazil,30-45,label_propagation,0.21281241601719975,2,7
+3857269,Brazil,45-60,louvain,0.2292857142857143,3,5
+3857269,Brazil,45-60,greedy_modularity,0.22846938775510206,2,7
+3857269,Brazil,45-60,label_propagation,0.0,1,12
+3857269,Brazil,60-75,louvain,0.20307692307692313,2,7
+3857269,Brazil,60-75,greedy_modularity,0.16721893491124262,3,4
+3857269,Brazil,60-75,label_propagation,0.20307692307692313,2,7
+3857269,Brazil,75-90,louvain,0.18476202499684385,2,7
+3857269,Brazil,75-90,greedy_modularity,0.18476202499684385,2,7
+3857269,Brazil,75-90,label_propagation,1.1102230246251565e-16,1,12
+3857269,Switzerland,00-15,louvain,0.13930795847750863,3,4
+3857269,Switzerland,00-15,greedy_modularity,0.13930795847750863,3,4
+3857269,Switzerland,00-15,label_propagation,0.0,1,11
+3857269,Switzerland,15-30,louvain,0.193671875,3,5
+3857269,Switzerland,15-30,greedy_modularity,0.193671875,3,5
+3857269,Switzerland,15-30,label_propagation,0.0,1,11
+3857269,Switzerland,30-45,louvain,0.13513513513513517,3,6
+3857269,Switzerland,30-45,greedy_modularity,0.13513513513513517,3,6
+3857269,Switzerland,30-45,label_propagation,0.0,1,11
+3857269,Switzerland,45-60,louvain,0.19116512345679015,4,5
+3857269,Switzerland,45-60,greedy_modularity,0.19116512345679015,4,5
+3857269,Switzerland,45-60,label_propagation,0.0,1,13
+3857269,Switzerland,60-75,louvain,0.2073611111111111,3,5
+3857269,Switzerland,60-75,greedy_modularity,0.2073611111111111,3,5
+3857269,Switzerland,60-75,label_propagation,0.0,1,11
+3857269,Switzerland,75-90,louvain,0.16666666666666663,3,5
+3857269,Switzerland,75-90,greedy_modularity,0.16666666666666663,3,5
+3857269,Switzerland,75-90,label_propagation,0.0,1,12
+3857270,Portugal,00-15,louvain,0.15342155009451797,3,4
+3857270,Portugal,00-15,greedy_modularity,0.15342155009451797,3,4
+3857270,Portugal,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857270,Portugal,15-30,louvain,0.14975694444444443,3,5
+3857270,Portugal,15-30,greedy_modularity,0.14975694444444443,3,5
+3857270,Portugal,15-30,label_propagation,0.0,1,11
+3857270,Portugal,30-45,louvain,0.12953125,4,4
+3857270,Portugal,30-45,greedy_modularity,0.12953125,4,4
+3857270,Portugal,30-45,label_propagation,0.0,1,12
+3857270,Portugal,45-60,louvain,0.21151859504132228,3,5
+3857270,Portugal,45-60,greedy_modularity,0.21151859504132228,3,5
+3857270,Portugal,45-60,label_propagation,0.0,1,11
+3857270,Portugal,60-75,louvain,0.24060000000000004,3,5
+3857270,Portugal,60-75,greedy_modularity,0.24060000000000004,3,5
+3857270,Portugal,60-75,label_propagation,0.07279999999999999,2,10
+3857270,Portugal,75-90,louvain,0.28462577160493835,3,6
+3857270,Portugal,75-90,greedy_modularity,0.28462577160493835,3,6
+3857270,Portugal,75-90,label_propagation,0.0,1,14
+3857270,Uruguay,00-15,louvain,0.3105867346938776,3,6
+3857270,Uruguay,00-15,greedy_modularity,0.3105867346938776,3,6
+3857270,Uruguay,00-15,label_propagation,0.3105867346938776,3,6
+3857270,Uruguay,15-30,louvain,0.23361082206035375,3,4
+3857270,Uruguay,15-30,greedy_modularity,0.23361082206035375,3,4
+3857270,Uruguay,15-30,label_propagation,0.23361082206035375,3,4
+3857270,Uruguay,30-45,louvain,0.2357351103706788,2,7
+3857270,Uruguay,30-45,greedy_modularity,0.2357351103706788,2,7
+3857270,Uruguay,30-45,label_propagation,0.2207413577675968,2,8
+3857270,Uruguay,45-60,louvain,0.2338775510204082,3,4
+3857270,Uruguay,45-60,greedy_modularity,0.2338775510204082,3,4
+3857270,Uruguay,45-60,label_propagation,0.16775510204081634,2,8
+3857270,Uruguay,60-75,louvain,0.17262407921748582,2,8
+3857270,Uruguay,60-75,greedy_modularity,0.1791450307933825,2,7
+3857270,Uruguay,60-75,label_propagation,0.0,1,13
+3857270,Uruguay,75-90,louvain,0.15500000000000003,2,8
+3857270,Uruguay,75-90,greedy_modularity,0.15500000000000003,2,8
+3857270,Uruguay,75-90,label_propagation,0.15500000000000003,2,8
+3857271,England,00-15,louvain,0.13888888888888887,2,6
+3857271,England,00-15,greedy_modularity,0.13888888888888887,2,6
+3857271,England,00-15,label_propagation,0.0,1,10
+3857271,England,15-30,louvain,0.13968907178783718,3,5
+3857271,England,15-30,greedy_modularity,0.1328303612254229,3,5
+3857271,England,15-30,label_propagation,0.0,1,11
+3857271,England,30-45,louvain,0.09801491199633874,2,6
+3857271,England,30-45,greedy_modularity,0.09801491199633874,2,6
+3857271,England,30-45,label_propagation,0.0,1,11
+3857271,England,45-60,louvain,0.17631126965253008,3,4
+3857271,England,45-60,greedy_modularity,0.17631126965253008,3,4
+3857271,England,45-60,label_propagation,0.0,1,11
+3857271,England,60-75,louvain,0.1588010204081633,3,7
+3857271,England,60-75,greedy_modularity,0.17235331632653067,4,5
+3857271,England,60-75,label_propagation,1.1102230246251565e-16,1,15
+3857271,England,75-90,louvain,0.11964333244610056,3,4
+3857271,England,75-90,greedy_modularity,0.11964333244610056,3,4
+3857271,England,75-90,label_propagation,0.0,1,11
+3857271,Iran,00-15,louvain,0.4444444444444444,2,3
+3857271,Iran,00-15,greedy_modularity,0.4444444444444444,2,3
+3857271,Iran,00-15,label_propagation,0.4444444444444444,2,3
+3857271,Iran,15-30,louvain,0.34444444444444444,3,4
+3857271,Iran,15-30,greedy_modularity,0.34444444444444444,3,4
+3857271,Iran,15-30,label_propagation,0.3111111111111111,2,6
+3857271,Iran,30-45,louvain,0.31890581717451516,3,5
+3857271,Iran,30-45,greedy_modularity,0.31890581717451516,3,5
+3857271,Iran,30-45,label_propagation,0.2825484764542936,3,6
+3857271,Iran,45-60,louvain,0.2727777777777778,3,4
+3857271,Iran,45-60,greedy_modularity,0.2727777777777778,3,4
+3857271,Iran,45-60,label_propagation,0.255,3,4
+3857271,Iran,60-75,louvain,0.3036703601108033,3,5
+3857271,Iran,60-75,greedy_modularity,0.3036703601108033,3,5
+3857271,Iran,60-75,label_propagation,0.3036703601108033,3,5
+3857271,Iran,75-90,louvain,0.192965154503616,3,4
+3857271,Iran,75-90,greedy_modularity,0.192965154503616,3,4
+3857271,Iran,75-90,label_propagation,0.0,1,11
+3857272,England,00-15,louvain,0.24087753648985405,3,4
+3857272,England,00-15,greedy_modularity,0.24087753648985405,3,4
+3857272,England,00-15,label_propagation,0.0,1,11
+3857272,England,15-30,louvain,0.14199588275659253,3,4
+3857272,England,15-30,greedy_modularity,0.14199588275659253,3,4
+3857272,England,15-30,label_propagation,1.1102230246251565e-16,1,11
+3857272,England,30-45,louvain,0.15715894164008248,2,6
+3857272,England,30-45,greedy_modularity,0.15537624319759802,2,6
+3857272,England,30-45,label_propagation,0.0,1,11
+3857272,England,45-60,louvain,0.19103021204728834,2,6
+3857272,England,45-60,greedy_modularity,0.19103021204728834,2,6
+3857272,England,45-60,label_propagation,0.0,1,11
+3857272,England,60-75,louvain,0.23240758115969218,3,7
+3857272,England,60-75,greedy_modularity,0.23240758115969218,3,7
+3857272,England,60-75,label_propagation,0.0,1,13
+3857272,England,75-90,louvain,0.18325420014609203,3,6
+3857272,England,75-90,greedy_modularity,0.1702885317750183,3,7
+3857272,England,75-90,label_propagation,0.0,1,12
+3857272,United States,00-15,louvain,0.2615017361111111,3,4
+3857272,United States,00-15,greedy_modularity,0.2699652777777778,2,6
+3857272,United States,00-15,label_propagation,0.22829861111111116,2,7
+3857272,United States,15-30,louvain,0.21528979238754323,2,7
+3857272,United States,15-30,greedy_modularity,0.21528979238754323,2,7
+3857272,United States,15-30,label_propagation,0.0,1,11
+3857272,United States,30-45,louvain,0.20351239669421484,3,6
+3857272,United States,30-45,greedy_modularity,0.20351239669421484,3,6
+3857272,United States,30-45,label_propagation,0.19318181818181815,2,9
+3857272,United States,45-60,louvain,0.3211182891512586,3,4
+3857272,United States,45-60,greedy_modularity,0.32200935620405435,3,5
+3857272,United States,45-60,label_propagation,0.31989307195366445,2,6
+3857272,United States,60-75,louvain,0.1841831425598335,3,6
+3857272,United States,60-75,greedy_modularity,0.1841831425598335,3,6
+3857272,United States,60-75,label_propagation,0.0,1,11
+3857272,United States,75-90,louvain,0.19879907024793383,3,6
+3857272,United States,75-90,greedy_modularity,0.19879907024793383,3,6
+3857272,United States,75-90,label_propagation,0.0,1,12
+3857273,Iran,00-15,louvain,0.15897731641676277,3,5
+3857273,Iran,00-15,greedy_modularity,0.17108804306036138,3,4
+3857273,Iran,00-15,label_propagation,0.0,1,11
+3857273,Iran,15-30,louvain,0.32870370370370366,4,3
+3857273,Iran,15-30,greedy_modularity,0.32870370370370366,4,3
+3857273,Iran,15-30,label_propagation,0.32870370370370366,3,5
+3857273,Iran,30-45,louvain,0.2215625,4,4
+3857273,Iran,30-45,greedy_modularity,0.22781249999999997,3,5
+3857273,Iran,30-45,label_propagation,0.0,1,11
+3857273,Iran,45-60,louvain,0.2905982905982905,3,6
+3857273,Iran,45-60,greedy_modularity,0.2905982905982905,3,6
+3857273,Iran,45-60,label_propagation,0.27514792899408286,3,7
+3857273,Iran,60-75,louvain,0.28,2,6
+3857273,Iran,60-75,greedy_modularity,0.28,2,6
+3857273,Iran,60-75,label_propagation,0.24444444444444446,2,8
+3857273,Iran,75-90,louvain,0.16222407330279048,3,5
+3857273,Iran,75-90,greedy_modularity,0.16222407330279048,3,5
+3857273,Iran,75-90,label_propagation,0.0,1,12
+3857273,Wales,00-15,louvain,0.150094353316882,3,5
+3857273,Wales,00-15,greedy_modularity,0.16852953984613156,3,5
+3857273,Wales,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857273,Wales,15-30,louvain,0.19321170282708744,3,4
+3857273,Wales,15-30,greedy_modularity,0.17430966469428005,3,4
+3857273,Wales,15-30,label_propagation,0.0,1,11
+3857273,Wales,30-45,louvain,0.14148148148148149,3,4
+3857273,Wales,30-45,greedy_modularity,0.14148148148148149,3,4
+3857273,Wales,30-45,label_propagation,0.0,1,11
+3857273,Wales,45-60,louvain,0.1681783824640967,4,4
+3857273,Wales,45-60,greedy_modularity,0.1681783824640967,4,4
+3857273,Wales,45-60,label_propagation,0.0,1,12
+3857273,Wales,60-75,louvain,0.1814803804994055,3,5
+3857273,Wales,60-75,greedy_modularity,0.16750891795481582,2,7
+3857273,Wales,60-75,label_propagation,1.1102230246251565e-16,1,11
+3857273,Wales,75-90,louvain,0.21625344352617076,3,7
+3857273,Wales,75-90,greedy_modularity,0.21625344352617076,3,7
+3857273,Wales,75-90,label_propagation,0.0,1,12
+3857274,Ecuador,00-15,louvain,0.10131296553465474,4,5
+3857274,Ecuador,00-15,greedy_modularity,0.10131296553465474,4,5
+3857274,Ecuador,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857274,Ecuador,15-30,louvain,0.17506826296996436,2,7
+3857274,Ecuador,15-30,greedy_modularity,0.17506826296996436,2,7
+3857274,Ecuador,15-30,label_propagation,1.1102230246251565e-16,1,11
+3857274,Ecuador,30-45,louvain,0.15190972222222227,2,6
+3857274,Ecuador,30-45,greedy_modularity,0.15190972222222227,2,6
+3857274,Ecuador,30-45,label_propagation,0.0,1,11
+3857274,Ecuador,45-60,louvain,0.1542699724517906,4,5
+3857274,Ecuador,45-60,greedy_modularity,0.1542699724517906,4,5
+3857274,Ecuador,45-60,label_propagation,0.056473829201101965,2,9
+3857274,Ecuador,60-75,louvain,0.20044378698224857,3,4
+3857274,Ecuador,60-75,greedy_modularity,0.20044378698224857,3,5
+3857274,Ecuador,60-75,label_propagation,0.17085798816568049,2,7
+3857274,Ecuador,75-90,louvain,0.11173469387755099,3,5
+3857274,Ecuador,75-90,greedy_modularity,0.09806122448979587,3,5
+3857274,Ecuador,75-90,label_propagation,0.0,1,13
+3857274,Netherlands,00-15,louvain,0.24448652261082646,2,6
+3857274,Netherlands,00-15,greedy_modularity,0.24448652261082646,2,6
+3857274,Netherlands,00-15,label_propagation,0.24448652261082646,2,6
+3857274,Netherlands,15-30,louvain,0.2856542743121193,3,5
+3857274,Netherlands,15-30,greedy_modularity,0.2856542743121193,3,5
+3857274,Netherlands,15-30,label_propagation,0.25960932577189666,2,6
+3857274,Netherlands,30-45,louvain,0.19164246938517862,2,7
+3857274,Netherlands,30-45,greedy_modularity,0.19763918697134203,3,4
+3857274,Netherlands,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857274,Netherlands,45-60,louvain,0.16918619299571674,3,6
+3857274,Netherlands,45-60,greedy_modularity,0.16918619299571674,3,6
+3857274,Netherlands,45-60,label_propagation,0.0,1,11
+3857274,Netherlands,60-75,louvain,0.20088518958911347,3,5
+3857274,Netherlands,60-75,greedy_modularity,0.17670762319989425,2,7
+3857274,Netherlands,60-75,label_propagation,0.0,1,12
+3857274,Netherlands,75-90,louvain,0.14150803093396785,3,5
+3857274,Netherlands,75-90,greedy_modularity,0.15348007138607966,3,5
+3857274,Netherlands,75-90,label_propagation,0.0,1,11
+3857275,France,00-15,louvain,0.1914285714285714,3,5
+3857275,France,00-15,greedy_modularity,0.1914285714285714,3,5
+3857275,France,00-15,label_propagation,0.17918367346938774,2,7
+3857275,France,15-30,louvain,0.2110000942595909,3,5
+3857275,France,15-30,greedy_modularity,0.2110000942595909,3,5
+3857275,France,15-30,label_propagation,0.05353944763879731,2,9
+3857275,France,30-45,louvain,0.1550685255198488,3,4
+3857275,France,30-45,greedy_modularity,0.1550685255198488,3,4
+3857275,France,30-45,label_propagation,0.0,1,11
+3857275,France,45-60,louvain,0.17555185339441898,3,4
+3857275,France,45-60,greedy_modularity,0.17555185339441898,3,4
+3857275,France,45-60,label_propagation,0.0,1,11
+3857275,France,60-75,louvain,0.20042152730124502,3,7
+3857275,France,60-75,greedy_modularity,0.20042152730124502,3,7
+3857275,France,60-75,label_propagation,0.21174394667189494,2,10
+3857275,France,75-90,louvain,0.13557419659735345,3,5
+3857275,France,75-90,greedy_modularity,0.13557419659735345,3,5
+3857275,France,75-90,label_propagation,0.0,1,12
+3857275,Tunisia,00-15,louvain,0.2507288629737609,3,5
+3857275,Tunisia,00-15,greedy_modularity,0.2507288629737609,3,5
+3857275,Tunisia,00-15,label_propagation,0.17909204498125778,2,7
+3857275,Tunisia,15-30,louvain,0.2367998163452709,2,7
+3857275,Tunisia,15-30,greedy_modularity,0.2367998163452709,2,7
+3857275,Tunisia,15-30,label_propagation,0.15518824609733703,2,8
+3857275,Tunisia,30-45,louvain,0.1928285626346568,3,5
+3857275,Tunisia,30-45,greedy_modularity,0.1928285626346568,3,5
+3857275,Tunisia,30-45,label_propagation,0.0,1,11
+3857275,Tunisia,45-60,louvain,0.2283935546875,2,6
+3857275,Tunisia,45-60,greedy_modularity,0.2283935546875,2,6
+3857275,Tunisia,45-60,label_propagation,0.2283935546875,2,6
+3857275,Tunisia,60-75,louvain,0.39669421487603307,3,5
+3857275,Tunisia,60-75,greedy_modularity,0.39669421487603307,3,5
+3857275,Tunisia,60-75,label_propagation,0.3770661157024794,4,5
+3857275,Tunisia,75-90,louvain,0.25605536332179935,3,4
+3857275,Tunisia,75-90,greedy_modularity,0.25605536332179935,3,4
+3857275,Tunisia,75-90,label_propagation,0.24221453287197242,2,6
+3857276,Canada,00-15,louvain,0.1374269005847953,3,5
+3857276,Canada,00-15,greedy_modularity,0.15866420437057555,3,5
+3857276,Canada,00-15,label_propagation,0.1255771006463527,2,8
+3857276,Canada,15-30,louvain,0.15448875027845843,3,5
+3857276,Canada,15-30,greedy_modularity,0.15448875027845843,3,5
+3857276,Canada,15-30,label_propagation,0.0,1,11
+3857276,Canada,30-45,louvain,0.1420927467300832,2,6
+3857276,Canada,30-45,greedy_modularity,0.10912934337428984,2,6
+3857276,Canada,30-45,label_propagation,0.0,1,11
+3857276,Canada,45-60,louvain,0.13254999999999995,3,4
+3857276,Canada,45-60,greedy_modularity,0.13254999999999995,3,4
+3857276,Canada,45-60,label_propagation,0.0,1,11
+3857276,Canada,60-75,louvain,0.06183148808406824,2,6
+3857276,Canada,60-75,greedy_modularity,0.06183148808406824,2,6
+3857276,Canada,60-75,label_propagation,0.0,1,12
+3857276,Canada,75-90,louvain,0.1249457465277778,2,6
+3857276,Canada,75-90,greedy_modularity,0.1249457465277778,2,6
+3857276,Canada,75-90,label_propagation,0.0,1,11
+3857276,Morocco,00-15,louvain,0.20706170639340607,4,4
+3857276,Morocco,00-15,greedy_modularity,0.20706170639340607,4,4
+3857276,Morocco,00-15,label_propagation,0.0,1,11
+3857276,Morocco,15-30,louvain,0.16366863905325446,3,5
+3857276,Morocco,15-30,greedy_modularity,0.16366863905325446,3,5
+3857276,Morocco,15-30,label_propagation,0.0,1,11
+3857276,Morocco,30-45,louvain,0.16541252351518412,3,5
+3857276,Morocco,30-45,greedy_modularity,0.16541252351518412,3,5
+3857276,Morocco,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857276,Morocco,45-60,louvain,0.24729671280276816,2,6
+3857276,Morocco,45-60,greedy_modularity,0.24729671280276816,2,6
+3857276,Morocco,45-60,label_propagation,0.24729671280276816,2,6
+3857276,Morocco,60-75,louvain,0.3617998163452709,4,5
+3857276,Morocco,60-75,greedy_modularity,0.3617998163452709,4,5
+3857276,Morocco,60-75,label_propagation,0.34940312213039487,4,5
+3857276,Morocco,75-90,louvain,0.306640625,3,4
+3857276,Morocco,75-90,greedy_modularity,0.306640625,3,4
+3857276,Morocco,75-90,label_propagation,0.306640625,3,4
+3857277,Croatia,00-15,louvain,0.14492412102931473,2,6
+3857277,Croatia,00-15,greedy_modularity,0.14492412102931473,2,6
+3857277,Croatia,00-15,label_propagation,0.14492412102931473,2,6
+3857277,Croatia,15-30,louvain,0.10567474048442901,3,5
+3857277,Croatia,15-30,greedy_modularity,0.1315570934256055,3,5
+3857277,Croatia,15-30,label_propagation,0.0,1,11
+3857277,Croatia,30-45,louvain,0.11130602082390219,4,3
+3857277,Croatia,30-45,greedy_modularity,0.11130602082390219,4,3
+3857277,Croatia,30-45,label_propagation,0.0,1,11
+3857277,Croatia,45-60,louvain,0.11634349030470907,2,6
+3857277,Croatia,45-60,greedy_modularity,0.11634349030470907,2,6
+3857277,Croatia,45-60,label_propagation,0.0,1,11
+3857277,Croatia,60-75,louvain,0.15762542320714062,3,5
+3857277,Croatia,60-75,greedy_modularity,0.15681748230224682,2,7
+3857277,Croatia,60-75,label_propagation,0.0,1,12
+3857277,Croatia,75-90,louvain,0.15183673469387754,3,5
+3857277,Croatia,75-90,greedy_modularity,0.15183673469387754,3,5
+3857277,Croatia,75-90,label_propagation,0.0,1,12
+3857277,Morocco,00-15,louvain,0.2351928374655647,3,4
+3857277,Morocco,00-15,greedy_modularity,0.2351928374655647,3,4
+3857277,Morocco,00-15,label_propagation,0.21166207529843895,2,7
+3857277,Morocco,15-30,louvain,0.18543713781809013,3,5
+3857277,Morocco,15-30,greedy_modularity,0.18543713781809013,3,5
+3857277,Morocco,15-30,label_propagation,0.0,1,11
+3857277,Morocco,30-45,louvain,0.2402579951625908,2,7
+3857277,Morocco,30-45,greedy_modularity,0.2402579951625908,2,7
+3857277,Morocco,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857277,Morocco,45-60,louvain,0.35941043083900226,3,4
+3857277,Morocco,45-60,greedy_modularity,0.35941043083900226,3,4
+3857277,Morocco,45-60,label_propagation,0.35941043083900226,3,4
+3857277,Morocco,60-75,louvain,0.2110582639714626,3,5
+3857277,Morocco,60-75,greedy_modularity,0.2152199762187872,3,6
+3857277,Morocco,60-75,label_propagation,1.1102230246251565e-16,1,12
+3857277,Morocco,75-90,louvain,0.1854340231120667,3,5
+3857277,Morocco,75-90,greedy_modularity,0.18314969094329486,3,6
+3857277,Morocco,75-90,label_propagation,1.1102230246251565e-16,1,12
+3857278,Iran,00-15,louvain,0.2685790725326992,3,4
+3857278,Iran,00-15,greedy_modularity,0.2685790725326992,3,4
+3857278,Iran,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857278,Iran,15-30,louvain,0.2634676324128565,3,4
+3857278,Iran,15-30,greedy_modularity,0.2759167043911272,2,6
+3857278,Iran,15-30,label_propagation,0.2759167043911272,2,6
+3857278,Iran,30-45,louvain,0.1558641975308642,4,4
+3857278,Iran,30-45,greedy_modularity,0.17575445816186555,3,6
+3857278,Iran,30-45,label_propagation,1.1102230246251565e-16,1,12
+3857278,Iran,45-60,louvain,0.23647443519619504,3,6
+3857278,Iran,45-60,greedy_modularity,0.23647443519619504,3,6
+3857278,Iran,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857278,Iran,60-75,louvain,0.3557341124908693,3,5
+3857278,Iran,60-75,greedy_modularity,0.3557341124908693,3,5
+3857278,Iran,60-75,label_propagation,0.3557341124908693,3,5
+3857278,Iran,75-90,louvain,0.09566745799853912,2,7
+3857278,Iran,75-90,greedy_modularity,0.09566745799853912,2,7
+3857278,Iran,75-90,label_propagation,0.0,1,11
+3857278,United States,00-15,louvain,0.18837709370755998,3,4
+3857278,United States,00-15,greedy_modularity,0.1910366681756451,3,5
+3857278,United States,00-15,label_propagation,0.18764146672702584,2,8
+3857278,United States,15-30,louvain,0.19787754389029605,3,4
+3857278,United States,15-30,greedy_modularity,0.2012839549305616,3,5
+3857278,United States,15-30,label_propagation,0.18722159140536285,2,6
+3857278,United States,30-45,louvain,0.15622717311906503,3,5
+3857278,United States,30-45,greedy_modularity,0.15622717311906503,3,5
+3857278,United States,30-45,label_propagation,0.0,1,11
+3857278,United States,45-60,louvain,0.08970823051241114,2,6
+3857278,United States,45-60,greedy_modularity,0.08121643199303241,3,5
+3857278,United States,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857278,United States,60-75,louvain,0.1748148148148148,3,5
+3857278,United States,60-75,greedy_modularity,0.1871604938271605,3,5
+3857278,United States,60-75,label_propagation,0.16888888888888887,2,7
+3857278,United States,75-90,louvain,0.22778827977315688,4,3
+3857278,United States,75-90,greedy_modularity,0.22778827977315688,4,3
+3857278,United States,75-90,label_propagation,0.07844990548204146,2,9
+3857279,Australia,00-15,louvain,0.20052083333333337,3,5
+3857279,Australia,00-15,greedy_modularity,0.20052083333333337,3,5
+3857279,Australia,00-15,label_propagation,0.13888888888888887,2,9
+3857279,Australia,15-30,louvain,0.2178125,3,4
+3857279,Australia,15-30,greedy_modularity,0.2178125,3,4
+3857279,Australia,15-30,label_propagation,0.21281250000000002,3,5
+3857279,Australia,30-45,louvain,0.14210880430603612,3,5
+3857279,Australia,30-45,greedy_modularity,0.14225297962322184,2,6
+3857279,Australia,30-45,label_propagation,0.0,1,11
+3857279,Australia,45-60,louvain,0.24036281179138322,3,6
+3857279,Australia,45-60,greedy_modularity,0.24036281179138322,3,6
+3857279,Australia,45-60,label_propagation,0.0,1,11
+3857279,Australia,60-75,louvain,0.23002754820936638,3,5
+3857279,Australia,60-75,greedy_modularity,0.23002754820936638,3,4
+3857279,Australia,60-75,label_propagation,0.21441689623507806,3,5
+3857279,Australia,75-90,louvain,0.17941043083900224,3,7
+3857279,Australia,75-90,greedy_modularity,0.17941043083900224,3,7
+3857279,Australia,75-90,label_propagation,0.0,1,13
+3857279,France,00-15,louvain,0.16571428571428565,3,5
+3857279,France,00-15,greedy_modularity,0.16775510204081628,3,4
+3857279,France,00-15,label_propagation,0.14816326530612245,3,5
+3857279,France,15-30,louvain,0.1381475667189953,2,6
+3857279,France,15-30,greedy_modularity,0.1381475667189953,2,6
+3857279,France,15-30,label_propagation,0.0,1,11
+3857279,France,30-45,louvain,0.11420361522269372,2,7
+3857279,France,30-45,greedy_modularity,0.11420361522269372,2,7
+3857279,France,30-45,label_propagation,0.0,1,11
+3857279,France,45-60,louvain,0.14002662698723473,3,4
+3857279,France,45-60,greedy_modularity,0.14597854178087555,2,5
+3857279,France,45-60,label_propagation,0.0,1,10
+3857279,France,60-75,louvain,0.16727632982777013,3,4
+3857279,France,60-75,greedy_modularity,0.16727632982777013,3,4
+3857279,France,60-75,label_propagation,0.1481481481481481,2,6
+3857279,France,75-90,louvain,0.09461565096952908,3,4
+3857279,France,75-90,greedy_modularity,0.08303756925207754,3,5
+3857279,France,75-90,label_propagation,0.0,1,11
+3857280,Brazil,00-15,louvain,0.20953623432371016,2,7
+3857280,Brazil,00-15,greedy_modularity,0.20953623432371016,2,7
+3857280,Brazil,00-15,label_propagation,0.20953623432371016,2,7
+3857280,Brazil,15-30,louvain,0.23668968589886388,3,5
+3857280,Brazil,15-30,greedy_modularity,0.23668968589886388,3,5
+3857280,Brazil,15-30,label_propagation,0.1821118289151259,2,8
+3857280,Brazil,30-45,louvain,0.16702947845804988,3,5
+3857280,Brazil,30-45,greedy_modularity,0.16702947845804988,3,5
+3857280,Brazil,30-45,label_propagation,0.0,1,11
+3857280,Brazil,45-60,louvain,0.2918834547346513,3,6
+3857280,Brazil,45-60,greedy_modularity,0.2960457856399583,4,4
+3857280,Brazil,45-60,label_propagation,0.0,1,13
+3857280,Brazil,60-75,louvain,0.19218749999999996,2,7
+3857280,Brazil,60-75,greedy_modularity,0.19218749999999996,2,7
+3857280,Brazil,60-75,label_propagation,0.0,1,12
+3857280,Brazil,75-90,louvain,0.14038194444444443,3,5
+3857280,Brazil,75-90,greedy_modularity,0.1395486111111111,3,5
+3857280,Brazil,75-90,label_propagation,0.0,1,12
+3857280,Cameroon,00-15,louvain,0.15765278528934557,3,5
+3857280,Cameroon,00-15,greedy_modularity,0.15765278528934557,3,5
+3857280,Cameroon,00-15,label_propagation,0.0,1,11
+3857280,Cameroon,15-30,louvain,0.1301020408163265,3,4
+3857280,Cameroon,15-30,greedy_modularity,0.12670068027210887,2,8
+3857280,Cameroon,15-30,label_propagation,0.0,1,11
+3857280,Cameroon,30-45,louvain,0.24227481919789612,3,5
+3857280,Cameroon,30-45,greedy_modularity,0.24227481919789612,3,5
+3857280,Cameroon,30-45,label_propagation,0.24227481919789612,3,5
+3857280,Cameroon,45-60,louvain,0.21710526315789472,3,5
+3857280,Cameroon,45-60,greedy_modularity,0.23130193905817167,2,6
+3857280,Cameroon,45-60,label_propagation,0.0,1,11
+3857280,Cameroon,60-75,louvain,0.3226701183431953,3,5
+3857280,Cameroon,60-75,greedy_modularity,0.3226701183431953,3,5
+3857280,Cameroon,60-75,label_propagation,0.2990014792899408,3,5
+3857280,Cameroon,75-90,louvain,0.22375,3,5
+3857280,Cameroon,75-90,greedy_modularity,0.22375,3,5
+3857280,Cameroon,75-90,label_propagation,0.0,1,12
+3857281,Canada,00-15,louvain,0.10611111111111113,3,4
+3857281,Canada,00-15,greedy_modularity,0.10611111111111113,3,4
+3857281,Canada,00-15,label_propagation,0.0,1,11
+3857281,Canada,15-30,louvain,0.13066106647187725,3,4
+3857281,Canada,15-30,greedy_modularity,0.13066106647187725,3,4
+3857281,Canada,15-30,label_propagation,0.0,1,11
+3857281,Canada,30-45,louvain,0.11646712875446336,3,5
+3857281,Canada,30-45,greedy_modularity,0.11583700903171608,2,7
+3857281,Canada,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857281,Canada,45-60,louvain,0.15959183673469388,3,4
+3857281,Canada,45-60,greedy_modularity,0.15959183673469388,3,4
+3857281,Canada,45-60,label_propagation,0.1264285714285714,2,7
+3857281,Canada,60-75,louvain,0.2230257116620753,3,5
+3857281,Canada,60-75,greedy_modularity,0.2230257116620753,3,5
+3857281,Canada,60-75,label_propagation,0.0,1,13
+3857281,Canada,75-90,louvain,0.14572053311120362,2,6
+3857281,Canada,75-90,greedy_modularity,0.14572053311120362,2,6
+3857281,Canada,75-90,label_propagation,0.0,1,11
+3857281,Croatia,00-15,louvain,0.20500000000000004,2,6
+3857281,Croatia,00-15,greedy_modularity,0.20500000000000004,2,6
+3857281,Croatia,00-15,label_propagation,0.19179687500000003,2,7
+3857281,Croatia,15-30,louvain,0.17296786389413987,2,6
+3857281,Croatia,15-30,greedy_modularity,0.17296786389413987,2,6
+3857281,Croatia,15-30,label_propagation,0.0,1,11
+3857281,Croatia,30-45,louvain,0.14643595041322316,2,6
+3857281,Croatia,30-45,greedy_modularity,0.14643595041322316,2,6
+3857281,Croatia,30-45,label_propagation,0.0,1,11
+3857281,Croatia,45-60,louvain,0.21597237692136334,2,6
+3857281,Croatia,45-60,greedy_modularity,0.21597237692136334,2,6
+3857281,Croatia,45-60,label_propagation,0.2052795722878146,2,6
+3857281,Croatia,60-75,louvain,0.3146875,3,5
+3857281,Croatia,60-75,greedy_modularity,0.3146875,3,5
+3857281,Croatia,60-75,label_propagation,0.2721874999999999,2,7
+3857281,Croatia,75-90,louvain,0.2572314049586777,3,7
+3857281,Croatia,75-90,greedy_modularity,0.2572314049586777,3,6
+3857281,Croatia,75-90,label_propagation,0.0,1,13
+3857282,United States,00-15,louvain,0.17376755584880765,3,5
+3857282,United States,00-15,greedy_modularity,0.17376755584880765,3,5
+3857282,United States,00-15,label_propagation,0.0,1,11
+3857282,United States,15-30,louvain,0.1995202424038381,3,5
+3857282,United States,15-30,greedy_modularity,0.1587829307297366,3,5
+3857282,United States,15-30,label_propagation,0.11834020705327827,2,9
+3857282,United States,30-45,louvain,0.16980787493608007,3,5
+3857282,United States,30-45,greedy_modularity,0.16520563956461393,2,6
+3857282,United States,30-45,label_propagation,0.16520563956461393,2,6
+3857282,United States,45-60,louvain,0.29676870748299317,3,4
+3857282,United States,45-60,greedy_modularity,0.29676870748299317,3,4
+3857282,United States,45-60,label_propagation,0.2786281179138322,2,6
+3857282,United States,60-75,louvain,0.3040277777777778,3,6
+3857282,United States,60-75,greedy_modularity,0.3040277777777778,3,6
+3857282,United States,60-75,label_propagation,0.3040277777777778,3,6
+3857282,United States,75-90,louvain,0.170685519505113,3,4
+3857282,United States,75-90,greedy_modularity,0.1611538947102639,3,5
+3857282,United States,75-90,label_propagation,1.1102230246251565e-16,1,12
+3857282,Wales,00-15,louvain,0.22723765432098766,4,4
+3857282,Wales,00-15,greedy_modularity,0.22723765432098766,4,4
+3857282,Wales,00-15,label_propagation,0.14197530864197538,2,9
+3857282,Wales,15-30,louvain,0.12786160249739853,3,4
+3857282,Wales,15-30,greedy_modularity,0.12786160249739853,3,4
+3857282,Wales,15-30,label_propagation,0.0,1,11
+3857282,Wales,30-45,louvain,0.19473279507881586,3,4
+3857282,Wales,30-45,greedy_modularity,0.18454440599769317,2,6
+3857282,Wales,30-45,label_propagation,0.0,1,11
+3857282,Wales,45-60,louvain,0.18640329379472603,3,4
+3857282,Wales,45-60,greedy_modularity,0.18640329379472603,3,4
+3857282,Wales,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857282,Wales,60-75,louvain,0.23130193905817167,2,6
+3857282,Wales,60-75,greedy_modularity,0.23372576177285317,3,4
+3857282,Wales,60-75,label_propagation,0.18524930747922438,2,7
+3857282,Wales,75-90,louvain,0.29680891964628986,3,7
+3857282,Wales,75-90,greedy_modularity,0.30142252979623224,3,6
+3857282,Wales,75-90,label_propagation,0.30142252979623224,3,6
+3857283,Belgium,00-15,louvain,0.15997942386831282,3,5
+3857283,Belgium,00-15,greedy_modularity,0.1651234567901235,2,6
+3857283,Belgium,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857283,Belgium,15-30,louvain,0.17516787190082644,3,5
+3857283,Belgium,15-30,greedy_modularity,0.17516787190082644,3,5
+3857283,Belgium,15-30,label_propagation,0.1683238636363636,2,6
+3857283,Belgium,30-45,louvain,0.12954861111111113,3,5
+3857283,Belgium,30-45,greedy_modularity,0.12954861111111113,3,5
+3857283,Belgium,30-45,label_propagation,0.0,1,11
+3857283,Belgium,45-60,louvain,0.1687980986871888,2,6
+3857283,Belgium,45-60,greedy_modularity,0.1687980986871888,2,6
+3857283,Belgium,45-60,label_propagation,0.0,1,11
+3857283,Belgium,60-75,louvain,0.2685121107266436,2,8
+3857283,Belgium,60-75,greedy_modularity,0.2685121107266436,2,8
+3857283,Belgium,60-75,label_propagation,0.2685121107266436,2,8
+3857283,Belgium,75-90,louvain,0.11173301910613588,3,6
+3857283,Belgium,75-90,greedy_modularity,0.11173301910613588,3,6
+3857283,Belgium,75-90,label_propagation,0.0,1,12
+3857283,Morocco,00-15,louvain,0.25445816186556924,4,3
+3857283,Morocco,00-15,greedy_modularity,0.25445816186556924,4,3
+3857283,Morocco,00-15,label_propagation,0.06790123456790127,2,8
+3857283,Morocco,15-30,louvain,0.15297328353921286,3,4
+3857283,Morocco,15-30,greedy_modularity,0.13889686871588622,2,6
+3857283,Morocco,15-30,label_propagation,0.0,1,11
+3857283,Morocco,30-45,louvain,0.23472147106544075,2,7
+3857283,Morocco,30-45,greedy_modularity,0.23472147106544075,2,7
+3857283,Morocco,30-45,label_propagation,0.23472147106544075,2,7
+3857283,Morocco,45-60,louvain,0.10355877888345422,2,6
+3857283,Morocco,45-60,greedy_modularity,0.10473941642772813,3,5
+3857283,Morocco,45-60,label_propagation,0.0,1,11
+3857283,Morocco,60-75,louvain,0.19473279507881586,4,4
+3857283,Morocco,60-75,greedy_modularity,0.19473279507881586,4,4
+3857283,Morocco,60-75,label_propagation,0.09438677431757016,2,11
+3857283,Morocco,75-90,louvain,0.16833333333333333,4,4
+3857283,Morocco,75-90,greedy_modularity,0.145,3,4
+3857283,Morocco,75-90,label_propagation,0.0,1,10
+3857284,Germany,00-15,louvain,0.11820240078602245,3,4
+3857284,Germany,00-15,greedy_modularity,0.11820240078602245,3,4
+3857284,Germany,00-15,label_propagation,0.0,1,11
+3857284,Germany,15-30,louvain,0.10106508875739645,2,6
+3857284,Germany,15-30,greedy_modularity,0.12994082840236687,3,4
+3857284,Germany,15-30,label_propagation,0.0,1,11
+3857284,Germany,30-45,louvain,0.13486892242036272,2,6
+3857284,Germany,30-45,greedy_modularity,0.13486892242036272,2,6
+3857284,Germany,30-45,label_propagation,0.0,1,11
+3857284,Germany,45-60,louvain,0.13098093675041034,3,5
+3857284,Germany,45-60,greedy_modularity,0.13552581744729206,2,6
+3857284,Germany,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857284,Germany,60-75,louvain,0.1827364554637282,4,5
+3857284,Germany,60-75,greedy_modularity,0.17309458218549129,4,5
+3857284,Germany,60-75,label_propagation,0.0,1,13
+3857284,Germany,75-90,louvain,0.17132659131469363,2,7
+3857284,Germany,75-90,greedy_modularity,0.14035957432745064,3,5
+3857284,Germany,75-90,label_propagation,1.1102230246251565e-16,1,13
+3857284,Japan,00-15,louvain,0.25765306122448983,3,4
+3857284,Japan,00-15,greedy_modularity,0.25765306122448983,3,4
+3857284,Japan,00-15,label_propagation,0.201530612244898,3,6
+3857284,Japan,15-30,louvain,0.37625,3,6
+3857284,Japan,15-30,greedy_modularity,0.38375,4,3
+3857284,Japan,15-30,label_propagation,0.38375,4,3
+3857284,Japan,30-45,louvain,0.1741689750692521,3,6
+3857284,Japan,30-45,greedy_modularity,0.1741689750692521,3,6
+3857284,Japan,30-45,label_propagation,0.13573407202216067,2,9
+3857284,Japan,45-60,louvain,0.20079999999999998,3,5
+3857284,Japan,45-60,greedy_modularity,0.20219999999999996,3,5
+3857284,Japan,45-60,label_propagation,0.0,1,12
+3857284,Japan,60-75,louvain,0.15715894164008248,2,6
+3857284,Japan,60-75,greedy_modularity,0.15715894164008248,2,6
+3857284,Japan,60-75,label_propagation,0.1283542878588853,2,9
+3857284,Japan,75-90,louvain,0.34624999999999995,4,3
+3857284,Japan,75-90,greedy_modularity,0.34624999999999995,4,3
+3857284,Japan,75-90,label_propagation,0.30875,3,5
+3857285,Netherlands,00-15,louvain,0.1707624448645243,3,4
+3857285,Netherlands,00-15,greedy_modularity,0.1707624448645243,3,4
+3857285,Netherlands,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857285,Netherlands,15-30,louvain,0.1723356009070294,2,7
+3857285,Netherlands,15-30,greedy_modularity,0.1723356009070294,2,7
+3857285,Netherlands,15-30,label_propagation,0.0,1,11
+3857285,Netherlands,30-45,louvain,0.15918803418803418,3,5
+3857285,Netherlands,30-45,greedy_modularity,0.15918803418803418,3,5
+3857285,Netherlands,30-45,label_propagation,0.0,1,11
+3857285,Netherlands,45-60,louvain,0.22222222222222227,2,7
+3857285,Netherlands,45-60,greedy_modularity,0.22222222222222227,2,7
+3857285,Netherlands,45-60,label_propagation,0.0,1,11
+3857285,Netherlands,60-75,louvain,0.2348148148148148,3,4
+3857285,Netherlands,60-75,greedy_modularity,0.2348148148148148,3,4
+3857285,Netherlands,60-75,label_propagation,0.0,1,10
+3857285,Netherlands,75-90,louvain,0.2657254361799817,3,5
+3857285,Netherlands,75-90,greedy_modularity,0.2657254361799817,3,5
+3857285,Netherlands,75-90,label_propagation,0.258494031221304,3,6
+3857285,Senegal,00-15,louvain,0.16971244289169582,3,5
+3857285,Senegal,00-15,greedy_modularity,0.16971244289169582,3,5
+3857285,Senegal,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857285,Senegal,15-30,louvain,0.1883333333333334,2,6
+3857285,Senegal,15-30,greedy_modularity,0.1883333333333334,2,6
+3857285,Senegal,15-30,label_propagation,0.08611111111111107,2,9
+3857285,Senegal,30-45,louvain,0.21732260844584889,3,5
+3857285,Senegal,30-45,greedy_modularity,0.21847170353346737,3,4
+3857285,Senegal,30-45,label_propagation,0.0,1,11
+3857285,Senegal,45-60,louvain,0.23336351290176544,2,6
+3857285,Senegal,45-60,greedy_modularity,0.23336351290176544,2,6
+3857285,Senegal,45-60,label_propagation,0.0,1,11
+3857285,Senegal,60-75,louvain,0.3486020226055919,3,6
+3857285,Senegal,60-75,greedy_modularity,0.3486020226055919,3,6
+3857285,Senegal,60-75,label_propagation,0.2950624628197502,2,10
+3857285,Senegal,75-90,louvain,0.17174515235457058,2,6
+3857285,Senegal,75-90,greedy_modularity,0.17235110803324097,2,6
+3857285,Senegal,75-90,label_propagation,0.0,1,11
+3857286,Ecuador,00-15,louvain,0.16319444444444453,2,6
+3857286,Ecuador,00-15,greedy_modularity,0.14197530864197527,2,6
+3857286,Ecuador,00-15,label_propagation,0.16319444444444453,2,6
+3857286,Ecuador,15-30,louvain,0.1215373961218836,3,4
+3857286,Ecuador,15-30,greedy_modularity,0.11495844875346262,3,4
+3857286,Ecuador,15-30,label_propagation,0.0,1,11
+3857286,Ecuador,30-45,louvain,0.1620530565167243,3,4
+3857286,Ecuador,30-45,greedy_modularity,0.1620530565167243,3,4
+3857286,Ecuador,30-45,label_propagation,0.0,1,11
+3857286,Ecuador,45-60,louvain,0.203623580313683,2,6
+3857286,Ecuador,45-60,greedy_modularity,0.203623580313683,2,6
+3857286,Ecuador,45-60,label_propagation,0.0,1,11
+3857286,Ecuador,60-75,louvain,0.3155293367346939,4,4
+3857286,Ecuador,60-75,greedy_modularity,0.3155293367346939,4,4
+3857286,Ecuador,60-75,label_propagation,0.3107461734693878,4,3
+3857286,Ecuador,75-90,louvain,0.12522642192971867,3,6
+3857286,Ecuador,75-90,greedy_modularity,0.12522642192971867,3,6
+3857286,Ecuador,75-90,label_propagation,0.0,1,13
+3857286,Qatar,00-15,louvain,0.18701171875,3,4
+3857286,Qatar,00-15,greedy_modularity,0.18701171875,3,4
+3857286,Qatar,00-15,label_propagation,0.0,1,11
+3857286,Qatar,15-30,louvain,0.24755859375,4,3
+3857286,Qatar,15-30,greedy_modularity,0.24755859375,4,3
+3857286,Qatar,15-30,label_propagation,0.24560546875,3,6
+3857286,Qatar,30-45,louvain,0.12498671484748641,2,7
+3857286,Qatar,30-45,greedy_modularity,0.10495270485705169,2,6
+3857286,Qatar,30-45,label_propagation,0.0,1,11
+3857286,Qatar,45-60,louvain,0.130137912385073,3,4
+3857286,Qatar,45-60,greedy_modularity,0.12256625202812328,3,4
+3857286,Qatar,45-60,label_propagation,0.0,1,11
+3857286,Qatar,60-75,louvain,0.21969387755102035,3,5
+3857286,Qatar,60-75,greedy_modularity,0.21969387755102035,3,5
+3857286,Qatar,60-75,label_propagation,0.19744897959183672,2,6
+3857286,Qatar,75-90,louvain,0.18710059171597637,3,4
+3857286,Qatar,75-90,greedy_modularity,0.18710059171597637,3,4
+3857286,Qatar,75-90,label_propagation,0.0,1,11
+3857287,South Korea,00-15,louvain,0.19349112426035503,2,8
+3857287,South Korea,00-15,greedy_modularity,0.19349112426035503,2,8
+3857287,South Korea,00-15,label_propagation,0.19349112426035503,2,8
+3857287,South Korea,15-30,louvain,0.15254538981844074,4,3
+3857287,South Korea,15-30,greedy_modularity,0.15254538981844074,4,3
+3857287,South Korea,15-30,label_propagation,0.0,1,11
+3857287,South Korea,30-45,louvain,0.11047335600907028,2,6
+3857287,South Korea,30-45,greedy_modularity,0.11047335600907028,2,6
+3857287,South Korea,30-45,label_propagation,0.0,1,11
+3857287,South Korea,45-60,louvain,0.20581285444234398,2,6
+3857287,South Korea,45-60,greedy_modularity,0.20581285444234398,2,6
+3857287,South Korea,45-60,label_propagation,0.20581285444234398,2,6
+3857287,South Korea,60-75,louvain,0.24364521362898864,3,7
+3857287,South Korea,60-75,greedy_modularity,0.24364521362898864,3,7
+3857287,South Korea,60-75,label_propagation,0.08328826392644662,2,12
+3857287,South Korea,75-90,louvain,0.17208333333333337,4,4
+3857287,South Korea,75-90,greedy_modularity,0.17208333333333337,4,4
+3857287,South Korea,75-90,label_propagation,0.0,1,11
+3857287,Uruguay,00-15,louvain,0.2623358985966501,2,6
+3857287,Uruguay,00-15,greedy_modularity,0.2623358985966501,2,6
+3857287,Uruguay,00-15,label_propagation,0.198053417836125,2,8
+3857287,Uruguay,15-30,louvain,0.10599262938631628,2,6
+3857287,Uruguay,15-30,greedy_modularity,0.12970677775997444,2,6
+3857287,Uruguay,15-30,label_propagation,0.0,1,11
+3857287,Uruguay,30-45,louvain,0.16681094182825484,2,6
+3857287,Uruguay,30-45,greedy_modularity,0.16681094182825484,2,6
+3857287,Uruguay,30-45,label_propagation,0.0,1,11
+3857287,Uruguay,45-60,louvain,0.15195266272189353,2,6
+3857287,Uruguay,45-60,greedy_modularity,0.15195266272189353,2,6
+3857287,Uruguay,45-60,label_propagation,0.0,1,11
+3857287,Uruguay,60-75,louvain,0.15926806711586736,3,5
+3857287,Uruguay,60-75,greedy_modularity,0.15926806711586736,3,5
+3857287,Uruguay,60-75,label_propagation,0.0,1,11
+3857287,Uruguay,75-90,louvain,0.11570247933884303,2,7
+3857287,Uruguay,75-90,greedy_modularity,0.10139334744894475,3,5
+3857287,Uruguay,75-90,label_propagation,1.1102230246251565e-16,1,13
+3857288,Australia,00-15,louvain,0.20014609203798395,3,5
+3857288,Australia,00-15,greedy_modularity,0.20014609203798395,3,5
+3857288,Australia,00-15,label_propagation,0.0,1,11
+3857288,Australia,15-30,louvain,0.2805325987144169,3,5
+3857288,Australia,15-30,greedy_modularity,0.2805325987144169,3,5
+3857288,Australia,15-30,label_propagation,0.2805325987144168,2,6
+3857288,Australia,30-45,louvain,0.15972421717897156,2,7
+3857288,Australia,30-45,greedy_modularity,0.15972421717897156,2,7
+3857288,Australia,30-45,label_propagation,0.0,1,11
+3857288,Australia,45-60,louvain,0.24808673469387757,3,5
+3857288,Australia,45-60,greedy_modularity,0.2225765306122449,3,4
+3857288,Australia,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857288,Australia,60-75,louvain,0.3599605522682446,3,5
+3857288,Australia,60-75,greedy_modularity,0.3599605522682446,3,5
+3857288,Australia,60-75,label_propagation,0.3599605522682446,3,5
+3857288,Australia,75-90,louvain,0.22754312908982743,3,6
+3857288,Australia,75-90,greedy_modularity,0.22754312908982743,3,6
+3857288,Australia,75-90,label_propagation,0.1772754312908983,3,8
+3857288,Tunisia,00-15,louvain,0.2042871900826446,2,7
+3857288,Tunisia,00-15,greedy_modularity,0.2042871900826446,2,7
+3857288,Tunisia,00-15,label_propagation,0.0,1,11
+3857288,Tunisia,15-30,louvain,0.1877892488430046,3,5
+3857288,Tunisia,15-30,greedy_modularity,0.17710929156283373,3,5
+3857288,Tunisia,15-30,label_propagation,0.0,1,11
+3857288,Tunisia,30-45,louvain,0.170496983625395,4,3
+3857288,Tunisia,30-45,greedy_modularity,0.170496983625395,4,3
+3857288,Tunisia,30-45,label_propagation,0.0,1,11
+3857288,Tunisia,45-60,louvain,0.11051658079006477,3,5
+3857288,Tunisia,45-60,greedy_modularity,0.11051658079006477,3,5
+3857288,Tunisia,45-60,label_propagation,0.0,1,11
+3857288,Tunisia,60-75,louvain,0.1885915718634834,3,5
+3857288,Tunisia,60-75,greedy_modularity,0.1885915718634834,3,5
+3857288,Tunisia,60-75,label_propagation,0.0,1,12
+3857288,Tunisia,75-90,louvain,0.09346655328798184,3,5
+3857288,Tunisia,75-90,greedy_modularity,0.08623866213151922,3,5
+3857288,Tunisia,75-90,label_propagation,0.0,1,11
+3857289,Argentina,00-15,louvain,0.186348510672835,2,6
+3857289,Argentina,00-15,greedy_modularity,0.186348510672835,2,6
+3857289,Argentina,00-15,label_propagation,0.0,1,11
+3857289,Argentina,15-30,louvain,0.12339844570468389,3,4
+3857289,Argentina,15-30,greedy_modularity,0.0931526990128125,3,5
+3857289,Argentina,15-30,label_propagation,1.1102230246251565e-16,1,10
+3857289,Argentina,30-45,louvain,0.146187641723356,2,6
+3857289,Argentina,30-45,greedy_modularity,0.146187641723356,2,6
+3857289,Argentina,30-45,label_propagation,0.0,1,11
+3857289,Argentina,45-60,louvain,0.1570888468809074,2,6
+3857289,Argentina,45-60,greedy_modularity,0.1570888468809074,2,6
+3857289,Argentina,45-60,label_propagation,1.1102230246251565e-16,1,12
+3857289,Argentina,60-75,louvain,0.18000637755102042,3,8
+3857289,Argentina,60-75,greedy_modularity,0.18447066326530615,3,7
+3857289,Argentina,60-75,label_propagation,0.14779974489795922,2,11
+3857289,Argentina,75-90,louvain,0.20493753718024982,4,4
+3857289,Argentina,75-90,greedy_modularity,0.20493753718024982,4,4
+3857289,Argentina,75-90,label_propagation,0.08298631766805474,2,9
+3857289,Mexico,00-15,louvain,0.3125,2,6
+3857289,Mexico,00-15,greedy_modularity,0.3125,2,6
+3857289,Mexico,00-15,label_propagation,0.310546875,2,7
+3857289,Mexico,15-30,louvain,0.20581285444234398,2,6
+3857289,Mexico,15-30,greedy_modularity,0.15477315689981097,2,5
+3857289,Mexico,15-30,label_propagation,0.0,1,9
+3857289,Mexico,30-45,louvain,0.33304498269896193,4,4
+3857289,Mexico,30-45,greedy_modularity,0.3326124567474048,3,6
+3857289,Mexico,30-45,label_propagation,0.286764705882353,2,8
+3857289,Mexico,45-60,louvain,0.23278236914600553,3,4
+3857289,Mexico,45-60,greedy_modularity,0.2226813590449954,3,6
+3857289,Mexico,45-60,label_propagation,0.19788797061524335,2,7
+3857289,Mexico,60-75,louvain,0.2958352195563604,4,4
+3857289,Mexico,60-75,greedy_modularity,0.2958352195563604,4,4
+3857289,Mexico,60-75,label_propagation,0.2062019013128113,3,8
+3857289,Mexico,75-90,louvain,0.12356505102040821,2,6
+3857289,Mexico,75-90,greedy_modularity,0.13069993622448986,2,6
+3857289,Mexico,75-90,label_propagation,1.1102230246251565e-16,1,11
+3857290,Cameroon,00-15,louvain,0.2223498994541798,3,5
+3857290,Cameroon,00-15,greedy_modularity,0.2223498994541798,3,5
+3857290,Cameroon,00-15,label_propagation,0.13386957770755523,2,8
+3857290,Cameroon,15-30,louvain,0.17298155127950804,3,5
+3857290,Cameroon,15-30,greedy_modularity,0.17298155127950804,3,5
+3857290,Cameroon,15-30,label_propagation,0.1360841102955763,2,8
+3857290,Cameroon,30-45,louvain,0.18447025941130224,3,5
+3857290,Cameroon,30-45,greedy_modularity,0.16940344134858937,3,4
+3857290,Cameroon,30-45,label_propagation,0.0,1,11
+3857290,Cameroon,45-60,louvain,0.25277366863905326,3,5
+3857290,Cameroon,45-60,greedy_modularity,0.25277366863905326,3,5
+3857290,Cameroon,45-60,label_propagation,0.25277366863905326,3,5
+3857290,Cameroon,60-75,louvain,0.26426035502958584,4,4
+3857290,Cameroon,60-75,greedy_modularity,0.26426035502958584,4,4
+3857290,Cameroon,60-75,label_propagation,0.07526627218934911,2,10
+3857290,Cameroon,75-90,louvain,0.1848972417522985,2,6
+3857290,Cameroon,75-90,greedy_modularity,0.18976473769605187,2,7
+3857290,Cameroon,75-90,label_propagation,0.0,1,12
+3857290,Switzerland,00-15,louvain,0.13969218704048628,3,4
+3857290,Switzerland,00-15,greedy_modularity,0.14959317713949621,2,6
+3857290,Switzerland,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857290,Switzerland,15-30,louvain,0.12493827160493823,3,4
+3857290,Switzerland,15-30,greedy_modularity,0.12493827160493823,3,4
+3857290,Switzerland,15-30,label_propagation,0.0,1,11
+3857290,Switzerland,30-45,louvain,0.17766003460207613,3,5
+3857290,Switzerland,30-45,greedy_modularity,0.17766003460207613,3,5
+3857290,Switzerland,30-45,label_propagation,0.0,1,11
+3857290,Switzerland,45-60,louvain,0.19379667733577194,3,5
+3857290,Switzerland,45-60,greedy_modularity,0.19379667733577194,3,5
+3857290,Switzerland,45-60,label_propagation,0.16613321140070106,2,7
+3857290,Switzerland,60-75,louvain,0.266803840877915,3,5
+3857290,Switzerland,60-75,greedy_modularity,0.266803840877915,3,5
+3857290,Switzerland,60-75,label_propagation,0.266803840877915,3,5
+3857290,Switzerland,75-90,louvain,0.1879244001810774,3,5
+3857290,Switzerland,75-90,greedy_modularity,0.17406066093254868,3,5
+3857290,Switzerland,75-90,label_propagation,0.0,1,13
+3857291,Costa Rica,00-15,louvain,0.4005102040816326,3,5
+3857291,Costa Rica,00-15,greedy_modularity,0.3571428571428571,3,4
+3857291,Costa Rica,00-15,label_propagation,0.3163265306122449,2,6
+3857291,Costa Rica,15-30,louvain,0.32352941176470584,2,6
+3857291,Costa Rica,15-30,greedy_modularity,0.32352941176470584,2,6
+3857291,Costa Rica,15-30,label_propagation,0.0,1,11
+3857291,Costa Rica,30-45,louvain,0.1989886972040452,3,6
+3857291,Costa Rica,30-45,greedy_modularity,0.1989886972040452,3,6
+3857291,Costa Rica,30-45,label_propagation,0.0,1,11
+3857291,Costa Rica,45-60,louvain,0.22145328719723179,2,5
+3857291,Costa Rica,45-60,greedy_modularity,0.22145328719723179,2,5
+3857291,Costa Rica,45-60,label_propagation,0.22145328719723179,2,5
+3857291,Costa Rica,60-75,louvain,0.33293697978596914,2,7
+3857291,Costa Rica,60-75,greedy_modularity,0.33293697978596914,2,7
+3857291,Costa Rica,60-75,label_propagation,0.33293697978596914,2,7
+3857291,Costa Rica,75-90,louvain,0.1927297668038409,2,6
+3857291,Costa Rica,75-90,greedy_modularity,0.1927297668038409,2,6
+3857291,Costa Rica,75-90,label_propagation,1.1102230246251565e-16,1,12
+3857291,Spain,00-15,louvain,0.17682598874108074,2,6
+3857291,Spain,00-15,greedy_modularity,0.18198931478360647,2,6
+3857291,Spain,00-15,label_propagation,0.18198931478360647,2,6
+3857291,Spain,15-30,louvain,0.16272632674297605,3,4
+3857291,Spain,15-30,greedy_modularity,0.16272632674297605,3,4
+3857291,Spain,15-30,label_propagation,0.0,1,11
+3857291,Spain,30-45,louvain,0.1324966557669441,2,7
+3857291,Spain,30-45,greedy_modularity,0.1324966557669441,2,7
+3857291,Spain,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857291,Spain,45-60,louvain,0.21510487400030182,3,5
+3857291,Spain,45-60,greedy_modularity,0.21510487400030182,3,5
+3857291,Spain,45-60,label_propagation,0.0,1,13
+3857291,Spain,60-75,louvain,0.21798887931709612,2,8
+3857291,Spain,60-75,greedy_modularity,0.21798887931709612,2,8
+3857291,Spain,60-75,label_propagation,0.21798887931709612,2,8
+3857291,Spain,75-90,louvain,0.12474938739140118,2,8
+3857291,Spain,75-90,greedy_modularity,0.12474938739140118,2,8
+3857291,Spain,75-90,label_propagation,0.0,1,11
+3857292,Costa Rica,00-15,louvain,0.3194444444444444,3,4
+3857292,Costa Rica,00-15,greedy_modularity,0.3194444444444444,3,4
+3857292,Costa Rica,00-15,label_propagation,0.22222222222222227,2,8
+3857292,Costa Rica,15-30,louvain,0.18331360946745567,3,5
+3857292,Costa Rica,15-30,greedy_modularity,0.20011834319526633,2,6
+3857292,Costa Rica,15-30,label_propagation,0.0,1,11
+3857292,Costa Rica,30-45,louvain,0.25020000000000003,3,4
+3857292,Costa Rica,30-45,greedy_modularity,0.25020000000000003,3,4
+3857292,Costa Rica,30-45,label_propagation,0.19520000000000004,2,7
+3857292,Costa Rica,45-60,louvain,0.1348002958579882,3,5
+3857292,Costa Rica,45-60,greedy_modularity,0.1348002958579882,3,5
+3857292,Costa Rica,45-60,label_propagation,0.0,1,11
+3857292,Costa Rica,60-75,louvain,0.07986111111111113,2,5
+3857292,Costa Rica,60-75,greedy_modularity,0.07986111111111113,2,5
+3857292,Costa Rica,60-75,label_propagation,0.0,1,7
+3857292,Costa Rica,75-90,louvain,0.114083762716343,3,6
+3857292,Costa Rica,75-90,greedy_modularity,0.114083762716343,3,6
+3857292,Costa Rica,75-90,label_propagation,0.0,1,13
+3857292,Germany,00-15,louvain,0.13540741752612534,3,4
+3857292,Germany,00-15,greedy_modularity,0.13540741752612534,3,4
+3857292,Germany,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857292,Germany,15-30,louvain,0.1937748559370181,3,5
+3857292,Germany,15-30,greedy_modularity,0.1937748559370181,3,5
+3857292,Germany,15-30,label_propagation,0.0,1,11
+3857292,Germany,30-45,louvain,0.15297668038408777,2,7
+3857292,Germany,30-45,greedy_modularity,0.15297668038408777,2,7
+3857292,Germany,30-45,label_propagation,0.0,1,11
+3857292,Germany,45-60,louvain,0.11415466392318246,3,5
+3857292,Germany,45-60,greedy_modularity,0.11415466392318246,3,5
+3857292,Germany,45-60,label_propagation,1.1102230246251565e-16,1,12
+3857292,Germany,60-75,louvain,0.1965893351800554,2,8
+3857292,Germany,60-75,greedy_modularity,0.1965893351800554,2,8
+3857292,Germany,60-75,label_propagation,0.0,1,13
+3857292,Germany,75-90,louvain,0.10657856937661592,2,6
+3857292,Germany,75-90,greedy_modularity,0.10539356506750933,2,7
+3857292,Germany,75-90,label_propagation,0.0,1,12
+3857293,Ghana,00-15,louvain,0.1745377589663622,3,5
+3857293,Ghana,00-15,greedy_modularity,0.1745377589663622,3,5
+3857293,Ghana,00-15,label_propagation,0.0,1,11
+3857293,Ghana,15-30,louvain,0.12500000000000006,3,4
+3857293,Ghana,15-30,greedy_modularity,0.12500000000000006,3,4
+3857293,Ghana,15-30,label_propagation,0.0,1,8
+3857293,Ghana,30-45,louvain,0.14841597796143252,3,4
+3857293,Ghana,30-45,greedy_modularity,0.14841597796143252,3,4
+3857293,Ghana,30-45,label_propagation,0.0,1,11
+3857293,Ghana,45-60,louvain,0.16463707739144368,3,6
+3857293,Ghana,45-60,greedy_modularity,0.17393045986220163,3,5
+3857293,Ghana,45-60,label_propagation,0.0,1,11
+3857293,Ghana,60-75,louvain,0.20112456747404844,3,5
+3857293,Ghana,60-75,greedy_modularity,0.19031141868512105,2,6
+3857293,Ghana,60-75,label_propagation,0.0,1,12
+3857293,Ghana,75-90,louvain,0.16664413196322336,3,5
+3857293,Ghana,75-90,greedy_modularity,0.16664413196322336,3,5
+3857293,Ghana,75-90,label_propagation,0.0,1,12
+3857293,Uruguay,00-15,louvain,0.1909183673469388,3,4
+3857293,Uruguay,00-15,greedy_modularity,0.1909183673469388,3,4
+3857293,Uruguay,00-15,label_propagation,0.0,1,11
+3857293,Uruguay,15-30,louvain,0.2558001189767995,3,6
+3857293,Uruguay,15-30,greedy_modularity,0.2558001189767995,3,6
+3857293,Uruguay,15-30,label_propagation,0.21891731112433077,2,8
+3857293,Uruguay,30-45,louvain,0.09329639889196681,2,7
+3857293,Uruguay,30-45,greedy_modularity,0.11739612188365653,2,6
+3857293,Uruguay,30-45,label_propagation,0.0,1,12
+3857293,Uruguay,45-60,louvain,0.1536133855464578,2,7
+3857293,Uruguay,45-60,greedy_modularity,0.17390530437878246,3,4
+3857293,Uruguay,45-60,label_propagation,0.0,1,11
+3857293,Uruguay,60-75,louvain,0.23925925925925928,3,6
+3857293,Uruguay,60-75,greedy_modularity,0.23925925925925928,3,6
+3857293,Uruguay,60-75,label_propagation,0.0,1,13
+3857293,Uruguay,75-90,louvain,0.28652777777777777,3,5
+3857293,Uruguay,75-90,greedy_modularity,0.28652777777777777,3,5
+3857293,Uruguay,75-90,label_propagation,0.27208333333333334,2,8
+3857294,Netherlands,00-15,louvain,0.16569444444444445,3,4
+3857294,Netherlands,00-15,greedy_modularity,0.16569444444444445,3,4
+3857294,Netherlands,00-15,label_propagation,0.0,1,11
+3857294,Netherlands,15-30,louvain,0.1263998746965307,2,6
+3857294,Netherlands,15-30,greedy_modularity,0.1200172292270342,3,5
+3857294,Netherlands,15-30,label_propagation,0.0,1,11
+3857294,Netherlands,30-45,louvain,0.16388671875000002,2,6
+3857294,Netherlands,30-45,greedy_modularity,0.16388671875000002,2,6
+3857294,Netherlands,30-45,label_propagation,0.0,1,11
+3857294,Netherlands,45-60,louvain,0.1284187824723067,2,6
+3857294,Netherlands,45-60,greedy_modularity,0.1293990785217136,2,6
+3857294,Netherlands,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857294,Netherlands,60-75,louvain,0.11834251606978881,3,6
+3857294,Netherlands,60-75,greedy_modularity,0.11834251606978881,3,6
+3857294,Netherlands,60-75,label_propagation,0.0,1,13
+3857294,Netherlands,75-90,louvain,0.23370699762646918,3,7
+3857294,Netherlands,75-90,greedy_modularity,0.23370699762646918,3,7
+3857294,Netherlands,75-90,label_propagation,0.22584288941634023,2,7
+3857294,Qatar,00-15,louvain,0.25073964497041423,3,5
+3857294,Qatar,00-15,greedy_modularity,0.25073964497041423,3,5
+3857294,Qatar,00-15,label_propagation,0.0,1,11
+3857294,Qatar,15-30,louvain,0.22887811634349026,4,3
+3857294,Qatar,15-30,greedy_modularity,0.22887811634349026,4,3
+3857294,Qatar,15-30,label_propagation,0.0,1,11
+3857294,Qatar,30-45,louvain,0.08193440082644626,3,4
+3857294,Qatar,30-45,greedy_modularity,0.0658574380165289,3,5
+3857294,Qatar,30-45,label_propagation,0.0,1,11
+3857294,Qatar,45-60,louvain,0.1646842560553633,3,5
+3857294,Qatar,45-60,greedy_modularity,0.1646842560553633,3,5
+3857294,Qatar,45-60,label_propagation,0.0,1,11
+3857294,Qatar,60-75,louvain,0.21665616467128757,3,5
+3857294,Qatar,60-75,greedy_modularity,0.21424070573408951,3,8
+3857294,Qatar,60-75,label_propagation,1.1102230246251565e-16,1,14
+3857294,Qatar,75-90,louvain,0.13520831513669312,3,7
+3857294,Qatar,75-90,greedy_modularity,0.13804699100358103,3,6
+3857294,Qatar,75-90,label_propagation,0.0,1,13
+3857295,Costa Rica,00-15,louvain,0.18578512396694208,2,6
+3857295,Costa Rica,00-15,greedy_modularity,0.18578512396694208,2,6
+3857295,Costa Rica,00-15,label_propagation,0.0,1,11
+3857295,Costa Rica,15-30,louvain,0.2025118682771468,3,5
+3857295,Costa Rica,15-30,greedy_modularity,0.2025118682771468,3,5
+3857295,Costa Rica,15-30,label_propagation,0.0,1,11
+3857295,Costa Rica,30-45,louvain,0.22241393822068853,3,5
+3857295,Costa Rica,30-45,greedy_modularity,0.22241393822068853,3,5
+3857295,Costa Rica,30-45,label_propagation,0.1654322026765423,2,8
+3857295,Costa Rica,45-60,louvain,0.2880658436213992,3,4
+3857295,Costa Rica,45-60,greedy_modularity,0.2880658436213992,3,4
+3857295,Costa Rica,45-60,label_propagation,0.2880658436213992,3,4
+3857295,Costa Rica,60-75,louvain,0.12244897959183675,3,3
+3857295,Costa Rica,60-75,greedy_modularity,0.12244897959183669,2,5
+3857295,Costa Rica,60-75,label_propagation,1.1102230246251565e-16,1,8
+3857295,Costa Rica,75-90,louvain,0.17718749999999997,3,6
+3857295,Costa Rica,75-90,greedy_modularity,0.17718749999999997,3,6
+3857295,Costa Rica,75-90,label_propagation,0.0,1,12
+3857295,Japan,00-15,louvain,0.1668915500084331,3,5
+3857295,Japan,00-15,greedy_modularity,0.1668915500084331,3,5
+3857295,Japan,00-15,label_propagation,0.0,1,11
+3857295,Japan,15-30,louvain,0.11432506887052342,3,4
+3857295,Japan,15-30,greedy_modularity,0.08115243342516068,3,5
+3857295,Japan,15-30,label_propagation,0.0,1,10
+3857295,Japan,30-45,louvain,0.13165509259259262,3,4
+3857295,Japan,30-45,greedy_modularity,0.13165509259259262,3,4
+3857295,Japan,30-45,label_propagation,0.0,1,11
+3857295,Japan,45-60,louvain,0.06675295857988166,3,4
+3857295,Japan,45-60,greedy_modularity,0.06712278106508877,4,3
+3857295,Japan,45-60,label_propagation,0.0,1,11
+3857295,Japan,60-75,louvain,0.19000000000000003,3,4
+3857295,Japan,60-75,greedy_modularity,0.19000000000000003,3,4
+3857295,Japan,60-75,label_propagation,0.0,1,12
+3857295,Japan,75-90,louvain,0.0647719478737998,2,6
+3857295,Japan,75-90,greedy_modularity,0.0647719478737998,2,6
+3857295,Japan,75-90,label_propagation,1.1102230246251565e-16,1,12
+3857296,Belgium,00-15,louvain,0.1701174094180028,2,6
+3857296,Belgium,00-15,greedy_modularity,0.1603964145941169,3,5
+3857296,Belgium,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857296,Belgium,15-30,louvain,0.19897762345679015,3,4
+3857296,Belgium,15-30,greedy_modularity,0.19897762345679015,3,4
+3857296,Belgium,15-30,label_propagation,0.0,1,11
+3857296,Belgium,30-45,louvain,0.1714973345064956,2,6
+3857296,Belgium,30-45,greedy_modularity,0.1714973345064956,2,6
+3857296,Belgium,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857296,Belgium,45-60,louvain,0.15640138408304488,2,6
+3857296,Belgium,45-60,greedy_modularity,0.15640138408304488,2,6
+3857296,Belgium,45-60,label_propagation,0.0,1,11
+3857296,Belgium,60-75,louvain,0.26147762345679015,2,7
+3857296,Belgium,60-75,greedy_modularity,0.26147762345679015,2,7
+3857296,Belgium,60-75,label_propagation,0.26147762345679015,2,7
+3857296,Belgium,75-90,louvain,0.12790697674418602,3,4
+3857296,Belgium,75-90,greedy_modularity,0.12979989183342344,3,5
+3857296,Belgium,75-90,label_propagation,0.0,1,12
+3857296,Croatia,00-15,louvain,0.1398414875781131,2,7
+3857296,Croatia,00-15,greedy_modularity,0.1398414875781131,2,7
+3857296,Croatia,00-15,label_propagation,0.0,1,11
+3857296,Croatia,15-30,louvain,0.1826923076923077,2,7
+3857296,Croatia,15-30,greedy_modularity,0.1826923076923077,2,7
+3857296,Croatia,15-30,label_propagation,0.0,1,10
+3857296,Croatia,30-45,louvain,0.21364999999999998,3,4
+3857296,Croatia,30-45,greedy_modularity,0.21364999999999998,3,4
+3857296,Croatia,30-45,label_propagation,0.0,1,11
+3857296,Croatia,45-60,louvain,0.18771433470507548,3,5
+3857296,Croatia,45-60,greedy_modularity,0.18334190672153639,3,6
+3857296,Croatia,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857296,Croatia,60-75,louvain,0.14530274919885308,3,6
+3857296,Croatia,60-75,greedy_modularity,0.15365154326193284,3,5
+3857296,Croatia,60-75,label_propagation,0.0,1,12
+3857296,Croatia,75-90,louvain,0.1707142857142857,3,5
+3857296,Croatia,75-90,greedy_modularity,0.1707142857142857,3,5
+3857296,Croatia,75-90,label_propagation,0.0,1,12
+3857297,Poland,00-15,louvain,0.29744199881023203,2,6
+3857297,Poland,00-15,greedy_modularity,0.29744199881023203,2,6
+3857297,Poland,00-15,label_propagation,0.28643664485425346,2,6
+3857297,Poland,15-30,louvain,0.21804912780348878,4,4
+3857297,Poland,15-30,greedy_modularity,0.21804912780348878,4,4
+3857297,Poland,15-30,label_propagation,0.1840512637949448,3,5
+3857297,Poland,30-45,louvain,0.2449951171875,3,5
+3857297,Poland,30-45,greedy_modularity,0.2449951171875,3,5
+3857297,Poland,30-45,label_propagation,0.0,1,11
+3857297,Poland,45-60,louvain,0.20321361058601137,3,4
+3857297,Poland,45-60,greedy_modularity,0.18052930056710773,3,5
+3857297,Poland,45-60,label_propagation,0.0,1,11
+3857297,Poland,60-75,louvain,0.33544921875,3,4
+3857297,Poland,60-75,greedy_modularity,0.33544921875,3,4
+3857297,Poland,60-75,label_propagation,0.32080078125,3,6
+3857297,Poland,75-90,louvain,0.21148393194706996,2,7
+3857297,Poland,75-90,greedy_modularity,0.21526465028355388,2,6
+3857297,Poland,75-90,label_propagation,0.21148393194706996,2,7
+3857297,Saudi Arabia,00-15,louvain,0.19306666666666664,3,4
+3857297,Saudi Arabia,00-15,greedy_modularity,0.19306666666666664,3,4
+3857297,Saudi Arabia,00-15,label_propagation,0.0,1,11
+3857297,Saudi Arabia,15-30,louvain,0.22380000000000003,2,7
+3857297,Saudi Arabia,15-30,greedy_modularity,0.2186,3,6
+3857297,Saudi Arabia,15-30,label_propagation,0.1512,2,7
+3857297,Saudi Arabia,30-45,louvain,0.15111871301775148,3,5
+3857297,Saudi Arabia,30-45,greedy_modularity,0.15111871301775148,3,5
+3857297,Saudi Arabia,30-45,label_propagation,0.0,1,11
+3857297,Saudi Arabia,45-60,louvain,0.11709636310165673,3,4
+3857297,Saudi Arabia,45-60,greedy_modularity,0.11709636310165673,3,4
+3857297,Saudi Arabia,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857297,Saudi Arabia,60-75,louvain,0.2388588088296543,3,5
+3857297,Saudi Arabia,60-75,greedy_modularity,0.2388588088296543,3,5
+3857297,Saudi Arabia,60-75,label_propagation,0.1207830070803831,2,10
+3857297,Saudi Arabia,75-90,louvain,0.1829752066115702,3,7
+3857297,Saudi Arabia,75-90,greedy_modularity,0.1829752066115702,3,7
+3857297,Saudi Arabia,75-90,label_propagation,0.15851239669421482,2,10
+3857298,Ghana,00-15,louvain,0.2821740941274469,4,4
+3857298,Ghana,00-15,greedy_modularity,0.2821740941274469,4,4
+3857298,Ghana,00-15,label_propagation,0.23552686380674717,3,7
+3857298,Ghana,15-30,louvain,0.17930029154518945,3,4
+3857298,Ghana,15-30,greedy_modularity,0.17930029154518945,3,4
+3857298,Ghana,15-30,label_propagation,0.0,1,11
+3857298,Ghana,30-45,louvain,0.2508641975308642,3,4
+3857298,Ghana,30-45,greedy_modularity,0.2508641975308642,3,4
+3857298,Ghana,30-45,label_propagation,0.17111111111111107,3,6
+3857298,Ghana,45-60,louvain,0.2731568998109641,3,4
+3857298,Ghana,45-60,greedy_modularity,0.2731568998109641,3,4
+3857298,Ghana,45-60,label_propagation,0.2731568998109641,3,4
+3857298,Ghana,60-75,louvain,0.16820453671664742,2,6
+3857298,Ghana,60-75,greedy_modularity,0.16993464052287577,2,7
+3857298,Ghana,60-75,label_propagation,0.0,1,11
+3857298,Ghana,75-90,louvain,0.16227213541666666,3,5
+3857298,Ghana,75-90,greedy_modularity,0.16227213541666666,3,5
+3857298,Ghana,75-90,label_propagation,0.16319444444444453,2,6
+3857298,Portugal,00-15,louvain,0.08364897150515699,2,7
+3857298,Portugal,00-15,greedy_modularity,0.08364897150515699,2,7
+3857298,Portugal,00-15,label_propagation,0.0,1,11
+3857298,Portugal,15-30,louvain,0.11392522785045564,2,6
+3857298,Portugal,15-30,greedy_modularity,0.11392522785045564,2,6
+3857298,Portugal,15-30,label_propagation,0.0,1,11
+3857298,Portugal,30-45,louvain,0.1522889912753652,3,4
+3857298,Portugal,30-45,greedy_modularity,0.1522889912753652,3,4
+3857298,Portugal,30-45,label_propagation,1.1102230246251565e-16,1,11
+3857298,Portugal,45-60,louvain,0.18449704142011836,2,7
+3857298,Portugal,45-60,greedy_modularity,0.1907692307692308,3,6
+3857298,Portugal,45-60,label_propagation,0.18449704142011836,2,7
+3857298,Portugal,60-75,louvain,0.13887755102040814,4,3
+3857298,Portugal,60-75,greedy_modularity,0.13887755102040814,4,3
+3857298,Portugal,60-75,label_propagation,0.0,1,11
+3857298,Portugal,75-90,louvain,0.18850386674598452,3,6
+3857298,Portugal,75-90,greedy_modularity,0.18850386674598452,3,6
+3857298,Portugal,75-90,label_propagation,0.0,1,14
+3857299,Ghana,00-15,louvain,0.157312925170068,3,4
+3857299,Ghana,00-15,greedy_modularity,0.157312925170068,3,4
+3857299,Ghana,00-15,label_propagation,0.14257369614512472,2,5
+3857299,Ghana,15-30,louvain,0.16319444444444442,3,6
+3857299,Ghana,15-30,greedy_modularity,0.16319444444444442,3,6
+3857299,Ghana,15-30,label_propagation,0.0,1,11
+3857299,Ghana,30-45,louvain,0.16494999999999999,3,5
+3857299,Ghana,30-45,greedy_modularity,0.17359999999999995,3,5
+3857299,Ghana,30-45,label_propagation,0.15554999999999997,2,6
+3857299,Ghana,45-60,louvain,0.1840816326530612,2,6
+3857299,Ghana,45-60,greedy_modularity,0.1840816326530612,2,6
+3857299,Ghana,45-60,label_propagation,0.1840816326530612,2,6
+3857299,Ghana,60-75,louvain,0.0931336742147553,2,5
+3857299,Ghana,60-75,greedy_modularity,0.10372534696859023,2,5
+3857299,Ghana,60-75,label_propagation,0.0,1,9
+3857299,Ghana,75-90,louvain,0.21875,3,5
+3857299,Ghana,75-90,greedy_modularity,0.2366071428571429,3,5
+3857299,Ghana,75-90,label_propagation,1.1102230246251565e-16,1,12
+3857299,South Korea,00-15,louvain,0.1449654241862034,3,6
+3857299,South Korea,00-15,greedy_modularity,0.1449654241862034,3,6
+3857299,South Korea,00-15,label_propagation,0.0,1,11
+3857299,South Korea,15-30,louvain,0.08758182900218209,2,7
+3857299,South Korea,15-30,greedy_modularity,0.051081134695496924,3,4
+3857299,South Korea,15-30,label_propagation,0.0,1,11
+3857299,South Korea,30-45,louvain,0.09319526627218941,2,6
+3857299,South Korea,30-45,greedy_modularity,0.0812222633136095,3,4
+3857299,South Korea,30-45,label_propagation,0.0,1,11
+3857299,South Korea,45-60,louvain,0.16124983485268857,4,4
+3857299,South Korea,45-60,greedy_modularity,0.16124983485268857,4,4
+3857299,South Korea,45-60,label_propagation,0.0,1,12
+3857299,South Korea,60-75,louvain,0.22437673130193905,2,6
+3857299,South Korea,60-75,greedy_modularity,0.22437673130193905,2,6
+3857299,South Korea,60-75,label_propagation,0.0,1,11
+3857299,South Korea,75-90,louvain,0.11572829884439667,3,5
+3857299,South Korea,75-90,greedy_modularity,0.11572829884439667,3,5
+3857299,South Korea,75-90,label_propagation,1.1102230246251565e-16,1,13
+3857300,Argentina,00-15,louvain,0.1277548209366391,3,4
+3857300,Argentina,00-15,greedy_modularity,0.1277548209366391,3,4
+3857300,Argentina,00-15,label_propagation,0.0,1,10
+3857300,Argentina,15-30,louvain,0.1419387755102041,3,5
+3857300,Argentina,15-30,greedy_modularity,0.12816326530612243,2,6
+3857300,Argentina,15-30,label_propagation,0.0,1,11
+3857300,Argentina,30-45,louvain,0.05729823928850432,3,6
+3857300,Argentina,30-45,greedy_modularity,0.06063337539811309,3,4
+3857300,Argentina,30-45,label_propagation,0.0,1,11
+3857300,Argentina,45-60,louvain,0.19879907024793386,3,5
+3857300,Argentina,45-60,greedy_modularity,0.19879907024793386,3,5
+3857300,Argentina,45-60,label_propagation,0.0,1,12
+3857300,Argentina,60-75,louvain,0.1462276906435911,3,6
+3857300,Argentina,60-75,greedy_modularity,0.1462276906435911,3,6
+3857300,Argentina,60-75,label_propagation,0.0,1,12
+3857300,Argentina,75-90,louvain,0.13064379300593837,2,6
+3857300,Argentina,75-90,greedy_modularity,0.13064379300593837,2,6
+3857300,Argentina,75-90,label_propagation,0.0,1,11
+3857300,Saudi Arabia,00-15,louvain,0.19526627218934905,2,6
+3857300,Saudi Arabia,00-15,greedy_modularity,0.19526627218934905,2,6
+3857300,Saudi Arabia,00-15,label_propagation,0.0,1,10
+3857300,Saudi Arabia,15-30,louvain,0.11548751486325806,3,5
+3857300,Saudi Arabia,15-30,greedy_modularity,0.11548751486325806,3,5
+3857300,Saudi Arabia,15-30,label_propagation,1.1102230246251565e-16,1,11
+3857300,Saudi Arabia,30-45,louvain,0.24717881944444448,3,6
+3857300,Saudi Arabia,30-45,greedy_modularity,0.24717881944444448,3,6
+3857300,Saudi Arabia,30-45,label_propagation,0.13802083333333331,2,10
+3857300,Saudi Arabia,45-60,louvain,0.32,3,4
+3857300,Saudi Arabia,45-60,greedy_modularity,0.32,3,4
+3857300,Saudi Arabia,45-60,label_propagation,0.3111111111111111,2,6
+3857300,Saudi Arabia,60-75,louvain,0.33599999999999997,4,3
+3857300,Saudi Arabia,60-75,greedy_modularity,0.33599999999999997,4,3
+3857300,Saudi Arabia,60-75,label_propagation,0.324,4,4
+3857300,Saudi Arabia,75-90,louvain,0.2624,3,4
+3857300,Saudi Arabia,75-90,greedy_modularity,0.2624,3,4
+3857300,Saudi Arabia,75-90,label_propagation,0.07279999999999999,2,10
+3857301,Qatar,00-15,louvain,0.2060491493383743,3,4
+3857301,Qatar,00-15,greedy_modularity,0.2060491493383743,3,4
+3857301,Qatar,00-15,label_propagation,0.0,1,11
+3857301,Qatar,15-30,louvain,0.24950690335305717,3,4
+3857301,Qatar,15-30,greedy_modularity,0.21400394477317547,3,4
+3857301,Qatar,15-30,label_propagation,0.19690992767915844,2,7
+3857301,Qatar,30-45,louvain,0.1240234375,4,3
+3857301,Qatar,30-45,greedy_modularity,0.13037109375,3,4
+3857301,Qatar,30-45,label_propagation,0.0,1,11
+3857301,Qatar,45-60,louvain,0.1114261709724848,3,4
+3857301,Qatar,45-60,greedy_modularity,0.1114261709724848,3,4
+3857301,Qatar,45-60,label_propagation,1.1102230246251565e-16,1,11
+3857301,Qatar,60-75,louvain,0.15625,2,7
+3857301,Qatar,60-75,greedy_modularity,0.15625,2,7
+3857301,Qatar,60-75,label_propagation,0.0,1,12
+3857301,Qatar,75-90,louvain,0.127890625,3,5
+3857301,Qatar,75-90,greedy_modularity,0.125703125,3,4
+3857301,Qatar,75-90,label_propagation,0.0,1,12
+3857301,Senegal,00-15,louvain,0.1423389863738849,2,6
+3857301,Senegal,00-15,greedy_modularity,0.1423389863738849,2,6
+3857301,Senegal,00-15,label_propagation,1.1102230246251565e-16,1,11
+3857301,Senegal,15-30,louvain,0.2178658944085542,2,6
+3857301,Senegal,15-30,greedy_modularity,0.2178658944085542,2,6
+3857301,Senegal,15-30,label_propagation,0.17242147471597236,2,7
+3857301,Senegal,30-45,louvain,0.1916897506925208,2,6
+3857301,Senegal,30-45,greedy_modularity,0.1916897506925208,2,6
+3857301,Senegal,30-45,label_propagation,0.1916897506925208,2,6
+3857301,Senegal,45-60,louvain,0.15760748496324348,3,5
+3857301,Senegal,45-60,greedy_modularity,0.1648474047672087,3,5
+3857301,Senegal,45-60,label_propagation,0.0,1,11
+3857301,Senegal,60-75,louvain,0.3565689981096408,4,5
+3857301,Senegal,60-75,greedy_modularity,0.3565689981096408,4,5
+3857301,Senegal,60-75,label_propagation,0.33813799621928164,4,6
+3857301,Senegal,75-90,louvain,0.1773255813953488,3,4
+3857301,Senegal,75-90,greedy_modularity,0.17543266630611143,3,4
+3857301,Senegal,75-90,label_propagation,0.0,1,11
+3869117,Netherlands,00-15,louvain,0.21875,2,7
+3869117,Netherlands,00-15,greedy_modularity,0.21875,2,7
+3869117,Netherlands,00-15,label_propagation,0.21875,2,7
+3869117,Netherlands,15-30,louvain,0.1742148760330578,3,5
+3869117,Netherlands,15-30,greedy_modularity,0.16826446280991733,3,6
+3869117,Netherlands,15-30,label_propagation,0.15851239669421482,2,7
+3869117,Netherlands,30-45,louvain,0.2222222222222222,3,5
+3869117,Netherlands,30-45,greedy_modularity,0.2222222222222222,3,5
+3869117,Netherlands,30-45,label_propagation,0.19753086419753085,2,7
+3869117,Netherlands,45-60,louvain,0.2695398100803506,3,4
+3869117,Netherlands,45-60,greedy_modularity,0.2695398100803506,3,4
+3869117,Netherlands,45-60,label_propagation,0.2652483564645727,3,4
+3869117,Netherlands,60-75,louvain,0.25793444328824133,2,6
+3869117,Netherlands,60-75,greedy_modularity,0.25793444328824133,2,6
+3869117,Netherlands,60-75,label_propagation,0.25793444328824133,2,6
+3869117,Netherlands,75-90,louvain,0.20061436672967864,3,6
+3869117,Netherlands,75-90,greedy_modularity,0.20061436672967864,3,6
+3869117,Netherlands,75-90,label_propagation,0.0,1,13
+3869117,United States,00-15,louvain,0.22038567493112948,3,5
+3869117,United States,00-15,greedy_modularity,0.21441689623507804,3,4
+3869117,United States,00-15,label_propagation,0.0,1,11
+3869117,United States,15-30,louvain,0.16532029478458046,3,5
+3869117,United States,15-30,greedy_modularity,0.16872165532879815,3,5
+3869117,United States,15-30,label_propagation,0.0,1,11
+3869117,United States,30-45,louvain,0.1488614540466392,3,5
+3869117,United States,30-45,greedy_modularity,0.1488614540466392,3,5
+3869117,United States,30-45,label_propagation,0.0,1,11
+3869117,United States,45-60,louvain,0.1773186682520809,3,5
+3869117,United States,45-60,greedy_modularity,0.1773186682520809,3,5
+3869117,United States,45-60,label_propagation,1.1102230246251565e-16,1,11
+3869117,United States,60-75,louvain,0.32493827160493816,2,7
+3869117,United States,60-75,greedy_modularity,0.32493827160493816,2,7
+3869117,United States,60-75,label_propagation,0.22567901234567897,3,8
+3869117,United States,75-90,louvain,0.10323837350864376,2,6
+3869117,United States,75-90,greedy_modularity,0.08262316370424481,2,8
+3869117,United States,75-90,label_propagation,0.0,1,12
+3869118,England,00-15,louvain,0.26686052443628205,2,6
+3869118,England,00-15,greedy_modularity,0.26686052443628205,2,6
+3869118,England,00-15,label_propagation,0.26686052443628205,2,6
+3869118,England,15-30,louvain,0.14166351606805297,3,5
+3869118,England,15-30,greedy_modularity,0.15005671077504731,3,4
+3869118,England,15-30,label_propagation,1.1102230246251565e-16,1,11
+3869118,England,30-45,louvain,0.2147471597237692,3,5
+3869118,England,30-45,greedy_modularity,0.18177767877032747,3,4
+3869118,England,30-45,label_propagation,0.179995544664736,2,8
+3869118,England,45-60,louvain,0.2132151946460552,3,5
+3869118,England,45-60,greedy_modularity,0.20492035064567815,2,6
+3869118,England,45-60,label_propagation,0.0,1,11
+3869118,England,60-75,louvain,0.166913214990138,2,7
+3869118,England,60-75,greedy_modularity,0.166913214990138,2,7
+3869118,England,60-75,label_propagation,0.0,1,13
+3869118,England,75-90,louvain,0.15622717311906498,3,5
+3869118,England,75-90,greedy_modularity,0.1481921110299489,3,4
+3869118,England,75-90,label_propagation,0.0,1,12
+3869118,Senegal,00-15,louvain,0.19425207756232682,3,5
+3869118,Senegal,00-15,greedy_modularity,0.1866343490304709,3,6
+3869118,Senegal,00-15,label_propagation,0.16308864265927983,2,9
+3869118,Senegal,15-30,louvain,0.20489408327246167,3,5
+3869118,Senegal,15-30,greedy_modularity,0.19978086194302414,3,5
+3869118,Senegal,15-30,label_propagation,0.0,1,11
+3869118,Senegal,30-45,louvain,0.2508544921875,2,6
+3869118,Senegal,30-45,greedy_modularity,0.2508544921875,2,6
+3869118,Senegal,30-45,label_propagation,0.12841796875,2,9
+3869118,Senegal,45-60,louvain,0.1389413988657845,4,3
+3869118,Senegal,45-60,greedy_modularity,0.14839319470699427,2,6
+3869118,Senegal,45-60,label_propagation,0.0,1,11
+3869118,Senegal,60-75,louvain,0.23558601134215498,3,5
+3869118,Senegal,60-75,greedy_modularity,0.23558601134215498,3,5
+3869118,Senegal,60-75,label_propagation,0.07537807183364835,2,10
+3869118,Senegal,75-90,louvain,0.12948960302457468,2,6
+3869118,Senegal,75-90,greedy_modularity,0.12948960302457468,2,6
+3869118,Senegal,75-90,label_propagation,0.0,1,12
+3869151,Argentina,00-15,louvain,0.16077007038277696,2,6
+3869151,Argentina,00-15,greedy_modularity,0.16077007038277696,2,6
+3869151,Argentina,00-15,label_propagation,0.0,1,11
+3869151,Argentina,15-30,louvain,0.17805526650479828,2,6
+3869151,Argentina,15-30,greedy_modularity,0.17302578332755236,3,5
+3869151,Argentina,15-30,label_propagation,0.0,1,11
+3869151,Argentina,30-45,louvain,0.18403628117913834,3,6
+3869151,Argentina,30-45,greedy_modularity,0.18403628117913834,3,6
+3869151,Argentina,30-45,label_propagation,0.0,1,11
+3869151,Argentina,45-60,louvain,0.22468749999999998,3,4
+3869151,Argentina,45-60,greedy_modularity,0.22468749999999998,3,4
+3869151,Argentina,45-60,label_propagation,0.0,1,12
+3869151,Argentina,60-75,louvain,0.15632170027774422,3,6
+3869151,Argentina,60-75,greedy_modularity,0.15632170027774422,3,6
+3869151,Argentina,60-75,label_propagation,0.0,1,13
+3869151,Argentina,75-90,louvain,0.10564280496712934,3,7
+3869151,Argentina,75-90,greedy_modularity,0.10564280496712934,3,7
+3869151,Argentina,75-90,label_propagation,0.0,1,13
+3869151,Australia,00-15,louvain,0.17281249999999998,3,4
+3869151,Australia,00-15,greedy_modularity,0.17281249999999998,3,4
+3869151,Australia,00-15,label_propagation,0.0,1,11
+3869151,Australia,15-30,louvain,0.15532104637336513,3,6
+3869151,Australia,15-30,greedy_modularity,0.15532104637336513,3,6
+3869151,Australia,15-30,label_propagation,1.1102230246251565e-16,1,11
+3869151,Australia,30-45,louvain,0.20370370370370364,3,4
+3869151,Australia,30-45,greedy_modularity,0.1994205089443184,3,4
+3869151,Australia,30-45,label_propagation,0.0,1,11
+3869151,Australia,45-60,louvain,0.2369614512471655,2,6
+3869151,Australia,45-60,greedy_modularity,0.2369614512471655,2,6
+3869151,Australia,45-60,label_propagation,0.2369614512471655,2,6
+3869151,Australia,60-75,louvain,0.30732533087103725,4,4
+3869151,Australia,60-75,greedy_modularity,0.30732533087103725,4,4
+3869151,Australia,60-75,label_propagation,0.30640196983687285,3,5
+3869151,Australia,75-90,louvain,0.14416896235078056,2,6
+3869151,Australia,75-90,greedy_modularity,0.14416896235078056,2,6
+3869151,Australia,75-90,label_propagation,0.0,1,11
+3869152,France,00-15,louvain,0.10424371301775148,3,4
+3869152,France,00-15,greedy_modularity,0.1035040680473373,2,6
+3869152,France,00-15,label_propagation,0.0,1,11
+3869152,France,15-30,louvain,0.2137451171875,2,6
+3869152,France,15-30,greedy_modularity,0.2137451171875,2,6
+3869152,France,15-30,label_propagation,0.0,1,11
+3869152,France,30-45,louvain,0.18525951557093423,3,5
+3869152,France,30-45,greedy_modularity,0.18525951557093423,3,5
+3869152,France,30-45,label_propagation,0.0,1,11
+3869152,France,45-60,louvain,0.2205810546875,2,7
+3869152,France,45-60,greedy_modularity,0.2205810546875,2,7
+3869152,France,45-60,label_propagation,0.17138671875,2,8
+3869152,France,60-75,louvain,0.19618231964000588,2,8
+3869152,France,60-75,greedy_modularity,0.20431122078676156,2,7
+3869152,France,60-75,label_propagation,1.1102230246251565e-16,1,12
+3869152,France,75-90,louvain,0.220907029478458,2,8
+3869152,France,75-90,greedy_modularity,0.2238095238095238,2,7
+3869152,France,75-90,label_propagation,0.0,1,12
+3869152,Poland,00-15,louvain,0.227076124567474,3,6
+3869152,Poland,00-15,greedy_modularity,0.2210207612456747,2,7
+3869152,Poland,00-15,label_propagation,0.0,1,11
+3869152,Poland,15-30,louvain,0.16503401360544218,2,6
+3869152,Poland,15-30,greedy_modularity,0.16666666666666663,2,6
+3869152,Poland,15-30,label_propagation,0.0,1,11
+3869152,Poland,30-45,louvain,0.23983471074380155,3,5
+3869152,Poland,30-45,greedy_modularity,0.23983471074380155,3,5
+3869152,Poland,30-45,label_propagation,0.23983471074380155,3,5
+3869152,Poland,45-60,louvain,0.19560986159169552,3,5
+3869152,Poland,45-60,greedy_modularity,0.19560986159169552,3,5
+3869152,Poland,45-60,label_propagation,0.0,1,11
+3869152,Poland,60-75,louvain,0.15699791883454733,4,4
+3869152,Poland,60-75,greedy_modularity,0.15699791883454733,4,4
+3869152,Poland,60-75,label_propagation,0.0,1,14
+3869152,Poland,75-90,louvain,0.19906305770374777,3,5
+3869152,Poland,75-90,greedy_modularity,0.19906305770374777,3,5
+3869152,Poland,75-90,label_propagation,0.19683224271267094,2,8
+3869219,Croatia,00-15,louvain,0.18519120707596248,2,6
+3869219,Croatia,00-15,greedy_modularity,0.18519120707596248,2,6
+3869219,Croatia,00-15,label_propagation,0.15579474505723206,2,7
+3869219,Croatia,105-120,louvain,0.12597165066300864,3,4
+3869219,Croatia,105-120,greedy_modularity,0.12597165066300864,3,4
+3869219,Croatia,105-120,label_propagation,0.0,1,11
+3869219,Croatia,15-30,louvain,0.11851000540832882,3,4
+3869219,Croatia,15-30,greedy_modularity,0.11851000540832882,3,4
+3869219,Croatia,15-30,label_propagation,0.0,1,11
+3869219,Croatia,30-45,louvain,0.1538610537190082,2,6
+3869219,Croatia,30-45,greedy_modularity,0.1538610537190082,2,6
+3869219,Croatia,30-45,label_propagation,0.0,1,11
+3869219,Croatia,45-60,louvain,0.09905325443786983,3,5
+3869219,Croatia,45-60,greedy_modularity,0.08757396449704145,2,6
+3869219,Croatia,45-60,label_propagation,0.0,1,11
+3869219,Croatia,60-75,louvain,0.16406879871002422,3,5
+3869219,Croatia,60-75,greedy_modularity,0.16326256382692828,3,4
+3869219,Croatia,60-75,label_propagation,1.1102230246251565e-16,1,12
+3869219,Croatia,75-90,louvain,0.2021420138303255,3,4
+3869219,Croatia,75-90,greedy_modularity,0.2021420138303255,3,4
+3869219,Croatia,75-90,label_propagation,0.16225333108449996,2,8
+3869219,Croatia,90-105,louvain,0.20444444444444443,2,6
+3869219,Croatia,90-105,greedy_modularity,0.20444444444444443,2,6
+3869219,Croatia,90-105,label_propagation,0.20444444444444443,2,6
+3869219,Japan,00-15,louvain,0.18942901234567905,3,5
+3869219,Japan,00-15,greedy_modularity,0.18942901234567905,3,5
+3869219,Japan,00-15,label_propagation,0.17939814814814817,3,6
+3869219,Japan,105-120,louvain,0.18259999999999998,3,5
+3869219,Japan,105-120,greedy_modularity,0.18259999999999998,3,5
+3869219,Japan,105-120,label_propagation,0.0,1,11
+3869219,Japan,15-30,louvain,0.18176020408163268,3,4
+3869219,Japan,15-30,greedy_modularity,0.18176020408163268,3,4
+3869219,Japan,15-30,label_propagation,1.1102230246251565e-16,1,11
+3869219,Japan,30-45,louvain,0.0953679733727811,2,6
+3869219,Japan,30-45,greedy_modularity,0.0953679733727811,2,6
+3869219,Japan,30-45,label_propagation,0.0,1,10
+3869219,Japan,45-60,louvain,0.19008264462809918,2,6
+3869219,Japan,45-60,greedy_modularity,0.19008264462809918,2,6
+3869219,Japan,45-60,label_propagation,0.17068411386593202,2,7
+3869219,Japan,60-75,louvain,0.24074074074074076,3,5
+3869219,Japan,60-75,greedy_modularity,0.21742112482853224,3,4
+3869219,Japan,60-75,label_propagation,0.21604938271604937,2,7
+3869219,Japan,75-90,louvain,0.26259999999999994,3,5
+3869219,Japan,75-90,greedy_modularity,0.2712,2,6
+3869219,Japan,75-90,label_propagation,0.12619999999999992,2,9
+3869219,Japan,90-105,louvain,0.20801267541874155,2,7
+3869219,Japan,90-105,greedy_modularity,0.20801267541874155,2,7
+3869219,Japan,90-105,label_propagation,0.12222725215029427,2,8
+3869220,Morocco,00-15,louvain,0.23499188750676042,3,4
+3869220,Morocco,00-15,greedy_modularity,0.23499188750676042,3,4
+3869220,Morocco,00-15,label_propagation,0.20632774472687931,2,7
+3869220,Morocco,105-120,louvain,0.447265625,3,4
+3869220,Morocco,105-120,greedy_modularity,0.447265625,3,4
+3869220,Morocco,105-120,label_propagation,0.4296875,2,7
+3869220,Morocco,15-30,louvain,0.23534971644612476,3,5
+3869220,Morocco,15-30,greedy_modularity,0.23534971644612476,3,5
+3869220,Morocco,15-30,label_propagation,0.0,1,11
+3869220,Morocco,30-45,louvain,0.23359999999999997,3,5
+3869220,Morocco,30-45,greedy_modularity,0.23359999999999997,3,5
+3869220,Morocco,30-45,label_propagation,0.14480000000000004,2,8
+3869220,Morocco,45-60,louvain,0.32986111111111116,3,4
+3869220,Morocco,45-60,greedy_modularity,0.32986111111111116,3,4
+3869220,Morocco,45-60,label_propagation,0.32986111111111116,3,4
+3869220,Morocco,60-75,louvain,0.25267538644470866,3,5
+3869220,Morocco,60-75,greedy_modularity,0.25267538644470866,3,5
+3869220,Morocco,60-75,label_propagation,0.24316290130796675,3,6
+3869220,Morocco,75-90,louvain,0.3557692307692308,4,5
+3869220,Morocco,75-90,greedy_modularity,0.3557692307692308,4,5
+3869220,Morocco,75-90,label_propagation,0.33210059171597633,3,8
+3869220,Morocco,90-105,louvain,0.24681122448979592,3,4
+3869220,Morocco,90-105,greedy_modularity,0.24681122448979592,3,4
+3869220,Morocco,90-105,label_propagation,1.1102230246251565e-16,1,11
+3869220,Spain,00-15,louvain,0.101348876953125,3,4
+3869220,Spain,00-15,greedy_modularity,0.101348876953125,3,4
+3869220,Spain,00-15,label_propagation,0.0,1,11
+3869220,Spain,105-120,louvain,0.12789940828402369,3,5
+3869220,Spain,105-120,greedy_modularity,0.1278994082840237,3,6
+3869220,Spain,105-120,label_propagation,0.0,1,12
+3869220,Spain,15-30,louvain,0.15859176171175415,3,5
+3869220,Spain,15-30,greedy_modularity,0.15986426618908478,2,6
+3869220,Spain,15-30,label_propagation,0.0,1,11
+3869220,Spain,30-45,louvain,0.08248299319727884,3,4
+3869220,Spain,30-45,greedy_modularity,0.07054673721340385,3,5
+3869220,Spain,30-45,label_propagation,0.0,1,11
+3869220,Spain,45-60,louvain,0.09545113038726864,3,5
+3869220,Spain,45-60,greedy_modularity,0.09545113038726864,3,5
+3869220,Spain,45-60,label_propagation,1.1102230246251565e-16,1,11
+3869220,Spain,60-75,louvain,0.16327146521804736,3,5
+3869220,Spain,60-75,greedy_modularity,0.16327146521804736,3,5
+3869220,Spain,60-75,label_propagation,0.0,1,12
+3869220,Spain,75-90,louvain,0.11457972019886695,3,4
+3869220,Spain,75-90,greedy_modularity,0.11457972019886695,3,4
+3869220,Spain,75-90,label_propagation,0.0,1,11
+3869220,Spain,90-105,louvain,0.12467681700660717,2,9
+3869220,Spain,90-105,greedy_modularity,0.12640045963803503,3,7
+3869220,Spain,90-105,label_propagation,0.0,1,13
+3869253,Brazil,00-15,louvain,0.1947111720774272,3,4
+3869253,Brazil,00-15,greedy_modularity,0.1947111720774272,3,4
+3869253,Brazil,00-15,label_propagation,0.1947111720774272,3,4
+3869253,Brazil,15-30,louvain,0.22358410819949287,3,5
+3869253,Brazil,15-30,greedy_modularity,0.20933462142253353,3,5
+3869253,Brazil,15-30,label_propagation,0.0,1,11
+3869253,Brazil,30-45,louvain,0.2261009667024704,2,6
+3869253,Brazil,30-45,greedy_modularity,0.2261009667024704,2,6
+3869253,Brazil,30-45,label_propagation,0.0,1,11
+3869253,Brazil,45-60,louvain,0.18188799621928167,2,6
+3869253,Brazil,45-60,greedy_modularity,0.194234404536862,3,4
+3869253,Brazil,45-60,label_propagation,0.0,1,11
+3869253,Brazil,60-75,louvain,0.29527115781572527,2,9
+3869253,Brazil,60-75,greedy_modularity,0.3228560705573278,3,5
+3869253,Brazil,60-75,label_propagation,0.29527115781572527,2,9
+3869253,Brazil,75-90,louvain,0.19590928819444442,3,5
+3869253,Brazil,75-90,greedy_modularity,0.19590928819444442,3,5
+3869253,Brazil,75-90,label_propagation,0.0,1,12
+3869253,South Korea,00-15,louvain,0.22065981611681987,2,6
+3869253,South Korea,00-15,greedy_modularity,0.21444023796646838,3,5
+3869253,South Korea,00-15,label_propagation,0.0,1,11
+3869253,South Korea,15-30,louvain,0.09010560146923781,3,6
+3869253,South Korea,15-30,greedy_modularity,0.10055096418732781,2,7
+3869253,South Korea,15-30,label_propagation,0.0,1,11
+3869253,South Korea,30-45,louvain,0.11106569560047566,3,5
+3869253,South Korea,30-45,greedy_modularity,0.11106569560047566,3,5
+3869253,South Korea,30-45,label_propagation,1.1102230246251565e-16,1,11
+3869253,South Korea,45-60,louvain,0.18500000000000003,3,5
+3869253,South Korea,45-60,greedy_modularity,0.18500000000000003,3,5
+3869253,South Korea,45-60,label_propagation,0.18000000000000002,2,7
+3869253,South Korea,60-75,louvain,0.18493150684931503,2,6
+3869253,South Korea,60-75,greedy_modularity,0.18493150684931503,2,6
+3869253,South Korea,60-75,label_propagation,0.0,1,12
+3869253,South Korea,75-90,louvain,0.14056643065389418,2,5
+3869253,South Korea,75-90,greedy_modularity,0.14056643065389418,2,5
+3869253,South Korea,75-90,label_propagation,0.0,1,10
+3869254,Portugal,00-15,louvain,0.21875,2,6
+3869254,Portugal,00-15,greedy_modularity,0.21875,2,6
+3869254,Portugal,00-15,label_propagation,0.21875,2,6
+3869254,Portugal,15-30,louvain,0.1836734693877551,3,4
+3869254,Portugal,15-30,greedy_modularity,0.18303571428571436,2,6
+3869254,Portugal,15-30,label_propagation,1.1102230246251565e-16,1,11
+3869254,Portugal,30-45,louvain,0.16431006186087616,3,5
+3869254,Portugal,30-45,greedy_modularity,0.16651937886630475,3,5
+3869254,Portugal,30-45,label_propagation,1.1102230246251565e-16,1,11
+3869254,Portugal,45-60,louvain,0.27146814404432135,3,5
+3869254,Portugal,45-60,greedy_modularity,0.27146814404432135,3,5
+3869254,Portugal,45-60,label_propagation,0.0,1,11
+3869254,Portugal,60-75,louvain,0.16942148760330578,2,7
+3869254,Portugal,60-75,greedy_modularity,0.16942148760330578,2,7
+3869254,Portugal,60-75,label_propagation,0.12370867768595041,2,9
+3869254,Portugal,75-90,louvain,0.18262975778546714,2,7
+3869254,Portugal,75-90,greedy_modularity,0.18262975778546714,2,7
+3869254,Portugal,75-90,label_propagation,0.0,1,13
+3869254,Switzerland,00-15,louvain,0.22456337125460663,3,4
+3869254,Switzerland,00-15,greedy_modularity,0.22456337125460663,3,4
+3869254,Switzerland,00-15,label_propagation,0.0,1,11
+3869254,Switzerland,15-30,louvain,0.21842462652784064,3,5
+3869254,Switzerland,15-30,greedy_modularity,0.21525577184246267,2,6
+3869254,Switzerland,15-30,label_propagation,0.0,1,11
+3869254,Switzerland,30-45,louvain,0.13831111111111105,2,6
+3869254,Switzerland,30-45,greedy_modularity,0.13831111111111105,2,6
+3869254,Switzerland,30-45,label_propagation,0.0,1,11
+3869254,Switzerland,45-60,louvain,0.11418367346938774,2,7
+3869254,Switzerland,45-60,greedy_modularity,0.09397959183673465,3,6
+3869254,Switzerland,45-60,label_propagation,0.0,1,13
+3869254,Switzerland,60-75,louvain,0.23496972318339102,4,4
+3869254,Switzerland,60-75,greedy_modularity,0.23064446366782004,4,3
+3869254,Switzerland,60-75,label_propagation,0.19679930795847753,2,9
+3869254,Switzerland,75-90,louvain,0.22676257524742371,3,6
+3869254,Switzerland,75-90,greedy_modularity,0.2254361799816345,3,5
+3869254,Switzerland,75-90,label_propagation,0.19202122232425262,2,9
+3869321,Argentina,00-15,louvain,0.20104514443315435,3,4
+3869321,Argentina,00-15,greedy_modularity,0.20104514443315435,3,4
+3869321,Argentina,00-15,label_propagation,1.1102230246251565e-16,1,11
+3869321,Argentina,105-120,louvain,0.16165139525197833,3,5
+3869321,Argentina,105-120,greedy_modularity,0.15925655976676384,3,5
+3869321,Argentina,105-120,label_propagation,0.0,1,12
+3869321,Argentina,15-30,louvain,0.2896090534979424,3,5
+3869321,Argentina,15-30,greedy_modularity,0.2896090534979424,3,5
+3869321,Argentina,15-30,label_propagation,0.18861454046639234,2,9
+3869321,Argentina,30-45,louvain,0.12292729591836737,3,5
+3869321,Argentina,30-45,greedy_modularity,0.12292729591836737,3,5
+3869321,Argentina,30-45,label_propagation,0.08785076530612246,2,9
+3869321,Argentina,45-60,louvain,0.23546511627906977,3,5
+3869321,Argentina,45-60,greedy_modularity,0.22255273120605734,3,4
+3869321,Argentina,45-60,label_propagation,0.0,1,11
+3869321,Argentina,60-75,louvain,0.29679999999999995,2,6
+3869321,Argentina,60-75,greedy_modularity,0.29679999999999995,2,6
+3869321,Argentina,60-75,label_propagation,0.23919999999999997,3,6
+3869321,Argentina,75-90,louvain,0.2645659928656362,4,4
+3869321,Argentina,75-90,greedy_modularity,0.2645659928656362,4,4
+3869321,Argentina,75-90,label_propagation,0.25980975029726516,4,5
+3869321,Argentina,90-105,louvain,0.09505000000000001,3,5
+3869321,Argentina,90-105,greedy_modularity,0.09505000000000001,3,5
+3869321,Argentina,90-105,label_propagation,0.0,1,11
+3869321,Netherlands,00-15,louvain,0.12918083900226754,2,6
+3869321,Netherlands,00-15,greedy_modularity,0.12918083900226754,2,6
+3869321,Netherlands,00-15,label_propagation,0.0,1,11
+3869321,Netherlands,105-120,louvain,0.16500000000000004,3,3
+3869321,Netherlands,105-120,greedy_modularity,0.195,2,5
+3869321,Netherlands,105-120,label_propagation,0.15500000000000003,2,5
+3869321,Netherlands,15-30,louvain,0.11236447704081633,3,5
+3869321,Netherlands,15-30,greedy_modularity,0.11069036989795925,3,5
+3869321,Netherlands,15-30,label_propagation,1.1102230246251565e-16,1,11
+3869321,Netherlands,30-45,louvain,0.18357142857142852,3,5
+3869321,Netherlands,30-45,greedy_modularity,0.1660204081632653,3,6
+3869321,Netherlands,30-45,label_propagation,0.0,1,11
+3869321,Netherlands,45-60,louvain,0.10508264462809913,3,4
+3869321,Netherlands,45-60,greedy_modularity,0.1355371900826446,2,6
+3869321,Netherlands,45-60,label_propagation,0.0,1,11
+3869321,Netherlands,60-75,louvain,0.10751471253961066,2,6
+3869321,Netherlands,60-75,greedy_modularity,0.10751471253961066,2,6
+3869321,Netherlands,60-75,label_propagation,0.0,1,10
+3869321,Netherlands,75-90,louvain,0.17908465161212417,3,5
+3869321,Netherlands,75-90,greedy_modularity,0.184458398744113,2,7
+3869321,Netherlands,75-90,label_propagation,0.0,1,12
+3869321,Netherlands,90-105,louvain,0.18120659722222224,4,4
+3869321,Netherlands,90-105,greedy_modularity,0.18120659722222224,4,4
+3869321,Netherlands,90-105,label_propagation,0.10394965277777782,2,7
+3869354,England,00-15,louvain,0.15677501826150475,3,4
+3869354,England,00-15,greedy_modularity,0.15677501826150475,3,4
+3869354,England,00-15,label_propagation,0.0,1,11
+3869354,England,15-30,louvain,0.12032751868992522,2,7
+3869354,England,15-30,greedy_modularity,0.11316304734781057,2,6
+3869354,England,15-30,label_propagation,0.0,1,11
+3869354,England,30-45,louvain,0.1283087103724223,2,6
+3869354,England,30-45,greedy_modularity,0.1283087103724223,2,6
+3869354,England,30-45,label_propagation,0.0,1,11
+3869354,England,45-60,louvain,0.22421760134425545,2,6
+3869354,England,45-60,greedy_modularity,0.22421760134425545,2,6
+3869354,England,45-60,label_propagation,0.13946649863474053,2,8
+3869354,England,60-75,louvain,0.27359999999999995,3,4
+3869354,England,60-75,greedy_modularity,0.27359999999999995,3,4
+3869354,England,60-75,label_propagation,0.22480000000000006,2,8
+3869354,England,75-90,louvain,0.27884615384615385,3,5
+3869354,England,75-90,greedy_modularity,0.27884615384615385,3,5
+3869354,England,75-90,label_propagation,0.24630177514792906,3,6
+3869354,France,00-15,louvain,0.1882273570585259,2,6
+3869354,France,00-15,greedy_modularity,0.1959015010963063,2,6
+3869354,France,00-15,label_propagation,0.0,1,11
+3869354,France,15-30,louvain,0.293469387755102,2,5
+3869354,France,15-30,greedy_modularity,0.293469387755102,2,5
+3869354,France,15-30,label_propagation,0.293469387755102,2,5
+3869354,France,30-45,louvain,0.16500159421830163,3,6
+3869354,France,30-45,greedy_modularity,0.16500159421830163,3,6
+3869354,France,30-45,label_propagation,0.0,1,11
+3869354,France,45-60,louvain,0.194824509220702,3,4
+3869354,France,45-60,greedy_modularity,0.1853063652587745,3,5
+3869354,France,45-60,label_propagation,0.0,1,11
+3869354,France,60-75,louvain,0.20762182423990003,3,4
+3869354,France,60-75,greedy_modularity,0.20762182423990003,3,4
+3869354,France,60-75,label_propagation,0.0,1,11
+3869354,France,75-90,louvain,0.24316290130796675,3,5
+3869354,France,75-90,greedy_modularity,0.24316290130796675,3,5
+3869354,France,75-90,label_propagation,1.1102230246251565e-16,1,12
+3869420,Brazil,00-15,louvain,0.21502942507922132,2,6
+3869420,Brazil,00-15,greedy_modularity,0.21502942507922132,2,6
+3869420,Brazil,00-15,label_propagation,0.0,1,11
+3869420,Brazil,105-120,louvain,0.27419354838709675,4,4
+3869420,Brazil,105-120,greedy_modularity,0.27419354838709675,4,4
+3869420,Brazil,105-120,label_propagation,0.2565036420395421,5,3
+3869420,Brazil,15-30,louvain,0.18676575293698822,3,4
+3869420,Brazil,15-30,greedy_modularity,0.18676575293698822,3,4
+3869420,Brazil,15-30,label_propagation,0.16229085083659664,2,7
+3869420,Brazil,30-45,louvain,0.14516129032258063,2,6
+3869420,Brazil,30-45,greedy_modularity,0.14516129032258063,2,6
+3869420,Brazil,30-45,label_propagation,0.0,1,11
+3869420,Brazil,45-60,louvain,0.18855385836143618,3,5
+3869420,Brazil,45-60,greedy_modularity,0.18855385836143618,3,5
+3869420,Brazil,45-60,label_propagation,0.0,1,12
+3869420,Brazil,60-75,louvain,0.23100907029478457,2,6
+3869420,Brazil,60-75,greedy_modularity,0.23100907029478457,2,6
+3869420,Brazil,60-75,label_propagation,0.0,1,11
+3869420,Brazil,75-90,louvain,0.19064381185593307,3,6
+3869420,Brazil,75-90,greedy_modularity,0.19202122232425267,3,5
+3869420,Brazil,75-90,label_propagation,0.0,1,12
+3869420,Brazil,90-105,louvain,0.21818594104308392,3,5
+3869420,Brazil,90-105,greedy_modularity,0.21818594104308392,3,5
+3869420,Brazil,90-105,label_propagation,0.15578231292517009,2,9
+3869420,Croatia,00-15,louvain,0.25044589774078485,3,4
+3869420,Croatia,00-15,greedy_modularity,0.25044589774078485,3,4
+3869420,Croatia,00-15,label_propagation,0.2222057074910821,2,7
+3869420,Croatia,105-120,louvain,0.1529402339368691,3,5
+3869420,Croatia,105-120,greedy_modularity,0.1529402339368691,3,5
+3869420,Croatia,105-120,label_propagation,0.0,1,12
+3869420,Croatia,15-30,louvain,0.18636503539550628,4,4
+3869420,Croatia,15-30,greedy_modularity,0.18636503539550628,3,5
+3869420,Croatia,15-30,label_propagation,0.0,1,11
+3869420,Croatia,30-45,louvain,0.24425557645794146,2,7
+3869420,Croatia,30-45,greedy_modularity,0.24425557645794146,2,7
+3869420,Croatia,30-45,label_propagation,0.24425557645794146,2,7
+3869420,Croatia,45-60,louvain,0.12998215348007136,3,4
+3869420,Croatia,45-60,greedy_modularity,0.12998215348007136,3,4
+3869420,Croatia,45-60,label_propagation,0.0,1,11
+3869420,Croatia,60-75,louvain,0.11539713541666671,2,6
+3869420,Croatia,60-75,greedy_modularity,0.11539713541666671,2,6
+3869420,Croatia,60-75,label_propagation,0.0,1,12
+3869420,Croatia,75-90,louvain,0.1417233560090703,3,6
+3869420,Croatia,75-90,greedy_modularity,0.1417233560090703,3,6
+3869420,Croatia,75-90,label_propagation,0.0,1,11
+3869420,Croatia,90-105,louvain,0.17723730180059125,3,6
+3869420,Croatia,90-105,greedy_modularity,0.17723730180059125,3,6
+3869420,Croatia,90-105,label_propagation,1.1102230246251565e-16,1,11
+3869486,Morocco,00-15,louvain,0.42508917954815695,3,5
+3869486,Morocco,00-15,greedy_modularity,0.42508917954815695,3,5
+3869486,Morocco,00-15,label_propagation,0.41676575505350777,4,5
+3869486,Morocco,15-30,louvain,0.15236739053043785,3,5
+3869486,Morocco,15-30,greedy_modularity,0.14364542541829828,3,5
+3869486,Morocco,15-30,label_propagation,0.0,1,11
+3869486,Morocco,30-45,louvain,0.17159125884887655,3,5
+3869486,Morocco,30-45,greedy_modularity,0.17159125884887655,3,5
+3869486,Morocco,30-45,label_propagation,0.0,1,11
+3869486,Morocco,45-60,louvain,0.31887755102040816,3,4
+3869486,Morocco,45-60,greedy_modularity,0.3035714285714286,3,4
+3869486,Morocco,45-60,label_propagation,0.31887755102040816,3,4
+3869486,Morocco,60-75,louvain,0.41111111111111115,3,5
+3869486,Morocco,60-75,greedy_modularity,0.41111111111111115,3,5
+3869486,Morocco,60-75,label_propagation,0.3511111111111111,4,4
+3869486,Morocco,75-90,louvain,0.400390625,3,5
+3869486,Morocco,75-90,greedy_modularity,0.412109375,3,4
+3869486,Morocco,75-90,label_propagation,0.412109375,3,4
+3869486,Portugal,00-15,louvain,0.03896707793415583,3,5
+3869486,Portugal,00-15,greedy_modularity,0.03896707793415583,3,5
+3869486,Portugal,00-15,label_propagation,0.0,1,11
+3869486,Portugal,15-30,louvain,0.15752171925011427,3,4
+3869486,Portugal,15-30,greedy_modularity,0.15752171925011427,3,4
+3869486,Portugal,15-30,label_propagation,0.0,1,11
+3869486,Portugal,30-45,louvain,0.11302437641723358,3,5
+3869486,Portugal,30-45,greedy_modularity,0.11302437641723358,3,5
+3869486,Portugal,30-45,label_propagation,0.0,1,11
+3869486,Portugal,45-60,louvain,0.16005940082644626,3,6
+3869486,Portugal,45-60,greedy_modularity,0.13817148760330578,2,7
+3869486,Portugal,45-60,label_propagation,0.0,1,13
+3869486,Portugal,60-75,louvain,0.14826977747279682,3,5
+3869486,Portugal,60-75,greedy_modularity,0.14826977747279682,3,5
+3869486,Portugal,60-75,label_propagation,1.1102230246251565e-16,1,11
+3869486,Portugal,75-90,louvain,0.1344581618655693,3,5
+3869486,Portugal,75-90,greedy_modularity,0.1344581618655693,3,5
+3869486,Portugal,75-90,label_propagation,0.0,1,12
+3869519,Argentina,00-15,louvain,0.15816440187124076,2,7
+3869519,Argentina,00-15,greedy_modularity,0.15760748496324345,3,4
+3869519,Argentina,00-15,label_propagation,0.15047894854087765,2,8
+3869519,Argentina,15-30,louvain,0.14108560090702943,2,7
+3869519,Argentina,15-30,greedy_modularity,0.1389597505668934,3,5
+3869519,Argentina,15-30,label_propagation,0.0,1,11
+3869519,Argentina,30-45,louvain,0.2157943067033976,3,5
+3869519,Argentina,30-45,greedy_modularity,0.2157943067033976,3,5
+3869519,Argentina,30-45,label_propagation,0.0,1,11
+3869519,Argentina,45-60,louvain,0.1492387245044527,3,4
+3869519,Argentina,45-60,greedy_modularity,0.14607871301350184,3,5
+3869519,Argentina,45-60,label_propagation,0.0,1,11
+3869519,Argentina,60-75,louvain,0.23399653979238755,4,3
+3869519,Argentina,60-75,greedy_modularity,0.268598615916955,3,4
+3869519,Argentina,60-75,label_propagation,0.22707612456747406,4,4
+3869519,Argentina,75-90,louvain,0.18922420362749576,3,6
+3869519,Argentina,75-90,greedy_modularity,0.19044352994970273,3,6
+3869519,Argentina,75-90,label_propagation,0.09594573997866182,2,11
+3869519,Croatia,00-15,louvain,0.11747200000000012,2,6
+3869519,Croatia,00-15,greedy_modularity,0.11747200000000012,2,6
+3869519,Croatia,00-15,label_propagation,0.0,1,11
+3869519,Croatia,15-30,louvain,0.18455620191405508,2,6
+3869519,Croatia,15-30,greedy_modularity,0.18455620191405508,2,6
+3869519,Croatia,15-30,label_propagation,0.18455620191405508,2,6
+3869519,Croatia,30-45,louvain,0.1586,3,5
+3869519,Croatia,30-45,greedy_modularity,0.15335,3,4
+3869519,Croatia,30-45,label_propagation,0.0,1,11
+3869519,Croatia,45-60,louvain,0.15398483727810652,3,6
+3869519,Croatia,45-60,greedy_modularity,0.15398483727810652,3,6
+3869519,Croatia,45-60,label_propagation,0.0,1,12
+3869519,Croatia,60-75,louvain,0.11772853185595566,3,4
+3869519,Croatia,60-75,greedy_modularity,0.11157279162819334,3,6
+3869519,Croatia,60-75,label_propagation,0.0,1,12
+3869519,Croatia,75-90,louvain,0.15755,3,5
+3869519,Croatia,75-90,greedy_modularity,0.15755,3,5
+3869519,Croatia,75-90,label_propagation,0.0,1,12
+3869552,France,00-15,louvain,0.1505102040816327,2,7
+3869552,France,00-15,greedy_modularity,0.1505102040816327,2,7
+3869552,France,00-15,label_propagation,1.1102230246251565e-16,1,11
+3869552,France,15-30,louvain,0.1483154296875,2,7
+3869552,France,15-30,greedy_modularity,0.154296875,2,6
+3869552,France,15-30,label_propagation,0.0,1,11
+3869552,France,30-45,louvain,0.1757592045149154,4,4
+3869552,France,30-45,greedy_modularity,0.1757592045149154,4,4
+3869552,France,30-45,label_propagation,1.1102230246251565e-16,1,11
+3869552,France,45-60,louvain,0.2714681440443213,3,5
+3869552,France,45-60,greedy_modularity,0.2714681440443213,3,5
+3869552,France,45-60,label_propagation,0.0,1,11
+3869552,France,60-75,louvain,0.3060678167757287,3,5
+3869552,France,60-75,greedy_modularity,0.3060678167757287,3,5
+3869552,France,60-75,label_propagation,0.2923854848304581,3,5
+3869552,France,75-90,louvain,0.23070790816326534,3,6
+3869552,France,75-90,greedy_modularity,0.23198341836734696,2,7
+3869552,France,75-90,label_propagation,0.23070790816326536,2,6
+3869552,Morocco,00-15,louvain,0.1400352906577787,3,4
+3869552,Morocco,00-15,greedy_modularity,0.13714341731202825,3,5
+3869552,Morocco,00-15,label_propagation,1.1102230246251565e-16,1,11
+3869552,Morocco,15-30,louvain,0.16992469155584045,3,4
+3869552,Morocco,15-30,greedy_modularity,0.16992469155584045,3,4
+3869552,Morocco,15-30,label_propagation,0.0,1,11
+3869552,Morocco,30-45,louvain,0.1881103515625,3,6
+3869552,Morocco,30-45,greedy_modularity,0.1881103515625,3,6
+3869552,Morocco,30-45,label_propagation,0.0,1,11
+3869552,Morocco,45-60,louvain,0.15623887504449985,2,7
+3869552,Morocco,45-60,greedy_modularity,0.15623887504449985,2,7
+3869552,Morocco,45-60,label_propagation,0.0,1,10
+3869552,Morocco,60-75,louvain,0.12978159323317767,2,7
+3869552,Morocco,60-75,greedy_modularity,0.12978159323317767,2,7
+3869552,Morocco,60-75,label_propagation,1.1102230246251565e-16,1,11
+3869552,Morocco,75-90,louvain,0.15055555555555555,2,6
+3869552,Morocco,75-90,greedy_modularity,0.15055555555555555,2,6
+3869552,Morocco,75-90,label_propagation,0.0,1,11
+3869684,Croatia,00-15,louvain,0.17884898130644825,3,4
+3869684,Croatia,00-15,greedy_modularity,0.17884898130644825,3,4
+3869684,Croatia,00-15,label_propagation,0.17128754463348045,2,7
+3869684,Croatia,15-30,louvain,0.10438271604938272,3,5
+3869684,Croatia,15-30,greedy_modularity,0.10438271604938272,3,5
+3869684,Croatia,15-30,label_propagation,0.05919753086419748,2,8
+3869684,Croatia,30-45,louvain,0.12784580498866213,2,7
+3869684,Croatia,30-45,greedy_modularity,0.12784580498866213,2,7
+3869684,Croatia,30-45,label_propagation,0.0,1,11
+3869684,Croatia,45-60,louvain,0.1608996539792387,2,7
+3869684,Croatia,45-60,greedy_modularity,0.18122837370242212,3,4
+3869684,Croatia,45-60,label_propagation,0.0,1,11
+3869684,Croatia,60-75,louvain,0.22052939365958757,4,4
+3869684,Croatia,60-75,greedy_modularity,0.21037242228377961,4,4
+3869684,Croatia,60-75,label_propagation,0.20298553401046476,3,6
+3869684,Croatia,75-90,louvain,0.19180000000000003,3,5
+3869684,Croatia,75-90,greedy_modularity,0.19180000000000003,3,5
+3869684,Croatia,75-90,label_propagation,0.0,1,11
+3869684,Morocco,00-15,louvain,0.28925540123456794,3,4
+3869684,Morocco,00-15,greedy_modularity,0.28925540123456794,3,4
+3869684,Morocco,00-15,label_propagation,0.2487461419753087,3,6
+3869684,Morocco,15-30,louvain,0.2031997984378936,3,5
+3869684,Morocco,15-30,greedy_modularity,0.2031997984378936,3,4
+3869684,Morocco,15-30,label_propagation,0.18783068783068776,3,6
+3869684,Morocco,30-45,louvain,0.18271604938271604,2,6
+3869684,Morocco,30-45,greedy_modularity,0.18271604938271604,2,6
+3869684,Morocco,30-45,label_propagation,0.0,1,10
+3869684,Morocco,45-60,louvain,0.13066106647187728,2,6
+3869684,Morocco,45-60,greedy_modularity,0.13066106647187728,2,6
+3869684,Morocco,45-60,label_propagation,0.0,1,12
+3869684,Morocco,60-75,louvain,0.22768787053356837,3,6
+3869684,Morocco,60-75,greedy_modularity,0.22768787053356837,3,6
+3869684,Morocco,60-75,label_propagation,0.1624739625060086,2,10
+3869684,Morocco,75-90,louvain,0.13265306122448975,2,6
+3869684,Morocco,75-90,greedy_modularity,0.13265306122448975,2,6
+3869684,Morocco,75-90,label_propagation,0.0,1,11
+3869685,Argentina,00-15,louvain,0.2986489022330643,3,5
+3869685,Argentina,00-15,greedy_modularity,0.2986489022330643,3,5
+3869685,Argentina,00-15,label_propagation,0.2986489022330643,3,5
+3869685,Argentina,105-120,louvain,0.20446280991735538,4,5
+3869685,Argentina,105-120,greedy_modularity,0.20446280991735535,3,5
+3869685,Argentina,105-120,label_propagation,0.0,1,13
+3869685,Argentina,15-30,louvain,0.20790316838732642,3,5
+3869685,Argentina,15-30,greedy_modularity,0.20790316838732642,3,5
+3869685,Argentina,15-30,label_propagation,0.0875756496974012,2,9
+3869685,Argentina,30-45,louvain,0.15270948708658977,3,4
+3869685,Argentina,30-45,greedy_modularity,0.15270948708658977,3,4
+3869685,Argentina,30-45,label_propagation,1.1102230246251565e-16,1,11
+3869685,Argentina,45-60,louvain,0.20271604938271603,3,5
+3869685,Argentina,45-60,greedy_modularity,0.20271604938271603,3,5
+3869685,Argentina,45-60,label_propagation,0.13308641975308638,2,8
+3869685,Argentina,60-75,louvain,0.2415229030339084,2,6
+3869685,Argentina,60-75,greedy_modularity,0.2415229030339084,2,6
+3869685,Argentina,60-75,label_propagation,0.0,1,10
+3869685,Argentina,75-90,louvain,0.13214990138067065,3,5
+3869685,Argentina,75-90,greedy_modularity,0.12393162393162391,3,6
+3869685,Argentina,75-90,label_propagation,0.0,1,11
+3869685,Argentina,90-105,louvain,0.1460353185595568,2,8
+3869685,Argentina,90-105,greedy_modularity,0.1605782548476454,2,7
+3869685,Argentina,90-105,label_propagation,0.0,1,13
+3869685,France,00-15,louvain,0.24777091906721535,4,4
+3869685,France,00-15,greedy_modularity,0.2611454046639232,3,5
+3869685,France,00-15,label_propagation,0.24468449931412894,4,3
+3869685,France,105-120,louvain,0.23500000000000001,5,3
+3869685,France,105-120,greedy_modularity,0.27375,3,5
+3869685,France,105-120,label_propagation,0.24,4,3
+3869685,France,15-30,louvain,0.24515235457063705,3,5
+3869685,France,15-30,greedy_modularity,0.24515235457063705,3,5
+3869685,France,15-30,label_propagation,0.24376731301939053,3,4
+3869685,France,30-45,louvain,0.19224489795918365,3,5
+3869685,France,30-45,greedy_modularity,0.19224489795918365,3,5
+3869685,France,30-45,label_propagation,0.0,1,13
+3869685,France,45-60,louvain,0.1770214030915577,3,5
+3869685,France,45-60,greedy_modularity,0.1770214030915577,3,5
+3869685,France,45-60,label_propagation,1.1102230246251565e-16,1,11
+3869685,France,60-75,louvain,0.17277777777777775,2,7
+3869685,France,60-75,greedy_modularity,0.17277777777777775,2,7
+3869685,France,60-75,label_propagation,0.17277777777777775,2,7
+3869685,France,75-90,louvain,0.1973611111111111,3,4
+3869685,France,75-90,greedy_modularity,0.1973611111111111,3,4
+3869685,France,75-90,label_propagation,0.18541666666666667,2,7
+3869685,France,90-105,louvain,0.131198347107438,3,5
+3869685,France,90-105,greedy_modularity,0.11983471074380167,2,7
+3869685,France,90-105,label_propagation,0.0,1,12

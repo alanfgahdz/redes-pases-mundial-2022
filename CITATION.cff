@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this academic project, please cite it using the metadata below."
+title: "Análisis temporal de redes de pases en el Mundial FIFA 2022"
+type: software
+authors:
+  - family-names: "Cosa del Valle"
+    given-names: "Carlos"
+  - family-names: "Gauna Hernández"
+    given-names: "Alan Fernando"
+year: 2026
+license: MIT
+keywords:
+  - complex networks
+  - football analytics
+  - passing networks
+  - graph neural networks
+  - temporal networks
