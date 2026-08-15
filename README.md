@@ -53,7 +53,6 @@ Este repositorio implementa un pipeline reproducible para estudiar las redes de 
 │   ├── networks/
 │   └── models/
 ├── tests/               # smoke test
-├── docs/                # reporte y artículo
 ├── MANUAL_REPRODUCCION.md
 ├── METADATA.md
 ├── DICCIONARIO_DATOS.csv
